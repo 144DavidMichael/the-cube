@@ -1,6 +1,6 @@
 # The Cube
 
-**Based on "The Cube" by DavidMichael_Music / A Dark Matter Productions**
+**Based on "The Cube" by DavidMichael Music / A Dark Matter Productions**
 
 Live page: https://144davidmichael.github.io/the-cube/
 
@@ -25,4 +25,4 @@ Run locally with `python3 -m http.server` from this folder and open http://local
 
 ## Rights
 
-© 2026 DavidMichael_Music / A Dark Matter Productions. All rights reserved.
+© 2026 DavidMichael Music / A Dark Matter Productions. All rights reserved.
