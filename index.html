@@ -41,6 +41,7 @@ h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clam
 .btn:hover,.btn:focus-visible{background:var(--gold);color:#14110a;outline:none}
 .btn.solid{background:var(--gold);color:#14110a}
 .btn.solid:hover{background:var(--gold2)}
+.btn em{font-style:italic;text-transform:none;letter-spacing:.04em;font-family:"Cormorant Garamond",Georgia,serif;font-size:17px}
 .note{color:var(--dim);font-size:14px}
 .story{max-width:700px}
 .story p{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(21px,2.4vw,26px);line-height:1.62;margin:0 0 1.1em;color:#e9e2cf}
@@ -115,7 +116,7 @@ input[type=range]:focus-visible{outline:2px solid var(--gold);outline-offset:3px
 </head>
 <body>
 <header class="hero">
-  <nav class="top" aria-label="Sections"><a href="#video">Music Video</a><a href="#story">The Story</a><a href="#soon">The Novel</a><a href="#album">Album</a></nav>
+  <nav class="top" aria-label="Sections"><a href="#video">Music Video</a><a href="#story">The Story</a><a href="reader.html">Read the Novel</a><a href="#album">Album</a></nav>
   <p class="kicker">A Dark Matter Productions</p>
   <h1>The Cube</h1>
   <div class="rule" aria-hidden="true"></div>
@@ -126,11 +127,10 @@ input[type=range]:focus-visible{outline:2px solid var(--gold);outline-offset:3px
 <section id="video"><div class="wrap">
   <p class="eyebrow">Music Video</p>
   <h2>Down by the Bayou</h2>
-  <p class="lede">The official music video. Press play, or take the full 4K UHD master.</p>
+  <p class="lede">The official music video. Press play here, or watch it in full 4K UHD on YouTube.</p>
   <div class="video"><video id="mv" controls playsinline preload="metadata" aria-label="Down by the Bayou, official music video"><source src="assets/video/By_You_Dark_Matter_v13_web.mp4" type="video/mp4">Your browser does not support HTML5 video. <a href="assets/video/By_You_Dark_Matter_v13_web.mp4">Download the video</a>.</video></div>
   <div class="actions">
-    <a class="btn solid" href="https://github.com/144DavidMichael/the-cube/releases/download/v1.0/By_You_Dark_Matter_v13_4K.mp4">Download 4K UHD master</a>
-    <a class="btn" href="https://github.com/144DavidMichael/the-cube/releases/tag/v1.0">All release files</a>
+    <a class="btn solid" href="https://youtu.be/qS2OdhwOE9k" target="_blank" rel="noopener">Watch in 4K on YouTube</a>
     <span class="note">3840 &times; 2160 &middot; 5:23</span>
   </div>
 </div></section>
@@ -151,8 +151,8 @@ input[type=range]:focus-visible{outline:2px solid var(--gold);outline-offset:3px
   <h2>The story continues</h2>
   <p class="lede">The Cube is growing beyond the music. The novel is here to read in full, and the graphic novel is on the way.</p>
   <div class="soon">
-    <article class="card"><span class="badge">Now reading</span><h3>The Novel</h3><p>The full story in prose. Nine parts, thirty chapters.</p><a class="btn solid" href="https://github.com/144DavidMichael/the-cube/blob/main/novel/THE_CUBE_NOVEL.md">Read the novel</a></article>
-    <article class="card"><span class="badge">Coming soon</span><h3>The Graphic Novel</h3><p>The story, panel by panel.</p></article>
+    <article class="card"><span class="badge">Now reading</span><h3>The Novel</h3><p>The full story in prose. Nine parts, thirty chapters, read page by page right here with an original instrumental score.</p><a class="btn solid" href="reader.html">Read <em>The Cube</em></a></article>
+    <article class="card"><span class="badge">Coming soon</span><h3>The Graphic Novel</h3><p>The story, panel by panel. It will open right here in the same page-turning reader, with its own score.</p></article>
   </div>
 </div></section>
 

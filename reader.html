@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en" data-fs="m">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Read The Cube — A Dark Matter Productions</title>
+<meta name="description" content="Read The Cube, the novel by DavidMichael Music / A Dark Matter Productions, page by page with an original instrumental score.">
+<meta name="theme-color" content="#07080c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%2307080c%27/%3E%3Cpath d=%27M16 5l9 5v12l-9 5-9-5V10z%27 fill=%27none%27 stroke=%27%23d6b262%27 stroke-width=%271.6%27/%3E%3Cpath d=%27M7 10l9 5 9-5M16 15v12%27 fill=%27none%27 stroke=%27%23d6b262%27 stroke-width=%271.6%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Read The Cube — A Dark Matter Productions">
+<meta property="og:description" content="The novel by DavidMichael Music / A Dark Matter Productions, with an original instrumental score.">
+<meta property="og:type" content="book">
+<link rel="preload" href="assets/fonts/CormorantGaramond.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/CormorantGaramond.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+:root{--bg:#07080c;--panel:#0d0f16;--panel2:#12151f;--line:#222737;--cream:#f3ecdb;--ink:#e9e2cf;--dim:#a49f92;--gold:#d6b262;--gold2:#f0d28a;--ease:cubic-bezier(.2,.7,.2,1);--fs:21px;--top:58px;--bot:132px}
+html[data-fs="s"]{--fs:18.5px}html[data-fs="m"]{--fs:21px}html[data-fs="l"]{--fs:24px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--cream);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(900px 520px at 50% -12%,rgba(214,178,98,.10),transparent 70%),radial-gradient(700px 520px at 100% 100%,rgba(70,90,160,.10),transparent 70%)}
+a{color:var(--gold2)}
+button{font:inherit;color:inherit}
+.serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif}
+[hidden]{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border:1px solid var(--gold);background:transparent;color:var(--gold2);text-decoration:none;letter-spacing:.16em;text-transform:uppercase;font-size:12px;border-radius:2px;cursor:pointer;transition:background .25s,color .25s}
+.btn:hover,.btn:focus-visible{background:var(--gold);color:#14110a;outline:none}
+.btn.solid{background:var(--gold);color:#14110a}.btn.solid:hover,.btn.solid:focus-visible{background:var(--gold2)}
+/* progress + top bar */
+#progress{position:fixed;left:0;right:0;top:0;height:2px;background:rgba(255,255,255,.05);z-index:40}
+#prog{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .4s var(--ease)}
+.top{position:fixed;left:0;right:0;top:0;z-index:30;height:var(--top);display:flex;align-items:center;gap:14px;padding:0 20px;background:rgba(7,8,12,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top a.home{color:var(--dim);text-decoration:none;font-size:11px;letter-spacing:.24em;text-transform:uppercase;white-space:nowrap}
+.top a.home:hover,.top a.home:focus-visible{color:var(--gold2)}
+.where{flex:1;min-width:0;text-align:center;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.where #whereTitle{color:var(--dim);margin-left:10px;letter-spacing:.16em}
+.where #whereTitle::before{content:"\00b7";margin-right:10px;color:var(--line)}
+body.on-cover .where{visibility:hidden}
+.tb{all:unset;cursor:pointer;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);padding:8px 10px;border-radius:2px}
+.tb:hover,.tb:focus-visible{color:var(--gold2)}.tb:focus-visible{outline:1px solid var(--gold)}
+.fs{display:flex;border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.fs button{all:unset;cursor:pointer;width:30px;height:28px;display:grid;place-items:center;font-family:"Cormorant Garamond",Georgia,serif;color:var(--dim)}
+.fs button[data-fs="s"]{font-size:14px}.fs button[data-fs="m"]{font-size:17px}.fs button[data-fs="l"]{font-size:21px}
+.fs button[aria-pressed="true"]{background:rgba(214,178,98,.16);color:var(--gold2)}
+.fs button:focus-visible{outline:1px solid var(--gold);outline-offset:-2px}
+body.on-cover .fs{display:none}
+/* cover */
+#cover{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:calc(var(--top) + 40px) 24px calc(var(--bot) - 20px)}
+.cube-mark{width:76px;height:76px;margin:0 auto 30px;opacity:.95}
+.kicker{letter-spacing:.42em;text-transform:uppercase;font-size:12px;color:var(--gold);margin:0 0 22px}
+#cover h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(66px,12vw,150px);line-height:.95;margin:0;letter-spacing:.04em}
+.sub{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(20px,2.4vw,26px);color:var(--dim);margin:14px 0 0}
+.rule{width:84px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:30px auto}
+.by{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(21px,2.6vw,28px);margin:0}
+.by span{display:block;color:var(--dim);font-size:.7em;letter-spacing:.06em;margin-top:4px}
+.cover-actions{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:40px}
+.cover-actions .btn.solid{padding:17px 40px;font-size:13px}
+#contBtn{flex-direction:column;gap:3px}
+#contInfo{font-size:10px;letter-spacing:.14em;opacity:.8;text-transform:none}
+.cover-note{color:var(--dim);font-size:13px;margin:26px 0 0;max-width:420px}
+.linkish{all:unset;cursor:pointer;color:var(--dim);font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:6px}
+.linkish:hover,.linkish:focus-visible{color:var(--gold2)}
+/* book */
+#book{position:relative;padding:calc(var(--top) + 34px) 20px calc(var(--bot) + 24px)}
+.sheet{position:relative;max-width:720px;margin:0 auto;border:1px solid var(--line);background:linear-gradient(180deg,rgba(18,21,31,.92),rgba(13,15,22,.92));border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.55);padding:clamp(28px,6vw,64px) clamp(22px,6.5vw,72px)}
+.sheet::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5}
+.page{min-height:40vh}
+.page.in-next{opacity:0;transform:translateX(18px)}.page.in-prev{opacity:0;transform:translateX(-18px)}.page.in-fade{opacity:0}
+.page.shown{opacity:1;transform:none;transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.opener{text-align:center;margin:6px 0 38px}
+.opener .part{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;color:var(--dim);font-size:19px;margin:0 0 18px}
+.opener .chno{letter-spacing:.38em;text-transform:uppercase;font-size:11px;color:var(--gold);margin:0 0 12px}
+.opener h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(34px,5vw,48px);line-height:1.1;margin:0;letter-spacing:.01em}
+.orn{width:64px;height:1px;margin:26px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.prose p{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:var(--fs);line-height:1.66;color:var(--ink);margin:0;text-indent:1.4em;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+.prose p+p{margin-top:.28em}
+.prose p:first-child,.prose p.brk+p{text-indent:0}
+.prose.first p:first-child::first-letter{font-size:3.2em;float:left;line-height:.86;padding:.05em .1em 0 0;color:var(--gold2)}
+.prose p.brk{text-align:center;text-indent:0;color:var(--gold);font-size:14px;margin:1.1em 0}
+.prose em{font-style:italic}
+.chend{text-align:center;color:var(--gold);font-size:14px;margin:30px 0 0;opacity:.8}
+.fin{text-align:center;margin-top:46px}
+.fin .end{font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;letter-spacing:.12em;margin:0}
+.fin-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.panel{margin:0}.panel img{display:block;width:100%;height:auto;border-radius:3px}
+.zone{position:fixed;top:var(--top);bottom:var(--bot);width:calc((100vw - 760px) / 2);min-width:64px;background:transparent;border:0;cursor:pointer;z-index:5;display:flex;align-items:center;justify-content:center;color:rgba(214,178,98,.0);transition:color .25s}
+.zone:hover,.zone:focus-visible{color:rgba(240,210,138,.75);outline:none}
+.zone svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.4}
+.zone.prev{left:0}.zone.next{right:0}
+@media (max-width:900px){.zone{display:none}}
+/* bottom: pager + underscore bar */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(9,10,15,.93);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.pager{max-width:760px;margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:10px 20px 8px}
+body.on-cover .pager{display:none}
+.pg{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--line);border-radius:2px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--cream);transition:border-color .2s,color .2s,background .2s}
+.pg:hover,.pg:focus-visible{border-color:var(--gold);color:var(--gold2)}
+.pg:focus-visible{outline:1px solid var(--gold)}
+.pg[disabled]{opacity:.3;cursor:default;border-color:var(--line);color:var(--dim)}
+#prevBtn{justify-self:start}#nextBtn{justify-self:end;border-color:rgba(214,178,98,.55)}
+.pg svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8}
+.pnum{font-size:12px;color:var(--dim);letter-spacing:.12em;font-variant-numeric:tabular-nums;text-align:center}
+.pnum .s{display:none}
+.ubar{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:8px 20px 12px;border-top:1px solid rgba(34,39,55,.6)}
+body.on-cover .ubar{border-top:0;padding-top:12px}
+.ib{all:unset;cursor:pointer;width:38px;height:38px;flex:none;border-radius:50%;display:grid;place-items:center;color:var(--cream);transition:color .2s,background .2s}
+.ib:hover,.ib:focus-visible{color:var(--gold2);background:rgba(255,255,255,.06)}
+.ib:focus-visible{outline:2px solid var(--gold)}
+.ib svg{width:17px;height:17px;fill:currentColor}
+.ib.main{width:40px;height:40px;background:var(--gold);color:#14110a}
+.ib.main:hover,.ib.main:focus-visible{background:var(--gold2);color:#14110a}
+.mood{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.mood small{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.mood b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mood .hint{font-size:11px;color:var(--dim);letter-spacing:.04em}
+.eq{display:inline-flex;gap:2px;align-items:flex-end;height:10px;margin-left:8px;vertical-align:baseline}
+.eq i{width:2px;background:var(--gold);height:3px;border-radius:1px}
+body.playing .eq i{animation:eq 1.6s ease-in-out infinite}
+body.playing .eq i:nth-child(2){animation-delay:-.5s}body.playing .eq i:nth-child(3){animation-delay:-1s}
+@keyframes eq{0%,100%{height:3px}50%{height:10px}}
+.vol{display:flex;align-items:center;gap:6px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:110px;height:20px;background:transparent;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--gold) var(--p,70%),#2a3045 var(--p,70%))}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:#2a3045}
+input[type=range]::-moz-range-progress{height:4px;border-radius:2px;background:var(--gold)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:var(--gold2);margin-top:-4px;border:0}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--gold2);border:0}
+input[type=range]:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* contents drawer */
+#scrim{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:45;opacity:0;pointer-events:none;transition:opacity .3s}
+#toc{position:fixed;top:0;bottom:0;left:0;width:min(380px,88vw);z-index:50;background:#0b0d14;border-right:1px solid var(--line);transform:translateX(-102%);transition:transform .35s var(--ease);display:flex;flex-direction:column;box-shadow:20px 0 60px rgba(0,0,0,.5)}
+body.toc-open #toc{transform:none}body.toc-open #scrim{opacity:1;pointer-events:auto}
+.toc-h{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.toc-h h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:26px;margin:0}
+#tocList{list-style:none;margin:0;padding:8px 0 30px;overflow-y:auto;flex:1}
+#tocList .part{padding:18px 22px 6px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+#tocList button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:30px 1fr;gap:8px;padding:8px 22px;font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;line-height:1.3;color:var(--ink)}
+#tocList button .no{font-family:system-ui,sans-serif;font-size:11px;color:var(--dim);padding-top:5px;font-variant-numeric:tabular-nums}
+#tocList button:hover,#tocList button:focus-visible{background:rgba(214,178,98,.08);color:var(--gold2)}
+#tocList button.cur{color:var(--gold2);box-shadow:inset 2px 0 0 var(--gold)}
+.loading{position:fixed;inset:0;pointer-events:none;display:grid;place-items:center;color:var(--dim);font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+@media (max-width:700px){
+ :root{--top:52px;--bot:124px}
+ html[data-fs="s"]{--fs:17.5px}html[data-fs="m"]{--fs:19.5px}html[data-fs="l"]{--fs:22px}
+ .top{padding:0 12px;gap:8px}
+ .where{font-size:10px;letter-spacing:.16em}.where #whereTitle{display:none}
+ .top a.home .lbl{display:none}
+ #book{padding:calc(var(--top) + 14px) 10px calc(var(--bot) + 14px)}
+ .sheet{padding:30px 22px 34px;border-radius:4px}
+ .pager{padding:8px 12px 6px}.pg{padding:9px 11px;letter-spacing:.14em}
+ .pg .w{display:none}
+ .pnum .l{display:none}.pnum .s{display:inline}
+ .ubar{padding:6px 12px 10px;gap:10px}
+ .vol input{display:none}
+ .mood b{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body class="on-cover">
+<div id="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1"><span id="prog"></span></div>
+<header class="top">
+  <a class="home" id="homeLink" href="index.html" aria-label="Back to Home">&larr; <span class="lbl">Home</span></a>
+  <button class="tb" id="tocBtn" type="button" aria-controls="toc" aria-expanded="false">Contents</button>
+  <div class="where" aria-live="polite"><span id="whereCh"></span><span id="whereTitle"></span></div>
+  <div class="fs" role="group" aria-label="Text size"><button type="button" data-fs="s" aria-label="Small text">A</button><button type="button" data-fs="m" aria-label="Medium text">A</button><button type="button" data-fs="l" aria-label="Large text">A</button></div>
+</header>
+
+<section id="cover" aria-label="The Cube, a novel">
+  <svg class="cube-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4.5l9.5 5.3v12.4L16 27.5l-9.5-5.3V9.8z" fill="none" stroke="#d6b262" stroke-width="1"/><path d="M6.5 9.8L16 15.1l9.5-5.3M16 15.1v12.4" fill="none" stroke="#d6b262" stroke-width="1"/></svg>
+  <p class="kicker">A Dark Matter Productions</p>
+  <h1 id="homeTitle">The Cube</h1>
+  <p class="sub">A Novel</p>
+  <div class="rule" aria-hidden="true"></div>
+  <p class="by">DavidMichael Music<span>Nine parts &middot; Thirty chapters</span></p>
+  <div class="cover-actions">
+    <button class="btn solid" id="startBtn" type="button">Start Reading</button>
+    <button class="btn" id="contBtn" type="button" hidden>Continue where you left off<span id="contInfo"></span></button>
+    <button class="linkish" id="coverToc" type="button">Contents</button>
+  </div>
+  <p class="cover-note">An original instrumental score plays softly as you read and follows the mood of each chapter. Pause it any time below.</p>
+</section>
+
+<main id="book" hidden>
+  <button class="zone prev" id="zonePrev" type="button" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="sheet"><article id="page" class="page" aria-live="polite"></article></div>
+  <button class="zone next" id="zoneNext" type="button" aria-label="Next page"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</main>
+
+<div class="dock">
+  <nav class="pager" aria-label="Page turning">
+    <button class="pg" id="prevBtn" type="button" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="w">Previous Page</span></button>
+    <span class="pnum"><span class="l" id="pageNum"></span><span class="s" id="pageNumS"></span></span>
+    <button class="pg" id="nextBtn" type="button" aria-label="Next page"><span class="w">Next Page</span><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </nav>
+  <div class="ubar" role="region" aria-label="Underscore player">
+    <button class="ib main" id="uPlay" type="button" aria-label="Play underscore"><svg viewBox="0 0 24 24"><path id="uIcon" d="M8 5v14l11-7z"/></svg></button>
+    <div class="mood"><small>Underscore<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></small><b id="uLabel">&nbsp;</b></div>
+    <div class="vol"><button class="ib" id="uMute" type="button" aria-label="Mute"><svg viewBox="0 0 24 24"><path id="uMuteIcon" d="M3 9v6h4l5 4V5L7 9zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button><input type="range" id="uVol" min="0" max="100" value="70" aria-label="Underscore volume"></div>
+  </div>
+</div>
+
+<div id="scrim"></div>
+<aside id="toc" aria-label="Contents" aria-hidden="true">
+  <div class="toc-h"><h2>Contents</h2><button class="tb" id="tocClose" type="button" aria-label="Close contents">Close</button></div>
+  <ol id="tocList"></ol>
+</aside>
+<div class="loading" id="loading">Opening the book&hellip;</div>
+
+<script src="reader-audio.js"></script>
+<script src="reader-engine.js"></script>
+<script>
+(function () {
+  'use strict';
+  var KEY = 'theCube.reader.v1';
+  var CUES = {
+    'porch-memory':     { file: 'porch-memory.mp3',     label: 'Warmth & Memory' },
+    'violet-threshold': { file: 'violet-threshold.mp3', label: 'Liminal Mystery' },
+    'corridor-tension': { file: 'corridor-tension.mp3', label: 'Corridors & Pursuit' },
+    'mirror-echoes':    { file: 'mirror-echoes.mp3',    label: 'Reflection & Reckoning' },
+    'bayou-home':       { file: 'bayou-home.mp3',       label: 'Return & Grace' }
+  };
+  var saved = {}; try { saved = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+  var audio = new Underscore({ base: 'assets/underscore/', cues: CUES, fade: 2.5, volume: saved.vol != null ? saved.vol : 0.7, muted: !!saved.muted });
+  var PLAY = 'M8 5v14l11-7z', PAUSE = 'M6 5h4v14H6zM14 5h4v14h-4z';
+  var SPK = 'M3 9v6h4l5 4V5L7 9zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z', MUTED = 'M3 9v6h4l5 4V5L7 9zm13.6 3l2.7-2.7-1.4-1.4-2.7 2.7-2.7-2.7-1.4 1.4 2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z';
+  var uPlay = document.getElementById('uPlay'), uIcon = document.getElementById('uIcon'), uLabel = document.getElementById('uLabel');
+  var uMute = document.getElementById('uMute'), uMuteIcon = document.getElementById('uMuteIcon'), uVol = document.getElementById('uVol');
+  function store(k, v) { var s = {}; try { s = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {} s[k] = v; try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
+  uVol.value = Math.round(audio.volume * 100); uVol.style.setProperty('--p', uVol.value + '%');
+  audio.on(function (s) {
+    uIcon.setAttribute('d', s.playing ? PAUSE : PLAY);
+    uPlay.setAttribute('aria-label', s.playing ? 'Pause underscore' : 'Play underscore');
+    uLabel.textContent = s.label || '\u00a0';
+    document.body.classList.toggle('playing', s.playing && !s.muted);
+    uMuteIcon.setAttribute('d', s.muted ? MUTED : SPK);
+    uMute.setAttribute('aria-label', s.muted ? 'Unmute' : 'Mute');
+  });
+  uPlay.addEventListener('click', function () { audio.toggle(); });
+  uMute.addEventListener('click', function () { audio.setMuted(!audio.muted); store('muted', audio.muted); });
+  uVol.addEventListener('input', function () { audio.setVolume(uVol.value / 100); uVol.style.setProperty('--p', uVol.value + '%'); store('vol', audio.volume); store('muted', audio.muted); });
+  // If the browser held autoplay, the first tap, click or key anywhere starts the score
+  // (unless the reader chose Pause, or the tap is on the Play/Pause button itself).
+  function unlock(e) { if (e && e.target && e.target.closest && e.target.closest('#uPlay')) return; audio.unlock(); }
+  ['pointerdown', 'keydown', 'touchend'].forEach(function (t) { document.addEventListener(t, unlock, true); });
+
+  fetch('novel/book.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (book) {
+    document.getElementById('progress').setAttribute('aria-valuemax', String(book.pages.length));
+    var reader = new PageReader({ book: book, audio: audio, storageKey: KEY });
+    reader.init();
+    document.getElementById('loading').hidden = true;
+    audio.autoplay();
+  }).catch(function () {
+    document.getElementById('loading').textContent = 'The book could not be opened. Please refresh the page.';
+  });
+})();
+</script>
+</body>
+</html>
