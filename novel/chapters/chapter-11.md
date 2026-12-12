@@ -38,7 +38,7 @@ From a tall wire cage near the bright window, a small green bird with a bright o
 
 “Mordy, good morning to you too,” Gianna laughed, tossing a piece of apple toward the cage.
 
-From her perch near the kitchen window, Mordy hopped once along her wooden dowel, tilted her bright orange-red face toward the couch, and clicked her beak softly as if keeping a secret. Down on the hardwood, the yellow Lab—Lucy—let out a wet sneeze, shook her long ears until they slapped against her cheeks, and decided whatever was behind the couch wasn’t as interesting as breakfast. She trotted off toward the stove in hopeful pursuit of dropped pancake batter.
+From her perch near the kitchen window, Mordy hopped once along her wooden dowel, tilted her bright orange-red face toward the couch, and clicked her beak softly as if keeping a secret. Down on the hardwood, the yellow Lab—Lucy Ada—let out a wet sneeze, shook her long ears until they slapped against her cheeks, and decided whatever was behind the couch wasn’t as interesting as breakfast. She trotted off toward the stove in hopeful pursuit of dropped pancake batter.
 
 J. Anthony let his breath out slowly, inch by inch, and pressed one cheek against the soft carpet.
 

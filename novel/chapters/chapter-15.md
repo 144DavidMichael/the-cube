@@ -36,6 +36,72 @@ J. Anthony stood completely still in the shadow of the pantry door, watching his
 
 The very next Sunday afternoon, for the first time in more than a year, he drove out to the red-brown brick house, pulled into the driveway, and turned off the engine. The air outside was crisp and bright, and the American flag snapped gently in the lake breeze above the porch steps. J. Anthony watched from the edge of the front yard as the porch door opened and the girls tumbled up the brick steps ahead of him.
 
+One night that week it took him a little over eight hours to bring the man a penny.
+
+He had seen it lying heads up on the bottom step of a flight of white wooden stairs that went straight down into the sky.
+
+At least that was how it looked the first time he opened the little green door and leaned out over the railing. Then a school of tiny silver fish turned all at once beneath a low bank of pink clouds, and he realized he was looking down into about six feet of perfectly clear water.
+
+By then he had been doing the small saves long enough to know a good one when he saw it.
+
+There was a ride at the front of the Meijer back home that still cost a penny, and even now, long after his feet had started dragging on the floor on either side of the saddle, Dad would stop on their way out and check the silver cup under the coin slot for change somebody might have left him.
+
+“Somebody’s lucky day,” he’d say, and leave it there for the next kid.
+
+Anthony sat down on the top step to wait for the tide to go out.
+
+It went out for miles.
+
+All evening the wet sand came up in long, narrow strips through the reflection of the sky, and white wooden staircases just like his rose out of the water as far as he could see in either direction. A little after midnight the last of the water slipped off the bottom step.
+
+So did the penny.
+
+It rolled a short way out across the hard, wet sand, wobbled in a half circle and fell flat.
+
+He went down the stairs two at a time.
+
+By the time he got to the bottom it had rolled another ten feet.
+
+There was just enough of a slope to the sand, he discovered, for the thin sheet of water draining back out to sea to pick the penny up on its edge every few seconds and send it rolling along ahead of him. He chased it past the first row of staircases, laughing now, his white sneakers sending up long, low wings of pink water on either side of him.
+
+Then he looked back.
+
+Every single one of the little green doors at the tops of the stairs stood open about six inches, exactly the way he’d left his.
+
+Ahead of him, somewhere out across the flat, he heard the soft, steady rush of the tide coming back in.
+
+He looked down at his feet.
+
+Two long strings of cloudy footprints led back across the sand. Already the ones farthest away were filling up with clear water.
+
+He had just enough time to see where they ended.
+
+He lined up the top of the railing with the low white moon, the way he sighted down the length of a pool cue. Then, keeping the two of them together, he backed up fast until he was just ahead of the penny and let it roll right into his cupped hand.
+
+He tucked it into his cheek and ran.
+
+The water caught him halfway back. It came up over the tops of his shoes, slapped hard against his shins and carried his feet right out from under him just as he reached for the bottom rail.
+
+For a second he was looking up through six feet of clear pink sky.
+
+His fingers closed around the lowest upright in the railing. He pulled himself up hand over hand, came up sputtering against the white wooden steps and sat there a long time with his cheek against the wet paint, feeling the small, hard circle of the penny against the inside of his cheek.
+
+He spat it out into his palm.
+
+It was nearly daylight by the time he got back to the kitchen. He dried the penny on his sweatshirt and laid it heads up on the floor in front of the coffeepot.
+
+JosephAnthony found it in his stocking feet the next morning.
+
+He bent down, picked it up and stood rubbing it between his thumb and forefinger while the coffee dripped slowly into the pot.
+
+“Somebody’s lucky day,” he said softly.
+
+The little crease between his eyebrows eased away. He slipped the penny into the watch pocket of his jeans.
+
+From the shadow of the pantry door, J. Anthony watched him go.
+
+He never did find out what the man did with the penny. That part was up to him.
+
 Even the family seemed to catch the drift of it without knowing why. A week later, Valentina came down to the breakfast table wearing a faded rec-league soccer jersey with the number 47 peeling slightly across the back, sliding onto her stool as if it were any ordinary shirt. Halfway through cereal, five-year-old Annie looked up from the purple crayon she was rolling across a napkin and asked out of nowhere, “Daddy, when can we see Grandpa?” she asked, looking straight across the table with cereal milk on her chin, as if the question had just floated down from the ceiling.
 
 J. Anthony, tucked behind the long dining-room curtains, didn’t make Annie say it. He didn’t nudge Valentina into pulling that jersey out of her drawer, and he didn’t force the man’s hand onto the phone or the steering wheel. He wasn’t allowed. That was the iron rule of the Endless Hall, and he felt it deep in his bones: you can watch, you can be there, you can leave small things in the dark—but you can never change what they choose.

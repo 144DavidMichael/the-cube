@@ -4,6 +4,68 @@ The door was at the very end of the hall, farther than he had ever walked.
 
 It took him a long time to reach it. He walked past the robin’s-egg door, past the scorched door with its slow sleeping breath, past the mustard-yellow door and the plain gray-blue door with the missing brass number. He kept walking long after those familiar doors disappeared into the television-gray mist behind him, until the pewter floor itself seemed older and duller beneath his sneakers. The air grew colder as the corridor narrowed into deeper shadow, and his faint gold halo—barely a hairline ring above his dark hair now—flickered once and stayed low. His black sweatpants with Mom’s dull-black left-knee patch brushed his ankles; his red-striped sleeves were intact and tucked close against his ribs.
 
+For the first few thousand beats he kept two fingers tucked up under the corner of his jaw.
+
+He counted a hundred heartbeats at a time, folding down a finger on his other hand at the end of each hundred and opening it back up again one finger at a time on the way to a thousand. At a thousand he said the number out loud a few times so he’d remember it and started all over again.
+
+He lost a whole thousand somewhere along the row of brown doors.
+
+They were the cheap, hollow kind with the wood grain printed on them, each with a little triangular piece of veneer peeled up near the bottom where somebody had tried to get a doorstop underneath it.
+
+At the fourth one he bent down and smoothed the loose piece of wood back into place.
+
+At the fifth one it was still down.
+
+He went back to the fourth and pried it up again with his thumbnail.
+
+All the way down the long row ahead of him, a triangle of pale yellow wood showed at the bottom of every door.
+
+He left it the way he found it and walked a little faster.
+
+Sometime during the second hour he began to miss the sound of the other boy walking along behind him.
+
+He knew perfectly well it was his own echo. He had spent a good part of the walk getting it to do the last two beats of the little drum roll they played at the Red Wings games, scuffing his heels and letting the sound come back off the walls.
+
+Now when he tried it he got just the soft squeak of rubber under his heels.
+
+A little farther on he couldn’t get that much.
+
+He stopped, lifted his right foot and brought it down hard enough to feel it all the way up through his back teeth.
+
+Nothing.
+
+Up ahead the Hall seemed to bend a little to the left.
+
+He had never seen it do that before.
+
+He walked up to the inside corner and leaned around it as far as he could without moving his feet. A little way ahead the wall curved gently out of sight again, and when he looked back over his shoulder he couldn’t see the straight stretch he’d just come down.
+
+He took his fingers off his neck and stood listening to the blood beating in his ears.
+
+By his best figuring it was getting on toward morning back home.
+
+He dug a square of folded notebook paper out of his pocket, tore it in half and tucked one half into the crack between the nearest door frame and the wall, leaving the ragged edge sticking out toward home.
+
+He stood there with the other half in his hand.
+
+He could be back in his own bed in time to hear Dad get up.
+
+He could hear him now, almost, the way he’d heard him that cold February night with the wonders lined up on the rug. The cough, and the little stretch of quiet afterward when Anthony had lain there under the covers waiting to hear Dad take another breath.
+
+He looked down at the paper.
+
+There had been a time when he could have read the pale blue lines on a piece of notebook paper by the light above his head. Now he had to bring it right up under his nose to see them.
+
+He folded it carefully along one of the lines and put it back in his pocket.
+
+Then he reached up under the corner of his jaw again.
+
+A flutter against the tips of his fingers, quick and steady.
+
+*One.*
+
+He brushed the ragged edge of the paper once with his fingertips and followed the bend around to the left, counting quietly to himself as the air grew colder still ahead.
+
 The mist hung thicker down here, cold against his cheeks and tasting sharply of copper, and his plain white sneakers made no sound at all on the pewter floor. Every hundred paces, the doors along the walls grew stranger and heavier—thick oak bound in black iron, slate slabs etched with faded symbols, narrow bronze hatches sealed shut with rivets. None of them breathed. None of them smelled like home. They felt like doors that hadn’t been opened in centuries.
 
 At last, the pewter floor ended against a wall of dark, riveted plates, and set into the center of it stood a door made of dull, heavy metal, bolted and rivet-studded like the door of an old bank vault in a black-and-white movie.

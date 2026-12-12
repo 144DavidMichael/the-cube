@@ -32,6 +32,74 @@ That was the first rule, and he learned it right there in the sawdust shadow ben
 
 He stayed hidden until the lane thinned, watching the boots and hemmed coats drift past his knees until a gap opened toward the edge of the square. Then he slipped out past the bobbing lanterns and walked back through the mustard-yellow door with his fist closed tight in his sweatshirt pocket.
 
+He heard the breathing a long way off.
+
+He had forgotten, in the excitement of getting away with it, which doors he had to pass on the way home.
+
+For a while he could pick out the little whistle at the end of each long, slow breath, the way he could hear the air coming through the gap in his bedroom window on a windy night in Trenton. Then, about halfway down the long stretch of bare pewter leading up to the scorched door, the whistle stopped.
+
+Something took two short sniffs.
+
+Anthony stood still.
+
+A thin line of blue-green light showed between the fingers of his closed fist, bright enough to light up the white fuzz on the inside of his sweatshirt pocket. He eased his fingers apart a little and looked down into the glass.
+
+The storm was going around so fast now that the little white tails of the clouds ran together in a solid ring.
+
+He closed his hand over it again.
+
+Another sniff, long and wet this time, followed him down into a crouch.
+
+He knew that sound. He had heard it once already from a place where he could see what was making it, and for a minute he was so scared he couldn’t get back up.
+
+*They could smell it.*
+
+He had walked past that door empty-handed on his way to the square and the Hunters had slept right through it. Now there was a piece of somebody else’s world in his pocket, and they could smell it right through the wood.
+
+He looked back down the Hall toward the mustard-yellow door.
+
+He could still put it back.
+
+Under his fingers the little storm went around and around.
+
+It was about forty steps, he figured, from where he was crouched to the first door on the other side of the long black scorch on the floor. He worked his way over to the opposite wall and waited there until the breathing settled down again.
+
+Then he got up.
+
+He put the outside edge of his right sneaker down first, rolled his weight slowly across the ball of his foot and let his heel settle last. He had learned how to do it getting past the bedroom doors at home on his way downstairs to watch the Red Wings when a game went into overtime.
+
+By the sixth step he had his breathing down, too.
+
+In with the door. Out with the door.
+
+At nineteen he was directly across from it.
+
+A faint scratch of claws moved along the wood, low down near the floor, and a breath of warm air carrying the smell of ash and burnt wiring slipped out underneath it.
+
+His left foot was still in the air.
+
+He held it there, the slit over his left knee pulled open a little, waiting for the long breath out so he could let his own go with it.
+
+It didn’t come.
+
+The blue-green light crept up out of his pocket and onto the underside of his chin.
+
+Very slowly he let the air out through his nose.
+
+Halfway through, the breathing behind the door let go along with his.
+
+He put his foot down.
+
+It took him twenty-three more steps to clear the far edge of the scorch. He kept walking on the outsides of his sneakers long after the little whistle started up again, all the way to the door of his bedroom.
+
+There he took the marble out and held it up to the light.
+
+A few loose white clouds drifted lazily across the blue-green glass. He turned it over with his thumb, looking for the place where the light had come out.
+
+He wondered how far down the Hall they could smell a thing like that.
+
+Then he tucked it back into his pocket, turned his bedroom doorknob and stepped inside.
+
 When he woke up in Trenton at 6:20 in the morning, the bedroom was gray with winter light and the furnace was humming down below. He rolled onto his side, blinked the sleep out of his eyes, and froze.
 
 Sitting squarely in the center of his pillow, two inches from his nose, was the blue-green marble.

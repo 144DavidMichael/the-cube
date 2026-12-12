@@ -30,7 +30,7 @@ Entire sheets of it fall soundlessly to the floor.
 
 The two gold-core crystals are the last to go.
 
-They hang a few inches apart in the considerable volume of empty space where the center of the cube has been, at approximately the height of JosephAnthony’s heart.
+They hang a few inches apart in the open volume of empty space where the center of the cube has been, at approximately the height of JosephAnthony’s heart.
 
 They pulse once, together.
 

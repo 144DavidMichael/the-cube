@@ -690,6 +690,74 @@ That was the first rule, and he learned it right there in the sawdust shadow ben
 
 He stayed hidden until the lane thinned, watching the boots and hemmed coats drift past his knees until a gap opened toward the edge of the square. Then he slipped out past the bobbing lanterns and walked back through the mustard-yellow door with his fist closed tight in his sweatshirt pocket.
 
+He heard the breathing a long way off.
+
+He had forgotten, in the excitement of getting away with it, which doors he had to pass on the way home.
+
+For a while he could pick out the little whistle at the end of each long, slow breath, the way he could hear the air coming through the gap in his bedroom window on a windy night in Trenton. Then, about halfway down the long stretch of bare pewter leading up to the scorched door, the whistle stopped.
+
+Something took two short sniffs.
+
+Anthony stood still.
+
+A thin line of blue-green light showed between the fingers of his closed fist, bright enough to light up the white fuzz on the inside of his sweatshirt pocket. He eased his fingers apart a little and looked down into the glass.
+
+The storm was going around so fast now that the little white tails of the clouds ran together in a solid ring.
+
+He closed his hand over it again.
+
+Another sniff, long and wet this time, followed him down into a crouch.
+
+He knew that sound. He had heard it once already from a place where he could see what was making it, and for a minute he was so scared he couldn’t get back up.
+
+*They could smell it.*
+
+He had walked past that door empty-handed on his way to the square and the Hunters had slept right through it. Now there was a piece of somebody else’s world in his pocket, and they could smell it right through the wood.
+
+He looked back down the Hall toward the mustard-yellow door.
+
+He could still put it back.
+
+Under his fingers the little storm went around and around.
+
+It was about forty steps, he figured, from where he was crouched to the first door on the other side of the long black scorch on the floor. He worked his way over to the opposite wall and waited there until the breathing settled down again.
+
+Then he got up.
+
+He put the outside edge of his right sneaker down first, rolled his weight slowly across the ball of his foot and let his heel settle last. He had learned how to do it getting past the bedroom doors at home on his way downstairs to watch the Red Wings when a game went into overtime.
+
+By the sixth step he had his breathing down, too.
+
+In with the door. Out with the door.
+
+At nineteen he was directly across from it.
+
+A faint scratch of claws moved along the wood, low down near the floor, and a breath of warm air carrying the smell of ash and burnt wiring slipped out underneath it.
+
+His left foot was still in the air.
+
+He held it there, the slit over his left knee pulled open a little, waiting for the long breath out so he could let his own go with it.
+
+It didn’t come.
+
+The blue-green light crept up out of his pocket and onto the underside of his chin.
+
+Very slowly he let the air out through his nose.
+
+Halfway through, the breathing behind the door let go along with his.
+
+He put his foot down.
+
+It took him twenty-three more steps to clear the far edge of the scorch. He kept walking on the outsides of his sneakers long after the little whistle started up again, all the way to the door of his bedroom.
+
+There he took the marble out and held it up to the light.
+
+A few loose white clouds drifted lazily across the blue-green glass. He turned it over with his thumb, looking for the place where the light had come out.
+
+He wondered how far down the Hall they could smell a thing like that.
+
+Then he tucked it back into his pocket, turned his bedroom doorknob and stepped inside.
+
 When he woke up in Trenton at 6:20 in the morning, the bedroom was gray with winter light and the furnace was humming down below. He rolled onto his side, blinked the sleep out of his eyes, and froze.
 
 Sitting squarely in the center of his pillow, two inches from his nose, was the blue-green marble.
@@ -856,7 +924,7 @@ From a tall wire cage near the bright window, a small green bird with a bright o
 
 “Mordy, good morning to you too,” Gianna laughed, tossing a piece of apple toward the cage.
 
-From her perch near the kitchen window, Mordy hopped once along her wooden dowel, tilted her bright orange-red face toward the couch, and clicked her beak softly as if keeping a secret. Down on the hardwood, the yellow Lab—Lucy—let out a wet sneeze, shook her long ears until they slapped against her cheeks, and decided whatever was behind the couch wasn’t as interesting as breakfast. She trotted off toward the stove in hopeful pursuit of dropped pancake batter.
+From her perch near the kitchen window, Mordy hopped once along her wooden dowel, tilted her bright orange-red face toward the couch, and clicked her beak softly as if keeping a secret. Down on the hardwood, the yellow Lab—Lucy Ada—let out a wet sneeze, shook her long ears until they slapped against her cheeks, and decided whatever was behind the couch wasn’t as interesting as breakfast. She trotted off toward the stove in hopeful pursuit of dropped pancake batter.
 
 J. Anthony let his breath out slowly, inch by inch, and pressed one cheek against the soft carpet.
 
@@ -1132,6 +1200,72 @@ J. Anthony stood completely still in the shadow of the pantry door, watching his
 
 The very next Sunday afternoon, for the first time in more than a year, he drove out to the red-brown brick house, pulled into the driveway, and turned off the engine. The air outside was crisp and bright, and the American flag snapped gently in the lake breeze above the porch steps. J. Anthony watched from the edge of the front yard as the porch door opened and the girls tumbled up the brick steps ahead of him.
 
+One night that week it took him a little over eight hours to bring the man a penny.
+
+He had seen it lying heads up on the bottom step of a flight of white wooden stairs that went straight down into the sky.
+
+At least that was how it looked the first time he opened the little green door and leaned out over the railing. Then a school of tiny silver fish turned all at once beneath a low bank of pink clouds, and he realized he was looking down into about six feet of perfectly clear water.
+
+By then he had been doing the small saves long enough to know a good one when he saw it.
+
+There was a ride at the front of the Meijer back home that still cost a penny, and even now, long after his feet had started dragging on the floor on either side of the saddle, Dad would stop on their way out and check the silver cup under the coin slot for change somebody might have left him.
+
+“Somebody’s lucky day,” he’d say, and leave it there for the next kid.
+
+Anthony sat down on the top step to wait for the tide to go out.
+
+It went out for miles.
+
+All evening the wet sand came up in long, narrow strips through the reflection of the sky, and white wooden staircases just like his rose out of the water as far as he could see in either direction. A little after midnight the last of the water slipped off the bottom step.
+
+So did the penny.
+
+It rolled a short way out across the hard, wet sand, wobbled in a half circle and fell flat.
+
+He went down the stairs two at a time.
+
+By the time he got to the bottom it had rolled another ten feet.
+
+There was just enough of a slope to the sand, he discovered, for the thin sheet of water draining back out to sea to pick the penny up on its edge every few seconds and send it rolling along ahead of him. He chased it past the first row of staircases, laughing now, his white sneakers sending up long, low wings of pink water on either side of him.
+
+Then he looked back.
+
+Every single one of the little green doors at the tops of the stairs stood open about six inches, exactly the way he’d left his.
+
+Ahead of him, somewhere out across the flat, he heard the soft, steady rush of the tide coming back in.
+
+He looked down at his feet.
+
+Two long strings of cloudy footprints led back across the sand. Already the ones farthest away were filling up with clear water.
+
+He had just enough time to see where they ended.
+
+He lined up the top of the railing with the low white moon, the way he sighted down the length of a pool cue. Then, keeping the two of them together, he backed up fast until he was just ahead of the penny and let it roll right into his cupped hand.
+
+He tucked it into his cheek and ran.
+
+The water caught him halfway back. It came up over the tops of his shoes, slapped hard against his shins and carried his feet right out from under him just as he reached for the bottom rail.
+
+For a second he was looking up through six feet of clear pink sky.
+
+His fingers closed around the lowest upright in the railing. He pulled himself up hand over hand, came up sputtering against the white wooden steps and sat there a long time with his cheek against the wet paint, feeling the small, hard circle of the penny against the inside of his cheek.
+
+He spat it out into his palm.
+
+It was nearly daylight by the time he got back to the kitchen. He dried the penny on his sweatshirt and laid it heads up on the floor in front of the coffeepot.
+
+JosephAnthony found it in his stocking feet the next morning.
+
+He bent down, picked it up and stood rubbing it between his thumb and forefinger while the coffee dripped slowly into the pot.
+
+“Somebody’s lucky day,” he said softly.
+
+The little crease between his eyebrows eased away. He slipped the penny into the watch pocket of his jeans.
+
+From the shadow of the pantry door, J. Anthony watched him go.
+
+He never did find out what the man did with the penny. That part was up to him.
+
 Even the family seemed to catch the drift of it without knowing why. A week later, Valentina came down to the breakfast table wearing a faded rec-league soccer jersey with the number 47 peeling slightly across the back, sliding onto her stool as if it were any ordinary shirt. Halfway through cereal, five-year-old Annie looked up from the purple crayon she was rolling across a napkin and asked out of nowhere, “Daddy, when can we see Grandpa?” she asked, looking straight across the table with cereal milk on her chin, as if the question had just floated down from the ceiling.
 
 J. Anthony, tucked behind the long dining-room curtains, didn’t make Annie say it. He didn’t nudge Valentina into pulling that jersey out of her drawer, and he didn’t force the man’s hand onto the phone or the steering wheel. He wasn’t allowed. That was the iron rule of the Endless Hall, and he felt it deep in his bones: you can watch, you can be there, you can leave small things in the dark—but you can never change what they choose.
@@ -1247,6 +1381,68 @@ When his clock radio clicked over to 1:44 and the furnace kicked on down in the 
 The door was at the very end of the hall, farther than he had ever walked.
 
 It took him a long time to reach it. He walked past the robin’s-egg door, past the scorched door with its slow sleeping breath, past the mustard-yellow door and the plain gray-blue door with the missing brass number. He kept walking long after those familiar doors disappeared into the television-gray mist behind him, until the pewter floor itself seemed older and duller beneath his sneakers. The air grew colder as the corridor narrowed into deeper shadow, and his faint gold halo—barely a hairline ring above his dark hair now—flickered once and stayed low. His black sweatpants with Mom’s dull-black left-knee patch brushed his ankles; his red-striped sleeves were intact and tucked close against his ribs.
+
+For the first few thousand beats he kept two fingers tucked up under the corner of his jaw.
+
+He counted a hundred heartbeats at a time, folding down a finger on his other hand at the end of each hundred and opening it back up again one finger at a time on the way to a thousand. At a thousand he said the number out loud a few times so he’d remember it and started all over again.
+
+He lost a whole thousand somewhere along the row of brown doors.
+
+They were the cheap, hollow kind with the wood grain printed on them, each with a little triangular piece of veneer peeled up near the bottom where somebody had tried to get a doorstop underneath it.
+
+At the fourth one he bent down and smoothed the loose piece of wood back into place.
+
+At the fifth one it was still down.
+
+He went back to the fourth and pried it up again with his thumbnail.
+
+All the way down the long row ahead of him, a triangle of pale yellow wood showed at the bottom of every door.
+
+He left it the way he found it and walked a little faster.
+
+Sometime during the second hour he began to miss the sound of the other boy walking along behind him.
+
+He knew perfectly well it was his own echo. He had spent a good part of the walk getting it to do the last two beats of the little drum roll they played at the Red Wings games, scuffing his heels and letting the sound come back off the walls.
+
+Now when he tried it he got just the soft squeak of rubber under his heels.
+
+A little farther on he couldn’t get that much.
+
+He stopped, lifted his right foot and brought it down hard enough to feel it all the way up through his back teeth.
+
+Nothing.
+
+Up ahead the Hall seemed to bend a little to the left.
+
+He had never seen it do that before.
+
+He walked up to the inside corner and leaned around it as far as he could without moving his feet. A little way ahead the wall curved gently out of sight again, and when he looked back over his shoulder he couldn’t see the straight stretch he’d just come down.
+
+He took his fingers off his neck and stood listening to the blood beating in his ears.
+
+By his best figuring it was getting on toward morning back home.
+
+He dug a square of folded notebook paper out of his pocket, tore it in half and tucked one half into the crack between the nearest door frame and the wall, leaving the ragged edge sticking out toward home.
+
+He stood there with the other half in his hand.
+
+He could be back in his own bed in time to hear Dad get up.
+
+He could hear him now, almost, the way he’d heard him that cold February night with the wonders lined up on the rug. The cough, and the little stretch of quiet afterward when Anthony had lain there under the covers waiting to hear Dad take another breath.
+
+He looked down at the paper.
+
+There had been a time when he could have read the pale blue lines on a piece of notebook paper by the light above his head. Now he had to bring it right up under his nose to see them.
+
+He folded it carefully along one of the lines and put it back in his pocket.
+
+Then he reached up under the corner of his jaw again.
+
+A flutter against the tips of his fingers, quick and steady.
+
+*One.*
+
+He brushed the ragged edge of the paper once with his fingertips and followed the bend around to the left, counting quietly to himself as the air grew colder still ahead.
 
 The mist hung thicker down here, cold against his cheeks and tasting sharply of copper, and his plain white sneakers made no sound at all on the pewter floor. Every hundred paces, the doors along the walls grew stranger and heavier—thick oak bound in black iron, slate slabs etched with faded symbols, narrow bronze hatches sealed shut with rivets. None of them breathed. None of them smelled like home. They felt like doors that hadn’t been opened in centuries.
 
@@ -2152,7 +2348,7 @@ Entire sheets of it fall soundlessly to the floor.
 
 The two gold-core crystals are the last to go.
 
-They hang a few inches apart in the considerable volume of empty space where the center of the cube has been, at approximately the height of JosephAnthony’s heart.
+They hang a few inches apart in the open volume of empty space where the center of the cube has been, at approximately the height of JosephAnthony’s heart.
 
 They pulse once, together.
 
