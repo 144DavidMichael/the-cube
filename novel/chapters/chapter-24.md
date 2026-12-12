@@ -2,13 +2,13 @@
 
 *Part Eight: The Meeting*
 
-November air leaks through the double-pane aluminum window frame, carrying the sharp scent of damp earth and distant oak smoke. Outside, the neighborhood lies buried beneath autumn darkness, but inside the converted spare bedroom, thirty-seven-year-old JosephAnthony exists within a closed universe of cold blue light and electric hum.
+November air leaks through the double-pane aluminum window frame, carrying the sharp scent of damp earth and distant oak smoke. Outside, the neighborhood lies buried beneath autumn darkness, but inside the converted spare bedroom, thirty-seven-year-old Elijah exists within a closed universe of cold blue light and electric hum.
 
 He rests his elbows on the laminate surface of his desk—a cheap hollow-core door salvaged years ago, now balanced precariously over two steel saw horses. His dark hair is combed back, neat despite the late hour, though a few stray strands catch the glow of the dual monitors. A neatly trimmed mustache frames a tight, deliberate mouth that hasn’t relaxed since sundown. He wears a faded gray zip hoodie pulled taut over his shoulders against the creeping chill. On his left wrist, the brushed steel of his watch glints as the second hand ticks forward with quiet, unyielding mechanical precision.
 
 Surrounding him on three walls are panels of dense, charcoal-colored acoustic foam. Under the harsh emission of the display screens, the foam absorbs the ambient light, casting deep, icy blue shadows into every corner of the small studio space. It is a chamber built for isolation, tailored specifically to isolate sound and eliminate room modes, yet tonight the silence feels heavier than usual.
 
-JosephAnthony stares at the screen. The Digital Audio Workstation software stretches across thirty-two inches of high-resolution glass. Rows of colorful audio tracks—crisp digital waveforms representing synthesized pads, metallic percussion, sub-bass oscillators, and fragmented field recordings—run horizontally across the display. A solid vertical line, the playhead, sits motionless at precisely 1:44.
+Elijah stares at the screen. The Digital Audio Workstation software stretches across thirty-two inches of high-resolution glass. Rows of colorful audio tracks—crisp digital waveforms representing synthesized pads, metallic percussion, sub-bass oscillators, and fragmented field recordings—run horizontally across the display. A solid vertical line, the playhead, sits motionless at precisely 1:44.
 
 For three weeks, this specific transition has remained unyielding. The drop at 1:44 is supposed to ground the entire composition, anchoring the ethereal upper frequencies to a visceral, physical foundation. Instead, every previous mix attempt resulted in mud—a dull, muddy rumble that collapsed the soundstage and smothered the rhythmic momentum.
 
@@ -16,7 +16,7 @@ He rolls his shoulders, feeling the tension locked along his spine. He reaches o
 
 He breathes out slowly, the breath visible for a fraction of a second in the cool room air. He leans forward, closing his eyes briefly to clear his visual field, relying entirely on his ears.
 
-With extreme care, JosephAnthony turns the stepped rotary knob just half a degree clockwise.
+With extreme care, Elijah turns the stepped rotary knob just half a degree clockwise.
 
 The physical click of the pot is imperceptible, but the internal DSP algorithm shifts instantly. He reaches for the spacebar and taps it.
 
@@ -28,13 +28,13 @@ It does not merely play through the twin studio monitors sitting on their isolat
 
 Then, the physical room responds.
 
-JosephAnthony opens his eyes. The cool blue light of the monitors flickers once, shifting hue toward a pale, lunar silver. The acoustic foam along the walls seems to recede into an infinite, starless distance, no longer acting as a boundary but as open space.
+Elijah opens his eyes. The cool blue light of the monitors flickers once, shifting hue toward a pale, lunar silver. The acoustic foam along the walls seems to recede into an infinite, starless distance, no longer acting as a boundary but as open space.
 
 Down on the floor, the faded carpet begins to tremble. Microscopic specks of dust, stray lint, and fine silica particles lift into the air, suspended by the acoustic pressure wave emanating from the subwoofer beneath the desk. But rather than scattering, the particles align themselves in real time along invisible force lines.
 
 The floorboards dissolve beneath his feet, replaced by a smooth plane of glowing, moonlit sand. Fine, pearlescent grains drift across the surface, responding to the thirty-two-hertz fundamental. They form perfect, intricate geometric lattice patterns—concentric circles intersected by crisp hexagonal grids that ripple outward from the center of the room.
 
-JosephAnthony freezes, his hands hovering inches above the desk. His pulse thuds against the strap of his wristwatch. He looks down at his worn canvas sneakers resting just millimeters above the vibrating sand.
+Elijah freezes, his hands hovering inches above the desk. His pulse thuds against the strap of his wristwatch. He looks down at his worn canvas sneakers resting just millimeters above the vibrating sand.
 
 The sound is no longer just coming from the speakers; it is propagating through the floorboards, through the legs of the hollow-core door desk, through his arms, and into his skull. The sub-bass note sustains itself, shimmering with harmonic overtones that seem to alter the air pressure in the room.
 
@@ -50,7 +50,7 @@ The playhead continues its journey past 1:44, carrying the heavy low-end note th
 
 The track reaches the end of the phrase, fading gradually into an extended reverb tail that drifts across the high frequencies like cold wind over stone. As the amplitude drops, the glowing sand beneath his feet settles back into static, intricate patterns, resting quietly on the floorboards as the last acoustic reflections die away into the dark.
 
-JosephAnthony sits in the blue monitor light, his fingers coming to rest gently on the smooth edge of the desk.
+Elijah sits in the blue monitor light, his fingers coming to rest gently on the smooth edge of the desk.
 
 ---
 

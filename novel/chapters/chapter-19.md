@@ -6,11 +6,11 @@ Not a slow fade like a dimmer switch turning down, not a flicker like a dying bu
 
 The tiny hospital room—the man in the bed, the six-year-old in his too-big coat, the nurse turning toward the door, the soft green line on the monitor—snapped out all at once, as if someone had pinched a candle flame between wet fingers.
 
-Then the jar beside it went dark. Then the jar beside that one. Then the entire low shelf, and the shelf above it, and the darkness raced upward and down the iron aisle like a fuse burning in reverse. Within two heartbeats, every single moment in every single jar across the Vault winked out—birthdays, storms, airport goodbyes, summer beaches—leaving only cold glass and wet metal in the sudden gloom. The warm smell of hospital floor wax vanished as if a window had been slammed shut, replaced instantly by the sharp, metallic chill of wet iron and ozone. A wave of dead, stagnant cold rolled off the blackened shelves, thick with the oily tang of scorched copper and old dust. The quiet hum of preserved lives died into an absolute, suffocating silence so heavy it pressed against J. Anthony’s eardrums like rising water.
+Then the jar beside it went dark. Then the jar beside that one. Then the entire low shelf, and the shelf above it, and the darkness raced upward and down the iron aisle like a fuse burning in reverse. Within two heartbeats, every single moment in every single jar across the Vault winked out—birthdays, storms, airport goodbyes, summer beaches—leaving only cold glass and wet metal in the sudden gloom. The warm smell of hospital floor wax vanished as if a window had been slammed shut, replaced instantly by the sharp, metallic chill of wet iron and ozone. A wave of dead, stagnant cold rolled off the blackened shelves, thick with the oily tang of scorched copper and old dust. The quiet hum of preserved lives died into an absolute, suffocating silence so heavy it pressed against Eli’s eardrums like rising water.
 
 And the walls opened their eyes.
 
-They opened everywhere at once, along the riveted iron uprights and in the dark spaces between the dead jars—thousands of them, pale and lit faintly from the inside, like the eyes of the wolf-things in the ash world, except these didn’t belong to creatures. They belonged to the room itself. Every single pale eye swiveled smoothly in the dark and locked straight onto J. Anthony, blinking out of sync in a silent, terrible rhythm.
+They opened everywhere at once, along the riveted iron uprights and in the dark spaces between the dead jars—thousands of them, pale and lit faintly from the inside, like the eyes of the wolf-things in the ash world, except these didn’t belong to creatures. They belonged to the room itself. Every single pale eye swiveled smoothly in the dark and locked straight onto Eli, blinking out of sync in a silent, terrible rhythm.
 
 He had looked too hard at the dream. He had named it out loud in the one place that survived on silence. Now the dream was looking back, and there was nowhere left to hide behind a shelf.
 
@@ -24,7 +24,7 @@ They weren’t the same as the four he had outrun in the ash world three years a
 
 They were the dream’s immune system, and he was the infection.
 
-J. Anthony whipped back toward the shelf and grabbed blindly for the small silver device beside the dark hospital jar. His fingers closed on empty air. The shelf was bare. Even the brass label had vanished into smooth cold iron.
+Eli whipped back toward the shelf and grabbed blindly for the small silver device beside the dark hospital jar. His fingers closed on empty air. The shelf was bare. Even the brass label had vanished into smooth cold iron.
 
 He ran, knowing without looking back that if a single gray hand touched his shoulder, he would never wake up in Trenton again.
 
@@ -34,7 +34,7 @@ Doors were flying off their brass hinges on both sides of the corridor, spinning
 
 Ahead, at the very end of the shattering corridor, hovered the ten-foot black cube—the way out, the only anchor left in a collapsing world.
 
-J. Anthony put his head down, his intact red-striped sleeves pumping hard at his sides, his patched left knee burning with every stride, and threw himself forward toward the black face with everything he had left.
+Eli put his head down, his intact red-striped sleeves pumping hard at his sides, his patched left knee burning with every stride, and threw himself forward toward the black face with everything he had left.
 
 The cube spun.
 
@@ -48,7 +48,7 @@ reached out toward his own mirror image, the dark face of the monolith radiating
 
 The cube’s slow heartbeat hum—the steady, comforting weight that had kept time with his pulse since the very first night—climbed higher and higher until it became a piercing, unbearable shriek that rattled his teeth.
 
-The silver-gold hairline edges had gone completely white-hot, blinding against the void, yet he had nowhere else to go. J. Anthony hit the spinning surface palms-first, expecting it to open, expecting to fall through into his bed.
+The silver-gold hairline edges had gone completely white-hot, blinding against the void, yet he had nowhere else to go. Eli hit the spinning surface palms-first, expecting it to open, expecting to fall through into his bed.
 
 For one terrible fraction of a second, he saw his own terrified eyes staring back at him out of the void black, framed by the intact red stripes on his sleeves and a thousand pale eyes behind his shoulders. The cube didn’t let him in.
 

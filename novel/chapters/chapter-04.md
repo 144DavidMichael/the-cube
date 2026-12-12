@@ -4,13 +4,13 @@
 
 He started a notebook.
 
-It was a green spiral one from Meijer, seventy sheets, college-ruled, with a cardboard back that bent slightly if you held it against your knees. He bought it with his own allowance on a Saturday morning while his mom, Anne, waited in the checkout lane with a cart of groceries. Back in his bedroom, he sat on the edge of the Red Wings comforter with a fat black marker and wrote DREAMS across the front cover in neat block letters.
+It was a green spiral one from Meijer, seventy sheets, college-ruled, with a cardboard back that bent slightly if you held it against your knees. He bought it with his own allowance on a Saturday morning while his mom, Sarah, waited in the checkout lane with a cart of groceries. Back in his bedroom, he sat on the edge of the Red Wings comforter with a fat black marker and wrote DREAMS across the front cover in neat block letters.
 
 He stared at the word for ten seconds, then drew one clean horizontal line straight through it. Underneath, he wrote DATA.
 
 That sounded more like something a scientist would keep. Scientists didn’t get scared of what they saw in the dark; they wrote it down and looked for patterns.
 
-Every morning, before he even swung his legs out from under the sheets, J. Anthony reached for the green notebook on his dresser and wrote down whatever was still sharp enough to hold onto. He kept a cheap Bic pen clipped to the wire spiral. In the cold of the early bedroom, the ink sometimes skipped across the paper, coming out pale gray until he scribbled a tight circle in the margin to warm the ballpoint up. His breath fogged faintly above the page as he wrote, and on the mornings when the dream had been close, the paper itself smelled for a few seconds like summer rain hitting hot cement.
+Every morning, before he even swung his legs out from under the sheets, Eli reached for the green notebook on his dresser and wrote down whatever was still sharp enough to hold onto. He kept a cheap Bic pen clipped to the wire spiral. In the cold of the early bedroom, the ink sometimes skipped across the paper, coming out pale gray until he scribbled a tight circle in the margin to warm the ballpoint up. His breath fogged faintly above the page as he wrote, and on the mornings when the dream had been close, the paper itself smelled for a few seconds like summer rain hitting hot cement.
 
 Road again, he wrote on the third morning, his handwriting cramped and slanted from writing against his knees. Pavers count = 41? Cube same. No sound. Knee hurt in dream AND after. Woke 1:44 AGAIN. Good sign??
 
@@ -18,7 +18,7 @@ On the blank pages between entries, he drew the cube from three different angles
 
 After school, he walked two blocks out of his way to the public library and dug through the shelves until he found a thick paperback about sleep with a cracked purple spine.
 
-The library smelled of radiator heat, old binding glue, and the wet wool of a dozen kids’ mittens drying along the metal register by the door. J. Anthony sat at the long oak table near the front window with his winter boots dripping into gray puddles on the linoleum tile. Above him, one of the fluorescent tubes ticked softly every few seconds. Outside, fat flakes of snow drifted past the glass so slowly they seemed to be thinking about whether to land.
+The library smelled of radiator heat, old binding glue, and the wet wool of a dozen kids’ mittens drying along the metal register by the door. Eli sat at the long oak table near the front window with his winter boots dripping into gray puddles on the linoleum tile. Above him, one of the fluorescent tubes ticked softly every few seconds. Outside, fat flakes of snow drifted past the glass so slowly they seemed to be thinking about whether to land.
 
 He opened the purple-spined book to the middle and read until his eyes ached.
 
@@ -26,13 +26,13 @@ The book said that dreams happened mostly during a stage of sleep called REM, wh
 
 Lucid, the book called it.
 
-J. Anthony whispered the word under his breath at the library table. He liked the sound of it. It sounded like light coming through ice.
+Eli whispered the word under his breath at the library table. He liked the sound of it. It sounded like light coming through ice.
 
 According to the purple book, the trick was building a habit while you were awake so your brain would carry the habit into sleep. It suggested checking things that tended to break in dreams: clocks, printed words, and light switches. In a dream, the author wrote, light switches rarely change the light.
 
-So J. Anthony practiced.
+So Eli practiced.
 
-At home, between homework and dinner, he paused in the kitchen doorway, held up both hands in front of his face, and counted his fingers quietly while asking himself, Am I awake? He walked past the hall bathroom and flipped the switch off and back on, watching the bulb obey, testing the world to see if it stayed solid. His dad, Joseph Anthony, Sr., caught him doing it once from the brown recliner and raised an eyebrow over his mug, but didn’t say anything. J. Anthony just smiled quickly and went upstairs.
+At home, between homework and dinner, he paused in the kitchen doorway, held up both hands in front of his face, and counted his fingers quietly while asking himself, Am I awake? He walked past the hall bathroom and flipped the switch off and back on, watching the bulb obey, testing the world to see if it stayed solid. His dad, Elijah, Sr., caught him doing it once from the brown recliner and raised an eyebrow over his mug, but didn’t say anything. Eli just smiled quickly and went upstairs.
 
 For eight nights, nothing happened. He dreamed ordinary, tangled scraps—forgetting his locker combination, walking down a school hallway that turned into the Meijer cereal aisle—and woke up irritated, writing Nothing and 0 in the green notebook.
 
@@ -58,7 +58,7 @@ The cube was waiting. It hung over the empty black air at the exact height of hi
 
 The low hum didn’t wait for him to hold out his palm this time. It traveled straight up through the empty air, into the final concrete slab, and vibrated gently through the rubber soles of his sneakers, keeping slow, steady time with his pulse. And along every razor-straight edge, the hairline thread of light had warmed a shade—no longer mostly cold silver, but shifting noticeably toward gold.
 
-“I came back,” J. Anthony told it.
+“I came back,” Eli told it.
 
 His voice sank into the void black without an echo, swallowed cleanly as before.
 

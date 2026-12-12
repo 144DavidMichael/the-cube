@@ -2,7 +2,7 @@
 
 The hall went on forever in both directions.
 
-J. Anthony stood just inside the off-white bedroom door for a long time without taking a second step, his sneakers planted at the edge of the threshold while the gray light settled around his shoulders. Behind him, the door he had stepped through stayed propped open against the void, framing the distant handlebars of his bike on the forty-first slab. Ahead of him, and to his left, and to his right, the corridor stretched out until the perspective narrowed into mist and disappeared.
+Eli stood just inside the off-white bedroom door for a long time without taking a second step, his sneakers planted at the edge of the threshold while the gray light settled around his shoulders. Behind him, the door he had stepped through stayed propped open against the void, framing the distant handlebars of his bike on the forty-first slab. Ahead of him, and to his left, and to his right, the corridor stretched out until the perspective narrowed into mist and disappeared.
 
 There was no ceiling he could see—only a soft, sourceless television-gray that thinned and faded upward into nothing, like looking up into low fog over Lake Erie when you couldn’t tell where the water ended and the sky began. Beneath his rubber soles, the floor was smooth and cool, the dull silver-gray of old pewter. When he shifted his weight and tapped his toe against it, it gave back no echo at all.
 
@@ -30,7 +30,7 @@ He walked. His sneakers made no sound on the cool floor, no matter how firmly he
 
 He looked back once, just to make sure he hadn’t lost the way out. Far behind him, tiny as a postage stamp in the gray mist, the off-white bedroom door was still visible, a pale rectangle anchored in the pewter wall. Knowing it was there made his chest loosen a fraction.
 
-It was not a friendly place. J. Anthony understood that right away, without anyone having to tell him. The Endless Hall did not welcome him, and it didn’t care that he was ten years old or why he had come. It simply allowed him—the way the Atlantic Ocean his dad used to fly over allowed a swimmer to stay afloat as long as he respected the depth.
+It was not a friendly place. Eli understood that right away, without anyone having to tell him. The Endless Hall did not welcome him, and it didn’t care that he was ten years old or why he had come. It simply allowed him—the way the Atlantic Ocean his dad used to fly over allowed a swimmer to stay afloat as long as he respected the depth.
 
 And yet.
 
@@ -42,7 +42,7 @@ He kept walking, letting his eyes move from color to color, because in the Endle
 
 Farther down on the left, he slowed without meaning to.
 
-Set slightly back from the line of the wall was a door that looked as though a fire had tried to eat its way out from the other side. Its frame was blackened with soot and blistered with scorch marks, the wood charred down to dark scales. Even from six feet away, J. Anthony could feel a dry, stale heat radiating off the threshold, and from somewhere deep behind the scorched panels came a low, rhythmic sound—heavy and wet and patient, like something enormous breathing in its sleep.
+Set slightly back from the line of the wall was a door that looked as though a fire had tried to eat its way out from the other side. Its frame was blackened with soot and blistered with scorch marks, the wood charred down to dark scales. Even from six feet away, Eli could feel a dry, stale heat radiating off the threshold, and from somewhere deep behind the scorched panels came a low, rhythmic sound—heavy and wet and patient, like something enormous breathing in its sleep.
 
 A small, cold knot tightened in his stomach. He kept his eyes on the scorched frame until he was well past it, and didn’t breathe out fully until the gray mist swallowed the soot behind him.
 
@@ -52,7 +52,7 @@ A hundred paces farther on, he stopped.
 
 In front of him, set cleanly into the warm wall on his right, was a door painted the soft, clear blue of a robin’s egg. There were no scorch marks on it, no frost, no heavy iron bolts. Its edges gave off a gentle, steady warmth, like a mug of tea held between both palms.
 
-J. Anthony stood there for a long moment, looking at the painted grain. Back in Trenton, he had spent four years wishing quietly into his pillow without ever expecting the dark to answer. Here, for the first time, it felt as though the wall itself were waiting to hear what he actually wanted. He didn’t knock. He didn’t reach for a handle that wasn’t there. He stood square in front of the robin’s-egg door with his hands hanging loose at his sides, closed his eyes for one beat, and thought—as hard and as clearly as he had ever thought anything in his life:
+Eli stood there for a long moment, looking at the painted grain. Back in Trenton, he had spent four years wishing quietly into his pillow without ever expecting the dark to answer. Here, for the first time, it felt as though the wall itself were waiting to hear what he actually wanted. He didn’t knock. He didn’t reach for a handle that wasn’t there. He stood square in front of the robin’s-egg door with his hands hanging loose at his sides, closed his eyes for one beat, and thought—as hard and as clearly as he had ever thought anything in his life:
 
 Please let there be something in here that fixes him.
 

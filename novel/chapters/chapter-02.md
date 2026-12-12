@@ -16,11 +16,11 @@ The chain ticked softly inside its guard when he eased off for a half-second, a 
 
 Behind him, twin beams of headlights swept across the pale grass and stretched his shadow long down the sidewalk in front of his tire.
 
-J. Anthony glanced over his shoulder. The family car was rolling slowly along the curb half a block back, keeping pace without crowding him. Its tires made no sound against the asphalt, and the engine didn’t rumble the way it usually did when his dad let it idle in the driveway. Through the bright glare on the windshield, he could make out only the dark silhouettes of his parents—his mom, Anne, at the wheel, and his dad, Joseph Anthony, Sr., in the passenger seat. Neither of them was shouting, and neither looked frightened. Both of them were leaning slightly forward, their arms raised toward the glass, pointing straight ahead past his handlebars.
+Eli glanced over his shoulder. The family car was rolling slowly along the curb half a block back, keeping pace without crowding him. Its tires made no sound against the asphalt, and the engine didn’t rumble the way it usually did when his dad let it idle in the driveway. Through the bright glare on the windshield, he could make out only the dark silhouettes of his parents—his mom, Sarah, at the wheel, and his dad, Elijah, Sr., in the passenger seat. Neither of them was shouting, and neither looked frightened. Both of them were leaning slightly forward, their arms raised toward the glass, pointing straight ahead past his handlebars.
 
 Home is that way, their hands seemed to say. Keep going.
 
-They weren’t chasing him. They were showing him the line, the way his dad used to stand at the end of the driveway with his coffee mug before 1996, nodding once when J. Anthony finally kept both feet up off the training-wheel bracket. He couldn’t hear a word through the windshield, could only see the steady gesture of their hands and the dark shapes of their shoulders, guiding him down the block.
+They weren’t chasing him. They were showing him the line, the way his dad used to stand at the end of the driveway with his coffee mug before 1996, nodding once when Eli finally kept both feet up off the training-wheel bracket. He couldn’t hear a word through the windshield, could only see the steady gesture of their hands and the dark shapes of their shoulders, guiding him down the block.
 
 He gave a small nod back, gripped the rubber handles tighter, and stood up out of the saddle to build speed.
 
@@ -36,7 +36,7 @@ He heard it before he felt it—a quick, tight zzzt, like a jacket zipper yanked
 
 The toothed metal edge of the pedal sliced straight down through the black sweatpants and into the skin underneath, opening a neat vertical cut a little under two inches long. For one heartbeat there was nothing at all except the sudden shock of air against the tear. Then the heat arrived, sharp and stinging, followed by a warm, wrong wetness spreading outward through the cotton around his kneecap.
 
-J. Anthony jammed his right heel back onto the coaster brake. The rear tire skidded a foot across the dry slabs and stopped near the edge of the grass. He didn’t cry. He didn’t call out toward the car. He set his right foot down on the curb to steady the frame and looked straight at his left leg. The slit in the black cloth was clean and vertical, already darkening at the edges as blood welled up to meet the night air.
+Eli jammed his right heel back onto the coaster brake. The rear tire skidded a foot across the dry slabs and stopped near the edge of the grass. He didn’t cry. He didn’t call out toward the car. He set his right foot down on the curb to steady the frame and looked straight at his left leg. The slit in the black cloth was clean and vertical, already darkening at the edges as blood welled up to meet the night air.
 
 He stared at it, his chest tight and strangely clear, and thought, This is going to scar.
 
@@ -46,7 +46,7 @@ First, the slab directly ahead of his front wheel tilted upward—an inch, then 
 
 Dry grit and tiny pebbles sifted down from the undersides of the rising slabs, pattering softly onto the empty dirt trench below. With the dust came a sudden, unmistakable smell—summer rain hitting hot cement in the middle of August, thick and mineral and completely real, cutting straight through the seasonless air.
 
-J. Anthony looked back over his shoulder.
+Eli looked back over his shoulder.
 
 The headlights were gone. The family car was gone. The Brannigans’ maple tree, the dark porches, the corner streetlights—all of it had vanished into the quiet behind him, as if someone had reached down and switched off a projector. There was no street left behind his rear tire, only the edge of the first lifted paver hanging over black air, and the pale road climbing steadily ahead of him into the dark.
 
@@ -54,7 +54,7 @@ His left knee throbbed with every beat of his pulse, warm and sticky inside the 
 
 He didn’t sit down on the concrete and wait to wake up.
 
-J. Anthony swung his leg back over the crossbar, careful not to bend his left knee too sharply, and got back on the bike.
+Eli swung his leg back over the crossbar, careful not to bend his left knee too sharply, and got back on the bike.
 
 He didn’t really decide to do it; his feet simply found the pedals again—the right foot strong, the left foot resting light on the edge—and pushed forward. The moment his front tire rolled onto the first lifted slab, the concrete answered with a low, hollow note—thummm—like someone knocking gently with a knuckle on the closed lid of a grand piano.
 

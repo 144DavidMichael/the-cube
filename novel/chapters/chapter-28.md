@@ -4,7 +4,7 @@ His arms close on nothing.
 
 The palms of his hands come to rest against the sides of his own rib cage, his elbows drawing in farther than he expects them to travel.
 
-For a long moment JosephAnthony stands in the middle of the chamber holding the precise shape of a child who is no longer there.
+For a long moment Elijah stands in the middle of the chamber holding the precise shape of a child who is no longer there.
 
 He can feel the dampness of the shirt against his stomach. There is still a little warmth in the cup of his right hand where it has rested against the back of the boy’s head. In the gold light immediately in front of his face, the last few particles of the child travel upward, very slowly, like snow caught in the light above a front porch.
 
@@ -30,7 +30,7 @@ Entire sheets of it fall soundlessly to the floor.
 
 The two gold-core crystals are the last to go.
 
-They hang a few inches apart in the open volume of empty space where the center of the cube has been, at approximately the height of JosephAnthony’s heart.
+They hang a few inches apart in the open volume of empty space where the center of the cube has been, at approximately the height of Elijah’s heart.
 
 They pulse once, together.
 
@@ -44,7 +44,7 @@ He becomes aware of a small, tinny sound coming out of the earcups, and it takes
 
 The bass line is exactly as wrong as it was an hour ago.
 
-JosephAnthony lowers his arms.
+Elijah lowers his arms.
 
 They feel extraordinarily heavy, the way his arms feel coming out of one of the Great Lakes after a long swim, in the first few steps up the beach when the water is no longer supporting any part of his weight.
 
@@ -62,7 +62,7 @@ He blinks.
 
 The carpet is clean.
 
-JosephAnthony looks at his arms. He turns his hands over slowly in the blue light, examining the little creases in his palms, the pale calluses at the bases of his fingers.
+Elijah looks at his arms. He turns his hands over slowly in the blue light, examining the little creases in his palms, the pale calluses at the bases of his fingers.
 
 *Was he ever real?*
 
@@ -84,7 +84,7 @@ Maybe he was a glitch. A corrupted file left running somewhere in the back of a 
 
 Until the heart was mended and the error had nothing left to run on.
 
-JosephAnthony looks at the faint reflection of a thirty-seven-year-old man in the dark glass of the window.
+Elijah looks at the faint reflection of a thirty-seven-year-old man in the dark glass of the window.
 
 *And if the boy was a glitch, what does that make me?*
 
@@ -98,15 +98,15 @@ One particular grain of sand.
 
 The measurement problem.
 
-For the better part of a hundred years, people far better equipped than JosephAnthony to answer the question have been unable to agree on precisely how a wave of possibilities becomes a fact.
+For the better part of a hundred years, people far better equipped than Elijah to answer the question have been unable to agree on precisely how a wave of possibilities becomes a fact.
 
 He looks down at the little patch of gray carpet beside his foot.
 
 He decides he doesn’t need to solve it tonight.
 
-Down the hall, very faintly, Gabriela murmurs in her sleep.
+Down the hall, very faintly, Phoebe murmurs in her sleep.
 
-There is a little intake of breath afterward, the one that occasionally precedes a larger disturbance in the sleeping arrangements of the house. JosephAnthony listens for it to develop.
+There is a little intake of breath afterward, the one that occasionally precedes a larger disturbance in the sleeping arrangements of the house. Elijah listens for it to develop.
 
 The baby settles.
 
@@ -118,7 +118,7 @@ He can follow the slow, laborious progress of the old yellow Labrador through tw
 
 From underneath his cover by the kitchen window, Mordy whistles one soft note.
 
-A little warm air moves through the register at JosephAnthony’s feet.
+A little warm air moves through the register at Elijah’s feet.
 
 The house breathes.
 

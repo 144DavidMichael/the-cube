@@ -12,7 +12,7 @@ He was drenched in cold sweat from his collar to his ankles. His heart was hamme
 
 When he finally pushed himself up onto one elbow, he saw his left knee.
 
-The dull-black square patch his mom, Anne, had sewn over the old tear was pushed aside at the edge, and the scar beneath it—the straight vertical line the pedal had cut when he was ten—had split open again, sending a thin, bright line of fresh blood trickling down his shin toward his white sneaker.
+The dull-black square patch his mom, Sarah, had sewn over the old tear was pushed aside at the edge, and the scar beneath it—the straight vertical line the pedal had cut when he was ten—had split open again, sending a thin, bright line of fresh blood trickling down his shin toward his white sneaker.
 
 And his sweatshirt—the black one, his favorite one—was missing a sleeve.
 
@@ -24,7 +24,7 @@ The frayed threads rasped against his goosefleshed skin as he shifted his weight
 
 He sat staring at the ragged, singed black threads over his bare shoulder until his eyes watered in the dim red glow of 1:44. He knew where the rest of it was. He knew without having to guess. It was out there somewhere, in some world behind a handleless door—caught in the dark between rooms, or tangled in the jaws of something gray. Or maybe somewhere stranger still, somewhere it had already been found and folded away inside a glove box he wouldn’t own for another twenty-four years.
 
-J. Anthony sat up slowly on the carpet, wrapped his left arm across his ribs, and closed his eyes as tightly as he could. He counted his breaths—in for four, out for four—trying to summon the hiss of tires on dry concrete, the hollow thummm of the first lifted paver.
+Eli sat up slowly on the carpet, wrapped his left arm across his ribs, and closed his eyes as tightly as he could. He counted his breaths—in for four, out for four—trying to summon the hiss of tires on dry concrete, the hollow thummm of the first lifted paver.
 
 Nothing came. Only the ordinary, flat black behind his eyelids, empty as a shut closet.
 
@@ -42,7 +42,7 @@ The heavy scent of floor wax and old dust hung thick in the study hall, punctuat
 
 In eighth-grade English, when they were assigned a short story, he wrote about a boy who traveled across a hundred worlds looking for a way to steal a healthy heart from another place, only to get locked outside the door forever. Mrs. Dunleavy gave him an A, circled the last paragraph, and wrote Wow! in bright red pen across the top margin.
 
-He kept the paper folded inside his binder for the rest of eighth grade, reading the red ink over whenever the afternoons felt too quiet and ordinary. J. Anthony smiled politely, tucked the paper into his folder, and never told her a single word of it was true.
+He kept the paper folded inside his binder for the rest of eighth grade, reading the red ink over whenever the afternoons felt too quiet and ordinary. Eli smiled politely, tucked the paper into his folder, and never told her a single word of it was true.
 
 Outside, the January wind rattled the frost ferns on his windowpane, indifferent and cold. He was thirteen. Down the hall behind his parents’ closed door, his dad’s heart was still beating in the dark. And his own heart, he realized—sitting there on the cold bedroom floor with one bare arm and a thin line of blood drying on his left shin—had just broken for the second time.
 

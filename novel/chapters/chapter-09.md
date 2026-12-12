@@ -4,15 +4,15 @@ The first thing he stole was a marble.
 
 It came from a market in a world where nothing quite touched the ground. Everything floated three or four inches above the worn cobblestones—the wooden stalls with their striped awnings, the woven baskets stacked with glass jars, even the low stools where old men sat arguing quietly over boards set with pieces for something like checkers. When a customer leaned an elbow on a counter to inspect a tray of spices, the entire stall dipped half an inch and swayed gently back into place, so the whole market moved like wooden boats moored together at a dock.
 
-J. Anthony had slipped through a mustard-yellow door near the middle of the Endless Hall, expecting another quiet garden or empty ruin. Instead he had stepped straight into lantern gold and noise.
+Eli had slipped through a mustard-yellow door near the middle of the Endless Hall, expecting another quiet garden or empty ruin. Instead he had stepped straight into lantern gold and noise.
 
 Lanterns hung from nothing at all, bobbing gently at shoulder height above the narrow lanes, casting warm amber pools over the crowd. The air smelled thick and rich—cinnamon, wet hemp rope, woodsmoke, and the sharp, sweet tang of a purple fruit that fizzed like root beer whenever a vendor sliced it open with a curved knife. Merchants called out in high, reedy voices that sounded like wind whistling through a rusted screen door, haggling over woven cloth and brass keys and bottles of dark oil.
 
-J. Anthony stayed low. After the ash world and the Hunters, he didn’t walk down the middle of anywhere anymore. He slid along the edges of the crowd, keeping his black sweatpants and intact red-striped sweatshirt tucked into the cool, dim spaces underneath the floating stalls, where the air smelled of dry sawdust and spilled grain.
+Eli stayed low. After the ash world and the Hunters, he didn’t walk down the middle of anywhere anymore. He slid along the edges of the crowd, keeping his black sweatpants and intact red-striped sweatshirt tucked into the cool, dim spaces underneath the floating stalls, where the air smelled of dry sawdust and spilled grain.
 
 He paused beneath a spice-and-trinket stall near a cross-lane, resting his chin near his knees while boots and sandals drifted past at eye level. Above the edge of the wooden counter, just inches from his forehead, sat a shallow ceramic bowl filled with glass marbles. Beside the bowl, propped against a tin scale, a stall keeper had chalked a price onto a small black slate in curling, unfamiliar numbers.
 
-As J. Anthony squinted up at the chalk, the unfamiliar curls seemed to settle and sharpen into something his eyes knew how to read: 1.44.
+As Eli squinted up at the chalk, the unfamiliar curls seemed to settle and sharpen into something his eyes knew how to read: 1.44.
 
 No dollar sign. Just 1.44, white chalk on dark slate.
 
@@ -24,7 +24,7 @@ He didn’t mean to steal it. He had only wanted to look closely at the swirling
 
 A tall buyer in a heavy wool cloak bumped the corner of the floating stall as he turned. The counter tilted like a skiff hitting a wake. The blue-green marble hopped over the lip of the bowl, rolled silently off the wood, and dropped straight through the three-inch gap under the overhang.
 
-It landed squarely in J. Anthony’s open palm, cool and slightly heavy. His fingers closed over it before he even thought about moving.
+It landed squarely in Eli’s open palm, cool and slightly heavy. His fingers closed over it before he even thought about moving.
 
 Nobody shouted. Above his head, the buyer paid in flat copper tokens and walked away. The vendor wiped the counter with a rag and went back to calling into the lane. Nobody had looked down. Nobody had seen.
 
@@ -40,7 +40,7 @@ For a while he could pick out the little whistle at the end of each long, slow b
 
 Something took two short sniffs.
 
-Anthony stood still.
+Eli stood still.
 
 A thin line of blue-green light showed between the fingers of his closed fist, bright enough to light up the white fuzz on the inside of his sweatshirt pocket. He eased his fingers apart a little and looked down into the glass.
 
@@ -64,6 +64,8 @@ Under his fingers the little storm went around and around.
 
 It was about forty steps, he figured, from where he was crouched to the first door on the other side of the long black scorch on the floor. He worked his way over to the opposite wall and waited there until the breathing settled down again.
 
+The floor on that side was cold in a different way, the iron cold of a basement stairwell, and the pewter had a grain to it that he could feel through his soles, like the groove of a record.
+
 Then he got up.
 
 He put the outside edge of his right sneaker down first, rolled his weight slowly across the ball of his foot and let his heel settle last. He had learned how to do it getting past the bedroom doors at home on his way downstairs to watch the Red Wings when a game went into overtime.
@@ -75,6 +77,8 @@ In with the door. Out with the door.
 At nineteen he was directly across from it.
 
 A faint scratch of claws moved along the wood, low down near the floor, and a breath of warm air carrying the smell of ash and burnt wiring slipped out underneath it.
+
+The scorched edges of the door glowed a dull orange for an instant, the way a stove burner does when somebody turns it on, and then went dark.
 
 His left foot was still in the air.
 
@@ -106,7 +110,7 @@ Sitting squarely in the center of his pillow, two inches from his nose, was the 
 
 Inside the glass, a tiny bank of gray clouds turned slowly, and as he stared at it without breathing, a pinprick of silver lightning flashed once inside the core.
 
-J. Anthony stared at it for a full minute without touching it. His left knee ached faintly under the Red Wings sheets. Slowly, he reached out and picked the marble up. It was cool and solid and unmistakably real. He climbed out of bed, pulled open the bottom drawer of his dresser, hid the marble deep inside a rolled-up pair of gym socks at the back, and then lay awake the entire next night from pure, electric excitement.
+Eli stared at it for a full minute without touching it. His left knee ached faintly under the Red Wings sheets. Slowly, he reached out and picked the marble up. It was cool and solid and unmistakably real. He climbed out of bed, pulled open the bottom drawer of his dresser, hid the marble deep inside a rolled-up pair of gym socks at the back, and then lay awake the entire next night from pure, electric excitement.
 
 If a marble could cross the threshold from the hall into his bedroom, then the worlds weren’t locked behind glass after all. Maybe the Light World hadn’t worked because he hadn’t known how to take something small enough, quiet enough, without the world noticing.
 
@@ -124,7 +128,7 @@ Within a month, the back of his sock drawer held a secret collection no one else
 
 Yet every single treasure that appeared on his pillow in the morning was a toy. A wonder. A small, impossible trick that belonged in a magic show, not a medicine cabinet. None of it had anything to do with valves or arteries or a man sitting carefully in a brown recliner.
 
-One cold night late in February, J. Anthony didn’t go to sleep at all.
+One cold night late in February, Eli didn’t go to sleep at all.
 
 He waited until the house was completely still and the red digits on his clock radio showed 1:44. Then he climbed out of bed, sat cross-legged on the braided rug beside his dresser, and laid all of his stolen treasures out in a neat row on the floorboards in front of him.
 
@@ -132,9 +136,9 @@ The blue-green storm marble sat on the left. Beside it rested the warm gray feat
 
 He looked at them for a long time, his chin resting on his knuckles, feeling the cold draft creeping under the window frame against his ankles. Outside, a snowplow scraped distantly down a main road two blocks over. Inside, the house held its breath.
 
-Down the hall, behind his parents’ closed door, his dad, Joseph Anthony, Sr., coughed—a dry, tight cough that shook twice and stopped.
+Down the hall, behind his parents’ closed door, his dad, Elijah, Sr., coughed—a dry, tight cough that shook twice and stopped.
 
-J. Anthony held his breath, every muscle in his shoulders locked, counting seconds in his head until the silence settled back over the hallway and stayed settled.
+Eli held his breath, every muscle in his shoulders locked, counting seconds in his head until the silence settled back over the hallway and stayed settled.
 
 When he finally let his breath out, the cold in the room felt sharper than before. All that sneaking through markets, all those rules learned in the dark, and none of it could reach past that closed bedroom door.
 

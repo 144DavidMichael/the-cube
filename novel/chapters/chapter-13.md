@@ -2,7 +2,7 @@
 
 He did not go back to the Endless Hall that night.
 
-He stayed curled in the back seat of the dark sedan while the man finally lifted his forehead off the steering wheel, backed out of parking space 47, and drove slowly home through empty streets. When the garage door rumbled open and the engine clicked off, J. Anthony waited until the interior lights faded and the heavy door to the mudroom clicked shut behind his older self.
+He stayed curled in the back seat of the dark sedan while the man finally lifted his forehead off the steering wheel, backed out of parking space 47, and drove slowly home through empty streets. When the garage door rumbled open and the engine clicked off, Eli waited until the interior lights faded and the heavy door to the mudroom clicked shut behind his older self.
 
 Then he eased out of the back seat, closed the car door softly, and sat down alone in the dark garage on the cold concrete floor with his arms wrapped around his knees.
 
@@ -10,7 +10,7 @@ The concrete was cold enough to ache straight through the fabric of his black sw
 
 The garage smelled of old motor oil, stale lawn-mower gas, and the damp paper bag of rock salt slumped against the baseboard by the door. Along the cinderblock wall sat a row of plastic storage totes, a snow shovel with a chipped aluminum edge, and a pair of small pink sidewalk-chalk buckets tucked beside the recycle bin. Even in the dark, the garage felt like a room where a whole life was being stacked up one season at a time. Somewhere beneath his sneakers, in the basement of this future house, the furnace thumped on, sending a dull, familiar vibration up through the slab, and the whole house seemed to settle down around him like a big animal lying down for the night.
 
-J. Anthony rested his chin on his knees—careful of the tender line on his left kneecap—and stared at the closed door to the kitchen.
+Eli rested his chin on his knees—careful of the tender line on his left kneecap—and stared at the closed door to the kitchen.
 
 “I can’t fix Dad,” he said out loud into the cold garage.
 
@@ -22,17 +22,17 @@ He sat with the quiet weight of that truth for a long time, listening to the win
 
 He thought about guardian angels.
 
-Specifically, he thought about the laminated holy card from Grandma Tilly’s funeral earlier that spring—the one he kept hidden in the back of his sock drawer right beside the storm marble. On the front of the card, painted in soft, faded colors, a tall angel with big white wings stood with its hands held gently over two small children walking across a rickety wooden bridge above dark water. Beneath the picture, in neat gold print, was the same promise she had whispered against his chest when he was six.
+Specifically, he thought about the laminated holy card from Grandma Martha’s funeral earlier that spring—the one he kept hidden in the back of his sock drawer right beside the storm marble. On the front of the card, painted in soft, faded colors, a tall angel with big white wings stood with its hands held gently over two small children walking across a rickety wooden bridge above dark water. Beneath the picture, in neat gold print, was the same promise she had whispered against his chest when he was six.
 
-J. Anthony didn’t feel anything like an angel. He felt the winter cold creeping up from the concrete into his hips and the tight, fresh scar pulling under his left knee. He felt like a ten-year-old kid in black sweatpants with red stripes down the sleeves who had been sneaking around other people’s worlds taking dropped marbles and pebbles.
+Eli didn’t feel anything like an angel. He felt the winter cold creeping up from the concrete into his hips and the tight, fresh scar pulling under his left knee. He felt like a ten-year-old kid in black sweatpants with red stripes down the sleeves who had been sneaking around other people’s worlds taking dropped marbles and pebbles.
 
 But angels didn’t have to be perfect, did they?
 
-Grandma Tilly sure hadn’t been perfect. She swore under her breath at the Detroit Tigers on the kitchen radio whenever the bullpen blew a lead in the eighth inning, and she cheated shamelessly at euchre when nobody was watching her hand, slipping a bower off the bottom of the deck with a straight face. She hadn’t been a saint. She had just stayed. When everyone else was too scared to sit in the dark bedroom in 1996, she had sat on the edge of his mattress, clicked her wooden rosary beads, and laid her warm, heavy hand over his ribs until he fell asleep.
+Grandma Martha sure hadn’t been perfect. She swore under her breath at the Detroit Tigers on the kitchen radio whenever the bullpen blew a lead in the eighth inning, and she cheated shamelessly at euchre when nobody was watching her hand, slipping a bower off the bottom of the deck with a straight face. She hadn’t been a saint. She had just stayed. When everyone else was too scared to sit in the dark bedroom in 1996, she had sat on the edge of his mattress, clicked her wooden rosary beads, and laid her warm, heavy hand over his ribs until he fell asleep.
 
-They just had to stay. That was the whole secret. Even when the house smelled of hospital soap and nobody knew what to say at dinner, Grandma Tilly had stayed in the room until his breathing slowed down. Even when you couldn’t fix the thing that broke, you could still stand in the doorway so nobody had to face the dark by themselves. You didn’t need wings or a miracle; you just had to refuse to leave the room.
+They just had to stay. That was the whole secret. Even when the house smelled of hospital soap and nobody knew what to say at dinner, Grandma Martha had stayed in the room until his breathing slowed down. Even when you couldn’t fix the thing that broke, you could still stand in the doorway so nobody had to face the dark by themselves. You didn’t need wings or a miracle; you just had to refuse to leave the room.
 
-“I’ll keep you safe,” J. Anthony whispered to the closed mudroom door. “You won’t even know I’m here. I’ll do it in secret.”
+“I’ll keep you safe,” Eli whispered to the closed mudroom door. “You won’t even know I’m here. I’ll do it in secret.”
 
 He sat still for a moment, thinking about the long nights ahead—between Trenton and here, between ten years old and thirty-seven. If he was going to do this properly, like a real job instead of wandering from door to door hoping to get lucky, he needed something to call it.
 
@@ -46,7 +46,7 @@ Not because he was good, or holy, or anything close to a saint. He knew better t
 
 And as he spoke the word into the dark garage, something warm bloomed in the air right above his head.
 
-J. Anthony blinked and looked up.
+Eli blinked and looked up.
 
 Floating three inches above his dark hair, a faint ring of gold light hung steady in the cold garage air, soft as the glow of a hallway nightlight, turning very, very slowly. It wasn’t blinding. It didn’t chase away the shadows in the corners, yet its gentle amber warmth touched the dark oil stain on the concrete floor, the chrome handlebars of two children’s bicycles hanging from hooks on the drywall, and the backs of his own small hands resting on his knees.
 
@@ -54,7 +54,7 @@ It felt warm on his scalp, like summer sun coming through a rolled-up car window
 
 He watched the slow turn of the gold ring for ten seconds, his breath steady and unhurried, feeling the quiet warmth settle over his forehead like a hand laid gently on his hair. It didn’t feel like magic. It felt like a promise that had finally found a shape. He didn’t know where the light had come from, and for the first time since he was six years old, he realized he didn’t need to know.
 
-“Okay,” said J. Anthony, very quietly, pushing himself up off the cold concrete floor with one hand on the fender of the car. “Okay. Let’s go.”
+“Okay,” said Eli, very quietly, pushing himself up off the cold concrete floor with one hand on the fender of the car. “Okay. Let’s go.”
 
 The gold ring followed him silently toward the mudroom door, turning slow and steady above his head as the watch began.
 

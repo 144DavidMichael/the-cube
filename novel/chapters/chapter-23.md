@@ -1,18 +1,18 @@
 # Chapter 23: The Schism
 
-The basement smelled of damp concrete, ozone, and the chemical bite of freshly cured acrylic solvent. It was a space that lived entirely below the waterline of the world, illuminated only by a single bare bulb dangling from a braided cord and the sharp blue pinpricks of a digital multimeter. Here, at twenty-two, J. Anthony existed in a state of suspended animation, balanced precariously between the exhaustion of his graduate coursework and the obsessive pull of an idea that refused to let him sleep.
+The basement smelled of damp concrete, ozone, and the chemical bite of freshly cured acrylic solvent. It was a space that lived entirely below the waterline of the world, illuminated only by a single bare bulb dangling from a braided cord and the sharp blue pinpricks of a digital multimeter. Here, at twenty-two, Eli existed in a state of suspended animation, balanced precariously between the exhaustion of his graduate coursework and the obsessive pull of an idea that refused to let him sleep.
 
 On the center of a sagging white plastic folding table sat the construct.
 
 It was a small, tabletop scale model of the box—a six-inch cube constructed from panels of opaque black acrylic. It was built to test structural proportions before he ever committed to the full-scale enclosure he mapped late at night in his grid notebooks. He had welded the seams himself using a syringe of liquid solvent, but his hands had lacked absolute precision. At the upper right edge, where the top face met the side wall, there was a hairline discrepancy. An uneven open joint, no wider than a thumbnail’s edge, stuck out just enough to prevent the corner from sealing perfectly flush.
 
-Anthony leaned over the table, his arms propped against the scuffed plastic surface. The overhead light caught the glossy sheen of the dark plastic. reflected back at him was a shallow, distorted image of his own face. It was the face of a twenty-two-year-old man: clean-shaven, pale, with dark circles bruised beneath eyes that had spent forty-eight continuous hours staring at equations and schematic diagrams. The glossy black acrylic mirrored his features with cold clarity, softening the edges of his jaw but sharpening the tired intensity in his gaze.
+Eli leaned over the table, his arms propped against the scuffed plastic surface. The overhead light caught the glossy sheen of the dark plastic. reflected back at him was a shallow, distorted image of his own face. It was the face of a twenty-two-year-old man: clean-shaven, pale, with dark circles bruised beneath eyes that had spent forty-eight continuous hours staring at equations and schematic diagrams. The glossy black acrylic mirrored his features with cold clarity, softening the edges of his jaw but sharpening the tired intensity in his gaze.
 
 He stared at the small box, waiting.
 
 The room was utterly devoid of sound. The tabletop build made no hum, no vibration, no low-frequency resonance. It sat there, an inert block of polished synthetic resin, mute to all his expectations. It did not alter the surrounding atmosphere. It did not distort the light. It simply occupied space, a dead vessel resting on a cheap table in a basement in Chicago.
 
-And in that quiet space, Anthony felt the weight of a fundamental rift taking hold within his own mind.
+And in that quiet space, Eli felt the weight of a fundamental rift taking hold within his own mind.
 
 It was not a metaphorical fatigue, but a distinct physical tearing—a superposition of purpose that split his identity down the middle. Two distinct iterations of himself seemed to inhabit the small, cold room simultaneously, occupying the exact same space, looking at the exact same black acrylic cube, yet drawing entirely divergent conclusions about the universe.
 
@@ -22,7 +22,7 @@ One half of him—the rational, exhausted graduate student who had failed his qu
 
 The exhaustion pulling at that half of his mind was immense. It was the heavy, sweet temptation of surrender. If he quit now, he could have a life. He could step out of the shadows of this concrete cellar and live under the sun, unburdened by the terrifying magnitude of what he was trying to construct.
 
-But the other self—the iteration of Anthony that had seen the signs—refused to move.
+But the other self—the iteration of Eli that had seen the signs—refused to move.
 
 This second self did not see a failed plastic box. It saw an incomplete circuit. It saw the anomalies in the laboratory data from three weeks ago—the micro-variance in the decay rates of the isolated photons, the unexplainable drop in thermal entropy inside the vacuum chamber, the subtle, rhythmic pulse of interference patterns that appeared only when no one was actively measuring the system. The signs were there, buried like gold veins in the bedrock of noise. They were tiny, almost imperceptible, but they were real.
 
@@ -36,7 +36,7 @@ He reached out a finger, touching the open joint at the top corner of the small 
 
 If light could enter, information could enter. And if information entered, the system collapsed. The environment would measure whatever lay inside, collapsing the wave function instantly. The potential of the universe would freeze into a single, unyielding reality.
 
-Anthony stared at his shallow reflection in the black wall of the cube. The clean-shaven youth looking back at him seemed impossibly young to be carrying such a weight. He had no mentor to guide him down this path, no authority figure to validate his theories. There was no grand architect standing in the corner of the room, no approving shadow offering comfort or wisdom. There was only him, the folding table, and the quiet defect in the plastic.
+Eli stared at his shallow reflection in the black wall of the cube. The clean-shaven youth looking back at him seemed impossibly young to be carrying such a weight. He had no mentor to guide him down this path, no authority figure to validate his theories. There was no grand architect standing in the corner of the room, no approving shadow offering comfort or wisdom. There was only him, the folding table, and the quiet defect in the plastic.
 
 He pressed his fingertip harder against the uneven joint, feeling the faint bite of the hard acrylic edge against his skin.
 
@@ -48,7 +48,7 @@ Yet, if a human being entered the box, that human was an observer. The mind insi
 
 Unless.
 
-Anthony froze, his finger still resting on the flawed seam of the cube.
+Eli froze, his finger still resting on the flawed seam of the cube.
 
 The blue light of the digital multimeter flickered as a minor voltage fluctuation ripple went through the line, but the basement remained dead silent. The soundless box reflected his pale face back at him, unmoving.
 
@@ -76,9 +76,9 @@ The defect was not just a mistake in construction. It was a reminder. As long as
 
 To leave this reality behind, he would have to make the box perfect. He would have to seal the joints, render the interior absolutely dark, and build a key that could bridge the gap between the observer and the observed.
 
-Slowly, Anthony pulled his hand back from the table. He stood up straight, his spine popping in the quiet room. The urge to pack up his tools, to walk upstairs and give up on the project entirely, did not vanish. It remained sitting right beside him, a permanent ghost, a version of himself that would go on to live a normal, quiet, ordinary life.
+Slowly, Eli pulled his hand back from the table. He stood up straight, his spine popping in the quiet room. The urge to pack up his tools, to walk upstairs and give up on the project entirely, did not vanish. It remained sitting right beside him, a permanent ghost, a version of himself that would go on to live a normal, quiet, ordinary life.
 
-But the other version of J. Anthony had already picked up the small bottle of acrylic solvent and the syringe.
+But the other version of Eli had already picked up the small bottle of acrylic solvent and the syringe.
 
 He looked down at the tabletop model one last time. It still made no sound. It still reflected his pale, young face in its dark surfaces. But the schism was complete. He knew now what the math demanded, and he knew the price he would eventually have to pay to test it.
 
