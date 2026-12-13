@@ -46,7 +46,7 @@ Then the bicycle straightens out underneath him and the boy is well down the blo
 
 Behind him, a pair of headlights comes slowly around the corner.
 
-The light travels across the fronts of the houses on the opposite side of the street, illuminating a succession of brick walls, dark picture windows, the white interior of a covered front porch. It settles along the curb behind the boy.
+The light travels across the brick fronts of the houses on the opposite side of the street. It settles along the curb behind the boy.
 
 His shadow stretches out ahead of him.
 

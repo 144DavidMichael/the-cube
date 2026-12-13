@@ -38,11 +38,11 @@ That night in Trenton, Eli lay awake in his bed long after the house went quiet,
 
 Before the dreams fade completely, Eli thought, his hands clenching once on the Red Wings blanket. Before I lose the road forever, and before I forget what the gold ring felt like when it still warmed my hair.
 
-He thought about the forty-one floating pavers, the storm marble still tucked inside his rolled gym sock, and the faint gold ring that barely warmed his hair anymore. He wasn’t going to settle for leaving pebbles in a console or watching through a kitchen window anymore. If the corridor was closing on him, then he had one shot left to walk all the way to the end of it and find whatever door he had been too young to open at ten.
+He wasn’t going to settle for leaving pebbles in a console or watching through a kitchen window anymore. If the corridor was closing on him, then he had one shot left to walk all the way to the end of it and find whatever door he had been too young to open at ten.
 
 He made up his mind right there in the cold dark. One more trip. One big one—farther down the Endless Hall than he had ever walked before. Not to watch. Not to steal a pebble or a marble or tuck a scrap of cloth behind a seat.
 
-Not a marble, not a pebble, not another garden behind a waterfall that couldn’t cross the threshold. He was going to walk all the way to the end of the pewter floor and find the cure.
+He was going to walk all the way to the end of the pewter floor and find the cure.
 
 When his clock radio clicked over to 1:44 and the furnace kicked on down in the basement, Eli closed his eyes, steadied his breathing—four in, four out—and went looking for the road one last time.
 

@@ -20,7 +20,7 @@ Even the shadows were colored here.
 
 He held out his hand over a flat stone and watched it closely. Under the gold sun, his fingers threw a shadow of pale powder blue; under the pink sun, a second shadow fanned slightly apart in pale rose. Every leaf on every branch cast two gentle, diverging shadows onto the grass.
 
-He crouched in the ferns with his heart hammering against his ribs and watched the valley. Every detail felt sharper than waking life, as if someone had wiped a layer of winter dust off the world. Even the mist rising off the waterfall carried tiny double rainbows—one warm gold, one soft conch-pink—arching over the wet stones before vanishing into the bright green canopy.
+He crouched in the ferns with his heart hammering against his ribs and watched the valley. Every detail felt sharper than waking life, as if someone had wiped a layer of winter dust off the world.
 
 Everything here was healthy. That was the thing he noticed most, more than the pearl towers or the double suns. The bark on the trees had no rot. The creek running away from the waterfall was so clear he could count smooth white stones on the bottom twenty feet out. He crept down to the bank and dipped two fingers into the current; the water was cool without biting, and the wet moss along the stones was bright emerald without a trace of slime. On the distant winding paths below the ridge, people moved easily—walking up steep grades without pausing, carrying baskets, turning their heads without guarding their chests. No one leaned on a railing. No one needed an arm to help them out of a chair.
 
@@ -40,7 +40,7 @@ An old woman sat alone on a wooden bench near the center, her hands folded in he
 
 The garden smelled of warm honey and freshly turned earth. Fat bees, heavy as thumbs, drifted slowly from blossom to blossom without ever buzzing in anger. The only sounds inside the low walls were their steady, low drone and the old woman’s breathing—long, deep, and completely even, the exact way his dad, Elijah, Sr., used to breathe when he fell asleep on the living-room couch before 1996, back when breathing was just something a body did without thinking about it.
 
-He watched the way the broad green leaves tilted slowly toward her bench, soaking in the quiet warmth of her presence without a single sound. There was no hurry in her hands, no tension in her shoulders, no careful listening for a change in the air. For a wild second, Eli wondered what would happen if he stepped through the gate and asked her for a single seed from her flowerbed, or a cup of water from the clear creek below the falls. Yet even as the thought formed, he saw how the bees drifted only within the shelter of the low stone walls.
+There was no hurry in her hands, no tension in her shoulders, no careful listening for a change in the air. For a wild second, Eli wondered what would happen if he stepped through the gate and asked her for a single seed from her flowerbed, or a cup of water from the clear creek below the falls. Yet even as the thought formed, he saw how the bees drifted only within the shelter of the low stone walls.
 
 Eli stayed crouched behind the garden gate for a long time, watching her chest rise and fall. She looked so peaceful that his throat tightened until he almost cried. He thought about his bedroom in Trenton, the dry tick of the furnace vents, and the red 1:44 glowing on the dresser while he listened for a sound behind his parents’ door.
 

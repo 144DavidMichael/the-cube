@@ -16,8 +16,6 @@ The back seat smelled of cold leather and a cardboard vanilla air freshener that
 
 He knew this angle by heart. Four years ago—twenty-six years ago, depending on how you counted—he had spent hours in the back seat of his parents’ car, watching the back of his dad’s head and the steady set of his shoulders in the winter coat because it was the only part of Dad that hadn’t changed. Now he was in another back seat, watching the same dark hair combed back, the same tired shoulders, the same quiet hand resting on the wheel caught occasionally in the orange sweep of a passing streetlamp.
 
-From the floor behind the seat, Eli listened to the quiet rhythm of the turn signal and the low rush of the defroster against the windshield. Every few miles, orange streetlights swept across the dark leather headrest in front of him, lighting the man’s shoulders for half a second before dropping back into shadow.
-
 The man didn’t go anywhere.
 
 That was the strangest part. He drove, and he kept driving, with no destination in mind. He turned left at a four-way stop, drove half a mile past dark strip malls whose neon signs had been switched off for the night, turned right onto a wider road, and turned left again three blocks later. Red taillights from distant cars smeared faintly across the wet blacktop.

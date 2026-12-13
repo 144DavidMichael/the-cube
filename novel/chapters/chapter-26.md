@@ -54,7 +54,7 @@ The boy gets a fistful of his shirt in each hand.
 
 For a long time, Elijah lets him cry.
 
-He can feel the child’s heartbeat against his stomach. It is extraordinarily quick and light, a bird’s heartbeat, quite distinct from the irregular contractions of the little body in his arms. Higher up, behind the broad flat bone in the center of his own chest, he can feel the heavier beat of his own heart.
+He can feel the child’s heartbeat against his stomach. It is extraordinarily quick and light, a bird’s heartbeat. Higher up, behind the broad flat bone in the center of his own chest, he can feel the heavier beat of his own heart.
 
 Half a beat behind.
 

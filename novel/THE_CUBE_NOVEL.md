@@ -83,21 +83,21 @@
 
 The furnace kicked on at 1:44. Eli knew the time without lifting his head from the pillow because the clock radio on his dresser glowed it at him across the dark, the red digits sharp against the wood paneling, the same shade of red as the stripes sewn down the sleeves of his favorite black sweatshirt.
 
-He didn’t know why, but 1:44 never scared him. Plenty of things in the dark did, if he let them have the room for too long—the space behind the closet door where his winter coat hung like someone standing still, the sudden pop of a shingle cooling on the roof, the long quiet between one breath and the next down the hall. Not 1:44. He had been seeing those three numbers for as long as he could remember: on the microwave when he came downstairs early for cereal, on the VCR when the power blinked out after a summer storm, on the dashboard clock of his mother’s car while they waited at a railroad crossing. It felt like a porch light someone had left on for him after everyone else had gone inside. It also felt, in a way he didn’t have words for at ten, like the minute before something.
+He didn’t know why, but 1:44 never scared him. Plenty of things in the dark did, if he let them have the room for too long—the space behind the closet door where his winter coat hung like someone standing still, the sudden pop of a shingle cooling on the roof, the long quiet between one breath and the next down the hall. Not 1:44. He had been seeing those three numbers for as long as he could remember: on the microwave when he came downstairs early for cereal, on the dashboard clock of his mother’s car while they waited at a railroad crossing. It felt like a porch light someone had left on for him after everyone else had gone inside. It also felt, in a way he didn’t have words for at ten, like the minute before something.
 
 He lay completely still under the covers and listened to the house wake up around the heat.
 
-First came the low rush in the basement, then the metallic tick-tick-tick of the ductwork expanding behind the drywall. Somewhere below the floorboards, the refrigerator hummed its one long, steady note, like a person holding a pitch until they ran out of air. Outside, the snow had stopped sometime after midnight. The streetlight at the corner threw a pale, clean square onto his ceiling, cut faintly by the bare branches of the maple tree in the front yard. It never moved. It sat there every night like a window that opened onto nowhere.
+First came the low rush in the basement, then the metallic tick-tick-tick of the ductwork expanding behind the drywall. Somewhere below the floorboards, the refrigerator hummed its one long, steady note, like a person holding a pitch until they ran out of air. Outside, the snow had stopped sometime after midnight. The streetlight at the corner threw a pale, clean square onto his ceiling, cut faintly by the bare branches of the maple tree in the front yard. It sat there every night like a window that opened onto nowhere.
 
 The house smelled the way it always did in January: a dry, scorched trace of furnace dust burning off the metal vents, the faint lemon Pledge his mom, Sarah, rubbed into the living-room paneling on Sundays, and underneath all of it, the lingering ghost of fried bologna from dinner. His sheets were flannel, soft and pilled from years of washing, printed with faded Red Wings logos—tiny winged wheels that had gone pink in the laundry. Frost had grown in delicate ferns across the bottom pane of his window, and when he turned his face toward the glass and breathed out slowly, he could feel the cold radiating back against his cheek like a second, quieter breath.
 
 He was ten. He had been ten for four months, and he had been afraid at night for four years.
 
-They lived in Trenton now—had already made the move south from the old house—and yet his bed was the exact same bed he had always slept in. The headboard still had the shallow dent near the left corner where he’d dropped a metal Tonka truck when he was five. The mattress still dipped slightly toward the center. Only the room around it had changed, and the way the nights felt inside it.
+They lived in Trenton now, and yet his bed was the exact same bed he had always slept in. The headboard still had the shallow dent near the left corner where he’d dropped a metal Tonka truck when he was five. The mattress still dipped slightly toward the center. Only the room around it had changed, and the way the nights felt inside it.
 
 It had started when he was six, in 1996, on the afternoon his dad came home from the hospital.
 
-Eli remembered the sound of the front door opening more clearly than the door itself—how slow it had been, how careful, as if the hinges might break if anyone pulled too hard. His dad, Elijah, Sr., walked into the living room and lowered himself into the brown recliner like a man stepping into cold water up to his chest. He didn’t toss his keys onto the end table. He didn’t ask what was for dinner or reach for the remote. He just sat back, one hand resting lightly over his sternum, and stared at nothing for a long moment while the house stayed quiet around him.
+Eli remembered the sound of the front door opening more clearly than the door itself—how slow it had been, how careful, as if the hinges might break if anyone pulled too hard. His dad, Elijah, Sr., walked into the living room and lowered himself into the brown recliner like a man stepping into cold water up to his chest. He didn’t toss his keys onto the end table or ask what was for dinner. He just sat back, one hand resting lightly over his sternum, and stared at nothing for a long moment while the house stayed quiet around him.
 
 That was wrong, and even at six Eli had known it was wrong.
 
@@ -109,9 +109,9 @@ Nobody explained it to Eli in a way that actually helped. The grown-ups used car
 
 So Eli had learned to look without staring.
 
-His dad hated being watched that way—the way you watch a full glass sitting too close to the edge of a table, waiting for someone’s elbow to bump it. Whenever Eli lingered too long in the living room, his dad would shift his shoulders slightly toward the hallway and lift one hand off the armrest in a quiet, dismissive wave without turning around. After a few weeks, the boy stopped standing in plain sight. Instead, he learned the angles of the house. He watched from the crack of the hall doorway while pretending to tie his sneakers. He sat halfway up the stairs with his chin on his knees, counting the rise and fall of his dad’s flannel shirt while the evening news murmured from the television.
+His dad hated being watched that way—the way you watch a full glass sitting too close to the edge of a table, waiting for someone’s elbow to bump it. Whenever Eli lingered too long in the living room, his dad would lift one hand off the armrest in a quiet, dismissive wave without turning around. After a few weeks, the boy stopped standing in plain sight. Instead, he learned the angles of the house. He watched from the crack of the hall doorway while pretending to tie his sneakers. He sat halfway up the stairs with his chin on his knees, counting the rise and fall of his dad’s flannel shirt while the evening news murmured from the television.
 
-Best of all was the back seat of the car. From behind the driver’s headrest, Eli could watch the back of his dad’s head and the steady line of his shoulders without ever being caught looking. His dad’s shoulders looked narrower in the winter coat than they used to, and sometimes at red lights he reached across to rub his left arm when he thought no one noticed, yet his right hand still rested easy and sure at twelve o’clock on the steering wheel, knuckles weathered and calm. The back of his head—neat dark hair trimmed clean above the collar—hadn’t changed. That steady silhouette was still Dad. As long as the hands on the wheel and the set of his shoulders looked the same from the back seat, Eli told himself, the rest of him couldn’t be too far gone.
+Best of all was the back seat of the car. From behind the driver’s headrest, Eli could watch the back of his dad’s head and the steady line of his shoulders without ever being caught looking. His dad’s shoulders looked narrower in the winter coat than they used to, and sometimes at red lights he reached across to rub his left arm when he thought no one noticed, yet his right hand still rested easy and sure at twelve o’clock on the steering wheel, knuckles weathered and calm. The back of his head—neat dark hair trimmed clean above the collar—hadn’t changed. As long as the hands on the wheel and the set of his shoulders looked the same from the back seat, Eli told himself, the rest of him couldn’t be too far gone.
 
 Four years later, the habit hadn’t left him. Even now, in a different house in a different town, part of him was still stationed on the stairs, listening.
 
@@ -129,7 +129,7 @@ In the dark, her wooden rosary clicked softly through her fingers—bead after b
 
 “A new heart I will give you,” she said, every single night, in the same quiet, certain voice.
 
-At six, he hadn’t understood what the words meant. He hadn’t known where she got them from, only that they sounded old, like something carved into stone. Could you just get a new heart, the way you got a new bicycle tire when the rubber split? And if you could, why hadn’t she given one to his dad? He never asked. He had only understood the weight of her palm, warm through his pajamas, holding his own small, frantic heart in place until his eyes finally closed.
+At six, he hadn’t known where the words came from, only that they sounded old, like something carved into stone. Could you just get a new heart, the way you got a new bicycle tire when the rubber split? And if you could, why hadn’t she given one to his dad? He never asked. He had only understood the weight of her palm, warm through his pajamas, holding his own small, frantic heart in place until his eyes finally closed.
 
 Now, at ten, his chest felt too big for his ribs and too hollow at the same time. The furnace was winding down, the metallic ticking slowing to one sharp snap, then silence. Without the rush of air from the vent, the room felt twice as wide and twice as cold.
 
@@ -151,7 +151,7 @@ It didn’t slide sideways like the headlights of a passing car, and it didn’t
 
 Eli froze. His breath caught halfway back in his throat.
 
-He blinked hard, pressing his eyelids shut and snapping them open again.
+He blinked hard.
 
 The ceiling was smooth plaster. The pale square sat completely still, bisected by the same thin shadow of the maple branch, unchanged. Downstairs, the refrigerator hummed its one long note. On the dresser, the clock radio still glowed red: 1:44. It hadn’t even turned to 1:45 yet.
 
@@ -159,7 +159,7 @@ He stared at the plaster for another full minute, waiting for it to happen again
 
 Slowly, Eli turned onto his side, facing the wall, and pulled the Red Wings flannel tighter around his shoulders. His heart was beating fast against his ribs, a light, quick tapping that he could feel in his ears against the pillow.
 
-He told himself it was his eyes playing tricks from staring too long without blinking. That happened sometimes when you watched one spot in the dark. He told himself a draft from the vent had shifted a branch outside, even though the air was dead calm.
+He told himself it was his eyes playing tricks from staring too long without blinking. He told himself a draft from the vent had shifted a branch outside, even though the air was dead calm.
 
 He told himself it was nothing. He told himself a lot of things at 1:44.
 
@@ -173,7 +173,7 @@ Except it wasn’t July. It wasn’t any season at all.
 
 The air moving past his face had no temperature. It wasn’t cold enough to sting his ears or make his nose run, and it wasn’t warm enough to carry the smell of cut grass, citronella, or charcoal smoke. The streetlights along the curb burned with a flat, steady glow that threw pale light onto the front lawns without giving off a single degree of heat. There were no crickets in the hedges, no moths circling the glass globes, no porch lights left on behind screen doors. Even the leaves on the maples hung completely motionless, dark cutouts against a sky that had no moon and no stars.
 
-Under his tires, the sidewalk hissed the way concrete hisses after a summer rain, even though the slabs were bone-dry and pale. Every hairline crack, every tar-patched seam, every frost heave sat in the exact place it belonged on his real block—all the way down to the fourth slab in front of the Brannigans’ house, where the thick maple root had pushed the cement up an inch and a half and launched his front wheel every single time he rode over it. In real life, he knew that bump by feel even with his eyes half shut. He knew to pull up slightly on the bars just before the rubber kissed the lip.
+Under his tires, the sidewalk hissed the way concrete hisses after a summer rain, even though the slabs were bone-dry and pale. Every hairline crack, every tar-patched seam, every frost heave sat in the exact place it belonged on his real block—all the way down to the fourth slab in front of the Brannigans’ house, where the thick maple root had pushed the cement up an inch and a half and launched his front wheel every single time he rode over it. In real life, he knew to pull up slightly on the bars just before the rubber kissed the lip.
 
 He glanced down at himself as he pedaled. He wasn’t wearing his pajamas. He was wearing his favorite clothes—the black sweatpants and the matching black sweatshirt with a crisp red stripe running down each sleeve and each leg. Both sleeves were whole, the cuffs snug around his wrists. He loved that set because it made him feel fast even when he was just coasting down the driveway. In the black and red, he wasn’t a ten-year-old who listened at bedroom doors at 1:44 in the morning, counting his father’s breaths from the stairs. He was a streak.
 
@@ -181,11 +181,11 @@ The chain ticked softly inside its guard when he eased off for a half-second, a 
 
 Behind him, twin beams of headlights swept across the pale grass and stretched his shadow long down the sidewalk in front of his tire.
 
-Eli glanced over his shoulder. The family car was rolling slowly along the curb half a block back, keeping pace without crowding him. Its tires made no sound against the asphalt, and the engine didn’t rumble the way it usually did when his dad let it idle in the driveway. Through the bright glare on the windshield, he could make out only the dark silhouettes of his parents—his mom, Sarah, at the wheel, and his dad, Elijah, Sr., in the passenger seat. Neither of them was shouting, and neither looked frightened. Both of them were leaning slightly forward, their arms raised toward the glass, pointing straight ahead past his handlebars.
+Eli glanced over his shoulder. The family car was rolling slowly along the curb half a block back, keeping pace without crowding him. Its tires and engine made no sound at all. Through the bright glare on the windshield, he could make out only the dark silhouettes of his parents—his mom, Sarah, at the wheel, and his dad, Elijah, Sr., in the passenger seat. Neither of them was shouting, and neither looked frightened. Both of them were leaning slightly forward, their arms raised toward the glass, pointing straight ahead past his handlebars.
 
 Home is that way, their hands seemed to say. Keep going.
 
-They weren’t chasing him. They were showing him the line, the way his dad used to stand at the end of the driveway with his coffee mug before 1996, nodding once when Eli finally kept both feet up off the training-wheel bracket. He couldn’t hear a word through the windshield, could only see the steady gesture of their hands and the dark shapes of their shoulders, guiding him down the block.
+They weren’t chasing him. They were showing him the line, the way his dad used to stand at the end of the driveway with his coffee mug before 1996, nodding once when Eli finally kept both feet up off the training-wheel bracket.
 
 He gave a small nod back, gripped the rubber handles tighter, and stood up out of the saddle to build speed.
 
@@ -242,7 +242,7 @@ Up close, though, the edges were not quite black. Along every seam where two fac
 
 Eli stood beside his front tire with his hands still resting lightly on the handlebars and stared up at it. The sheer scale of the thing should have made him feel small. Instead, it made the dark around him feel measured, as if the void had finally found a shape it could keep.
 
-He took one careful step forward to the very edge of the last paver, his toes half an inch from the drop. From here, he could see straight under the cube’s bottom face—nothing holding it up, no wires, no pedestal, just a clean, flat gap of air between the concrete and the hovering black. The air around the cube felt heavy, charged the way the backyard air felt ten minutes before a July thunderstorm broke over the river. Without any wind touching him, the fine hairs along his forearms lifted slightly toward the black face. It smelled faintly of a struck match and cold rain, and underneath both of those, something clean and mineral that he could only call the inside of a seashell.
+He took one careful step forward to the very edge of the last paver, his toes half an inch from the drop. The air around the cube felt heavy, charged the way the backyard air felt ten minutes before a July thunderstorm broke over the river. Without any wind touching him, the fine hairs along his forearms lifted slightly toward the black face. It smelled faintly of a struck match and cold rain, and underneath both of those, something clean and mineral that he could only call the inside of a seashell.
 
 He should have been terrified. Some quiet, sensible part of him—the part that checked the closet door before turning out his lamp—was waiting for him to turn the bike around and coast back down the floating slabs.
 
@@ -256,7 +256,7 @@ The cube asked for nothing. It didn’t tilt toward him, and it didn’t pull aw
 
 Slowly, Eli let go of the left handlebar and leaned a few inches closer over his front tire.
 
-The surface of the cube was smooth enough to hold a reflection, faint and deep, like looking into polished obsidian or a window at night with the kitchen light behind you. Looking into that dark glass, he could see the pale line of the twisting paver road stretching away behind him. He could see the faint, sourceless glow of the streetlight from the world below, and he could see the chrome curve of his bike’s handlebars, the silver brake lever, and the worn rubber grips.
+The surface of the cube was smooth enough to hold a reflection, faint and deep, like looking into polished obsidian or a window at night with the kitchen light behind you. Looking into that dark glass, he could see the pale line of the twisting paver road stretching away behind him. He could see the chrome curve of his bike’s handlebars, the silver brake lever, and the worn rubber grips.
 
 He could see everything except himself.
 
@@ -306,7 +306,7 @@ He kicked back the covers and looked down.
 
 He was wearing his black sweatpants with the red stripe down each leg, and the matching black sweatshirt with the red stripe down each sleeve. Across the left knee, the fabric was split cleanly open in a vertical cut a little under two inches long, its edges stiff and dark with dried blood. Beneath the tear, a thin, slightly jagged line of raw skin had already begun to scab over.
 
-Eli swung his legs over the side of the mattress and tested his weight on the floor. The cut pulled tight as he stood, stinging sharply, and he bit the inside of his cheek to keep quiet. His blue plaid pajama bottoms were still folded neatly on the chair beside the dresser, right where he had tossed them before climbing into bed. If his mom saw blood on his pants before school, she would ask how he’d fallen, and he didn’t have an answer that belonged to any room in Trenton.
+Eli swung his legs over the side of the mattress and tested his weight on the floor. The cut pulled tight as he stood, stinging sharply, and he bit the inside of his cheek to keep quiet. His blue plaid pajama bottoms were still folded on the chair beside the dresser. If his mom saw blood on his pants before school, she would ask how he’d fallen, and he didn’t have an answer that belonged to any room in Trenton.
 
 He glanced toward the frosted windowpane, where the morning light was just beginning to catch the ice ferns. The street outside was empty and white. Whatever waited at the top of that floating road had reached all the way back into his bedroom and left its mark on his skin.
 
@@ -334,7 +334,7 @@ Every morning, before he even swung his legs out from under the sheets, Eli reac
 
 Road again, he wrote on the third morning, his handwriting cramped and slanted from writing against his knees. Pavers count = 41? Cube same. No sound. Knee hurt in dream AND after. Woke 1:44 AGAIN. Good sign??
 
-On the blank pages between entries, he drew the cube from three different angles—a perfect, ten-foot square-faced block floating above the final concrete slab with a clean gap of air underneath it and arrows showing where the silver-gold lines ran along the edges. On the next page, he drew the sidewalk pavers twisting upward like a spiral staircase without a center pole. At the top of every entry, he wrote the red time on his clock radio when he woke up and the last time he remembered seeing before his eyes closed, and subtracted the minutes in the margin like math homework. He kept a separate column just for 1:44, marking a tiny star beside each morning the red digits greeted him first.
+On the blank pages between entries, he drew the cube from three different angles—a perfect, ten-foot square-faced block floating above the final concrete slab with a clean gap of air underneath it and arrows showing where the silver-gold lines ran along the edges. On the next page, he drew the sidewalk pavers twisting upward like a spiral staircase without a center pole. He kept a separate column just for 1:44, marking a tiny star beside each morning the red digits greeted him first.
 
 After school, he walked two blocks out of his way to the public library and dug through the shelves until he found a thick paperback about sleep with a cracked purple spine.
 
@@ -382,7 +382,7 @@ The low hum didn’t wait for him to hold out his palm this time. It traveled st
 
 His voice sank into the void black without an echo, swallowed cleanly as before.
 
-He didn’t try to touch it. He didn’t try to climb onto the bottom face or peer around the far corner. He stood on the last paver beside his bike, listening to the steady pulse in his shoes and watching the silver-gold lines hold their quiet glow, until the distant sound of his clock-radio alarm pulled him up out of the dark like a hook. Nothing opened on the black face. No voice answered him.
+He didn’t try to touch it. He stood on the last paver beside his bike, listening to the steady pulse in his shoes and watching the silver-gold lines hold their quiet glow, until the distant sound of his clock-radio alarm pulled him up out of the dark like a hook. Nothing opened on the black face. No voice answered him.
 
 When he blinked awake in his cold bedroom at 6:30, he didn’t even wait to throw off the covers. He grabbed the green spiral notebook, uncapped the Bic pen with his teeth, and wrote one line across a fresh page, underlining it twice so hard the point nearly tore through the paper:
 
@@ -392,7 +392,7 @@ It knows I’m here.
 
 Between the ninth night and the thirtieth, he kept returning to the top of the floating road, and nothing changed.
 
-He tried knocking gently on the dark face with his knuckles; the sound died against the void before it even reached his ears, as if the black had swallowed the vibration whole. He tried riding slowly around the far edge of the final paver to peer at the side faces of the ten-foot cube, and found each side identical—perfectly square, hovering over empty air with a clean gap beneath, threaded along every corner with warm gold-silver hairlines. He filled twenty pages of the green DATA notebook with measurements, guesses, and small diagrams, waiting for a sign that the cube had noticed him waiting. Some nights he stood beside his handlebars on the forty-first slab until his legs ached; other nights he sat cross-legged by his front tire and watched the silver-gold lines breathe in time with his chest.
+He tried knocking gently on the dark face with his knuckles; the sound died against the void before it even reached his ears, as if the black had swallowed the vibration whole. He tried riding slowly around the far edge of the final paver to peer at the side faces of the ten-foot cube, and found each side identical. He filled twenty pages of the green DATA notebook with measurements, guesses, and small diagrams, waiting for a sign that the cube had noticed him waiting. Some nights he stood beside his handlebars on the forty-first slab until his legs ached; other nights he sat cross-legged by his front tire and watched the silver-gold lines breathe in time with his chest.
 
 Even on the nights when the road didn’t come at all, he lay awake in Trenton until 1:44, listening to the furnace tick and counting his breaths—in for four, out for four—refusing to give up on the forty-first paver.
 
@@ -400,7 +400,7 @@ On the thirtieth night, he saw the seam.
 
 At first it was so thin he almost missed it—a vertical hairline of not-black running straight down the exact center of the front face, from the top edge all the way down to the bottom edge hanging at his chest. It wasn’t light, exactly. It didn’t glow red like the clock radio on his dresser or burn like the silver-gold corners. It was more like the place where light would be if light were allowed inside.
 
-Eli swung off his bike, let the kickstand drop onto the concrete with a sharp metallic clack, and stepped close to the edge of the paver. His left knee twinged faintly beneath the black sweatpants as he shifted his weight, reminding him of the night the pedal had cut him.
+Eli swung off his bike, let the kickstand drop onto the concrete with a sharp metallic clack, and stepped close to the edge of the paver.
 
 As he leaned in, the hairline seam breathed a thin thread of cool air against his cheek. Beneath his sneakers, the cube’s slow heartbeat hum shifted key—a small, sudden drop and catch, the exact way the furnace down in the Trenton basement changed pitch the second the gas burner caught.
 
@@ -430,7 +430,7 @@ Before he finished the sentence, the door opened on its own.
 
 A thin ribbon of light slid out around the edge first—not bright, not blinding, just the soft, neutral gray of a television left on in another room late at night. With the light came a sound so quiet he felt it more than heard it: a long, soft exhalation, like a held breath finally let go.
 
-The door swung inward without a single creak of its hinges, moving as smoothly as if it had been oiled and waiting years for this exact minute and had practiced the swing a thousand times.
+The door swung inward without a single creak of its hinges, as if it had been waiting years for this exact minute.
 
 Eli didn’t move his feet. He stood frozen on the edge of the paver, staring at the opening.
 
@@ -478,11 +478,11 @@ There were doors of wood so old the grain had bleached to silver, and a door of 
 
 Behind some of them, when he slowed down and turned his ear close to the seam, he heard things—muffled and distant, like listening to a neighbor’s radio through a basement wall. Behind one came the slow, heavy crash of ocean surf, followed by the hiss of pebbles dragging back down a shingle beach. Behind another, the sudden swell of a crowd roaring at a goal, bright and sharp for two seconds before fading under the mist. Behind a third, a single low piano note hung in the air, held so long that it stopped sounding like a note and started sounding like a place you could walk into.
 
-Other doors were stranger still: a door made of tightly packed river pebbles that clicked softly when his shadow crossed them; a tall narrow door painted the exact dark green of his Meijer DATA notebook; a door of clouded glass behind which silhouettes of tall trees swayed in a wind he couldn’t hear. Some sat flush with the pewter floor; others sat half an inch above it, leaking thin threads of cold or cedar smoke.
+Other doors were stranger still: a door made of tightly packed river pebbles that clicked softly when his shadow crossed them; a tall narrow door painted the exact dark green of his Meijer DATA notebook; a door of clouded glass behind which silhouettes of tall trees swayed in a wind he couldn’t hear.
 
 None of them had handles.
 
-Not a single brass knob, not a latch, not a push plate, not even a keyhole anywhere along the miles of wall. Just frames and panels and hinges, waiting smoothly in the pewter quiet.
+Not a single brass knob, not a latch, not a push plate, not even a keyhole anywhere along the miles of wall.
 
 He walked. His sneakers made no sound on the cool floor, no matter how firmly he set his heels down. Time stopped making sense almost immediately; he couldn’t have said whether he had been walking for three minutes or an hour. His watchless wrist felt light, and the ache in his left knee faded to a dull, distant warmth beneath his sweatpants. The hall didn’t feel like a building with rooms attached to it. It felt like a place that existed strictly between things—between the tick and the tock of the kitchen clock, between one breath and the next, between one beat of his heart and the beat that followed it.
 
@@ -504,7 +504,7 @@ Set slightly back from the line of the wall was a door that looked as though a f
 
 A small, cold knot tightened in his stomach. He kept his eyes on the scorched frame until he was well past it, and didn’t breathe out fully until the gray mist swallowed the soot behind him.
 
-He kept one hand tucked inside his sweatshirt pocket, fingers brushing the seam of his black sweatpants, and forced himself to breathe in for four and out for four until the metallic taste of the air steadied on his tongue. If there were doors like that scorched one, then there had to be other doors—good ones, bright ones, doors that led somewhere whole.
+He forced himself to breathe in for four and out for four until the metallic taste of the air steadied on his tongue. If there were doors like that scorched one, then there had to be other doors—good ones, bright ones, doors that led somewhere whole.
 
 A hundred paces farther on, he stopped.
 
@@ -542,7 +542,7 @@ Even the shadows were colored here.
 
 He held out his hand over a flat stone and watched it closely. Under the gold sun, his fingers threw a shadow of pale powder blue; under the pink sun, a second shadow fanned slightly apart in pale rose. Every leaf on every branch cast two gentle, diverging shadows onto the grass.
 
-He crouched in the ferns with his heart hammering against his ribs and watched the valley. Every detail felt sharper than waking life, as if someone had wiped a layer of winter dust off the world. Even the mist rising off the waterfall carried tiny double rainbows—one warm gold, one soft conch-pink—arching over the wet stones before vanishing into the bright green canopy.
+He crouched in the ferns with his heart hammering against his ribs and watched the valley. Every detail felt sharper than waking life, as if someone had wiped a layer of winter dust off the world.
 
 Everything here was healthy. That was the thing he noticed most, more than the pearl towers or the double suns. The bark on the trees had no rot. The creek running away from the waterfall was so clear he could count smooth white stones on the bottom twenty feet out. He crept down to the bank and dipped two fingers into the current; the water was cool without biting, and the wet moss along the stones was bright emerald without a trace of slime. On the distant winding paths below the ridge, people moved easily—walking up steep grades without pausing, carrying baskets, turning their heads without guarding their chests. No one leaned on a railing. No one needed an arm to help them out of a chair.
 
@@ -562,7 +562,7 @@ An old woman sat alone on a wooden bench near the center, her hands folded in he
 
 The garden smelled of warm honey and freshly turned earth. Fat bees, heavy as thumbs, drifted slowly from blossom to blossom without ever buzzing in anger. The only sounds inside the low walls were their steady, low drone and the old woman’s breathing—long, deep, and completely even, the exact way his dad, Elijah, Sr., used to breathe when he fell asleep on the living-room couch before 1996, back when breathing was just something a body did without thinking about it.
 
-He watched the way the broad green leaves tilted slowly toward her bench, soaking in the quiet warmth of her presence without a single sound. There was no hurry in her hands, no tension in her shoulders, no careful listening for a change in the air. For a wild second, Eli wondered what would happen if he stepped through the gate and asked her for a single seed from her flowerbed, or a cup of water from the clear creek below the falls. Yet even as the thought formed, he saw how the bees drifted only within the shelter of the low stone walls.
+There was no hurry in her hands, no tension in her shoulders, no careful listening for a change in the air. For a wild second, Eli wondered what would happen if he stepped through the gate and asked her for a single seed from her flowerbed, or a cup of water from the clear creek below the falls. Yet even as the thought formed, he saw how the bees drifted only within the shelter of the low stone walls.
 
 Eli stayed crouched behind the garden gate for a long time, watching her chest rise and fall. She looked so peaceful that his throat tightened until he almost cried. He thought about his bedroom in Trenton, the dry tick of the furnace vents, and the red 1:44 glowing on the dresser while he listened for a sound behind his parents’ door.
 
@@ -598,7 +598,7 @@ On the ground, the ash lay ankle-deep, warm even through the rubber soles of his
 
 All around the edge of the basin, broken buildings stood jagged against the bruised horizon like shattered teeth. The wind moved through their hollow window frames in long, low notes, like someone blowing across the mouth of an enormous glass bottle. Underneath the wind ran a faint, steady electric buzzing that seemed to come from everywhere and nowhere at once, vibrating slightly in his fillings.
 
-Every instinct from four years of quiet hallways told him to turn right back around and pull the scorched door shut. His sneakers were already graying at the toes from the warm drift, and the bottle-hum of the wind through the broken windows sounded like a warning siren slowed down to half speed. Yet the thought of his dad’s brown recliner kept him moving forward. If healthy worlds couldn’t spare a cure, maybe something left behind in a ruined one could.
+Every instinct from four years of quiet hallways told him to turn right back around and pull the scorched door shut. His sneakers were already graying at the toes from the warm drift, and the bottle-hum of the wind through the broken windows sounded like a warning siren slowed down to half speed. Yet the thought of his dad’s brown recliner kept him moving forward.
 
 Eli went low right away. He was good at staying low.
 
@@ -620,9 +620,9 @@ They moved down the slope without hurry, shoulders rolling, heads hung low, snif
 
 They weren’t sniffing the air for food. They weren’t tracking footsteps in the ash.
 
-They were sniffing the hall. The realization hit him harder than the cold on the Brannigans’ sidewalk. These things weren’t wandering at random through the ash. Their pale, internally lit eyes swept the basin with deliberate, patient focus, tracking the faint metallic scent of pewter and television-gray mist that still clung to his black sweatshirt.
+They were sniffing the hall. The realization hit him harder than the cold on the Brannigans’ sidewalk. Their pale, internally lit eyes swept the basin with deliberate, patient focus, tracking the faint metallic scent of pewter and television-gray mist that still clung to his black sweatshirt.
 
-Eli understood it all at once, with a cold drop that went straight to the bottom of his stomach. They knew about the doors. They knew about the cube and the pewter corridor between heartbeats. They guarded this ruined place against anything that stepped through from outside, and they had caught the clean, metallic scent of a door that had just opened.
+Eli understood it all at once, with a cold drop that went straight to the bottom of his stomach. They knew about the doors. They knew about the cube and the pewter corridor between heartbeats. They guarded this ruined place against anything that stepped through from outside.
 
 They had caught the scent of him.
 
@@ -648,7 +648,7 @@ Eli lay flat on his back on the cool pewter floor, staring up into the gray noth
 
 It took five full minutes for his heart to slow down enough for him to sit up. His left knee throbbed fiercely under the sweatpants, and warm gray ash clung to his palms and the intact red stripes of his sleeves, smelling sharply of burnt paper and hot copper wiring. He kept expecting the scorched wood to splinter inward, expecting that long gray hand to force its way through the seam, yet the door held.
 
-Slowly, he pushed himself to his feet, dusted the gray ash off his black sweatpants and his intact red-striped sleeves, and stared at the scorched door. Behind the blistered wood, the slow, rhythmic breathing had already resumed, patient as ever.
+Slowly, he pushed himself to his feet and stared at the scorched door. Behind the blistered wood, the slow, rhythmic breathing had already resumed, patient as ever.
 
 He wrote the rule down in his head, sharp and permanent, before he took a single step back toward his bedroom door:
 
@@ -678,7 +678,7 @@ Something tight in his chest eased right away, the way you feel when you walk in
 
 Right at the rim of the ceramic bowl sat a marble the size of a jawbreaker, deep blue-green like Lake Huron in August. As he watched, a tiny storm turned inside the glass—tiny gray clouds coiling slowly around a bright speck, followed every few seconds by a pinprick flicker of silver lightning.
 
-He didn’t mean to steal it. He had only wanted to look closely at the swirling clouds inside the glass, the way you press your nose against a pet-store tank to watch a Betta fish turn in the blue water.
+He didn’t mean to steal it. He had only wanted to look closely at the swirling clouds inside the glass.
 
 A tall buyer in a heavy wool cloak bumped the corner of the floating stall as he turned. The counter tilted like a skiff hitting a wake. The blue-green marble hopped over the lip of the bowl, rolled silently off the wood, and dropped straight through the three-inch gap under the overhang.
 
@@ -768,7 +768,7 @@ Sitting squarely in the center of his pillow, two inches from his nose, was the 
 
 Inside the glass, a tiny bank of gray clouds turned slowly, and as he stared at it without breathing, a pinprick of silver lightning flashed once inside the core.
 
-Eli stared at it for a full minute without touching it. His left knee ached faintly under the Red Wings sheets. Slowly, he reached out and picked the marble up. It was cool and solid and unmistakably real. He climbed out of bed, pulled open the bottom drawer of his dresser, hid the marble deep inside a rolled-up pair of gym socks at the back, and then lay awake the entire next night from pure, electric excitement.
+His left knee ached faintly under the Red Wings sheets. Slowly, he reached out and picked the marble up. It was cool and solid and unmistakably real. He climbed out of bed, pulled open the bottom drawer of his dresser, hid the marble deep inside a rolled-up pair of gym socks at the back, and then lay awake the entire next night from pure, electric excitement.
 
 If a marble could cross the threshold from the hall into his bedroom, then the worlds weren’t locked behind glass after all. Maybe the Light World hadn’t worked because he hadn’t known how to take something small enough, quiet enough, without the world noticing.
 
@@ -784,7 +784,7 @@ Out in the worlds beyond the Endless Hall, nobody ever seemed to look down far e
 
 Within a month, the back of his sock drawer held a secret collection no one else in Trenton knew existed. He kept the green Meijer DATA notebook locked underneath his winter sweaters with a careful list of every item, the color of the door it had come from, and how many minutes it took to show up on his pillow the next morning.
 
-Yet every single treasure that appeared on his pillow in the morning was a toy. A wonder. A small, impossible trick that belonged in a magic show, not a medicine cabinet. None of it had anything to do with valves or arteries or a man sitting carefully in a brown recliner.
+Yet every treasure was a toy. A wonder. A small, impossible trick that belonged in a magic show, not a medicine cabinet. None of it had anything to do with valves or arteries or a man sitting carefully in a brown recliner.
 
 One cold night late in February, Eli didn’t go to sleep at all.
 
@@ -804,7 +804,7 @@ When he finally let his breath out, the cold in the room felt sharper than befor
 
 On the rug, deep inside the blue-green glass, the tiny storm flickered once—a single, dim flash of silver lightning—as if it were sorry.
 
-He sat there for a long time after the silver flash faded, listening to the house settle around 1:44, before he finally gathered the marble, the feather, the bell pebble, and the blinking sticker back into his palm and slipped them deep into the rolled gym sock at the bottom of his drawer.
+Then he gathered them back into his palm and slipped them deep into the rolled gym sock at the bottom of his drawer.
 
 ---
 
@@ -842,19 +842,19 @@ Nothing in this house was wood-paneled. Nothing was harvest gold or faded beige.
 
 The future, Eli thought, and his whole body went cold and bright at the same time. He ran one cautious fingertip along the cool, speckled stone of the island counter—solid as polished granite—and looked up at the clean white trim around the kitchen windows. There was no frost on the glass inside this house. Whatever winter waited outside, it stayed outside.
 
-The floor beneath his sneakers was cool gray tile, smooth and matte, with thin grout lines so clean they looked newly laid. Somewhere down a short hallway, a machine chimed three soft, polite notes—ding-ding-ding—like a tiny doorbell made of glass. On the counter beside a bowl of red apples, a thin slab of black glass propped on a folding stand was playing Saturday-morning cartoons with the sound turned all the way off, the colors sharper and cleaner than any screen he had ever seen. Even the light in the room was different—whiter, steadier, falling from small flat circles set flush into the ceiling instead of a hanging fixture.
+The floor beneath his sneakers was cool gray tile, smooth and matte, with thin grout lines so clean they looked newly laid. Somewhere down a short hallway, a machine chimed three soft, polite notes—ding-ding-ding—like a tiny doorbell made of glass. On the counter beside a bowl of red apples, a thin slab of black glass propped on a folding stand was playing Saturday-morning cartoons with the sound turned all the way off. Even the light in the room was different—whiter, steadier, falling from small flat circles set flush into the ceiling instead of a hanging fixture.
 
 He crept forward on the gray tile toward the center island, keeping his heels off the floor the way he had learned in the floating market, his intact red-striped sleeves pressed close to his ribs. On the corner of the stone counter lay a short stack of envelopes, held down by a set of car keys on a plain leather fob.
 
 The top envelope had a plastic window, and printed clearly in black ink at the start of the address line was the number 47.
 
-Eli frowned and read it twice, half expecting the ink to rearrange itself into 1:44 while he watched. He knew 1:44; 1:44 was his porch light, his clock radio, the chalk slate in the floating market. This number stayed 47, crisp and unfamiliar, meaning nothing to him at all.
+Eli frowned and read it twice, half expecting the ink to rearrange itself into 1:44 while he watched. This number stayed 47, crisp and unfamiliar, meaning nothing to him at all.
 
 He stood listening to the house breathe around him—a quiet, steady hum from the silver refrigerator, the faint tick of a wall clock somewhere out of sight—wondering whose house this could possibly be and why the gray-blue door had smelled like cinnamon and home.
 
 Then heavy, unhurried footsteps came down the wooden stairs from the second floor.
 
-Eli didn’t hesitate. He dropped low and ducked around the far side of the stone island, tucking his knees tight against his chest in the narrow shadow behind a pair of wooden barstools. He pressed one palm flat against the cool base of the cabinetry to keep his balance and listened.
+Eli didn’t hesitate. He dropped low and ducked around the far side of the stone island, tucking his knees tight against his chest in the narrow shadow behind a pair of wooden barstools.
 
 A man walked into the kitchen.
 
@@ -864,7 +864,7 @@ Eli’s heart stopped completely.
 
 Dad.
 
-For one long, impossible second, he was certain of it. Every piece of air left his lungs at once. It was the mustache—the exact cut, the exact dark weight above the lip, the exact way it sat when his mouth was relaxed, the same mustache Eli had seen in family photographs before 1996. His dad, younger somehow, or older, healed, standing upright in a bright silver kitchen in the future, moving easily across the tile without guarding his chest.
+For one long, impossible second, he was certain of it. Every piece of air left his lungs at once. It was the mustache—the exact cut, the exact dark weight above the lip, the same mustache Eli had seen in family photographs before 1996. His dad, younger somehow, or older, healed, standing upright in a bright silver kitchen in the future, moving easily across the tile without guarding his chest.
 
 The man walked over to the coffee maker, reached for a ceramic mug, and paused while the machine hummed softly to itself.
 
@@ -886,7 +886,7 @@ It wasn’t his dad.
 
 It was him—grown up, older by twenty-six years, standing in a kitchen he hadn’t built yet, carrying the exact same quiet ache in his chest that Eli carried into his Trenton bedroom every night at 1:44.
 
-For a full minute, neither of them moved. The coffee maker finished with a soft hiss, and Eli stayed tucked behind the barstools with his hand pressed over his own bandaged left knee, staring at the man who had his face, his scar, and his future—and realizing with a strange, quiet shock that growing up hadn’t cured the silence at all.
+For a full minute, neither of them moved. The coffee maker finished with a soft hiss, and Eli stayed tucked behind the barstools with his hand pressed over his own left knee, staring at the man who had his face, his scar, and his future—and realizing with a strange, quiet shock that growing up hadn’t cured the silence at all.
 
 ### Chapter 11: The Family
 
@@ -922,19 +922,19 @@ Then came a brisk click-click-click of nails across the hardwood and tile, and a
 
 She stopped three feet from where Eli was crouched, looked directly into the shadow behind the cushions, and tilted her head.
 
-Eli froze. He stopped breathing entirely, pressing his back flat against the drywall, his intact red-striped sleeves tucked tight against his ribs. If the dog barked, the whole room would turn around and see a ten-year-old boy in black sweatpants sitting behind their sofa.
+Eli froze, pressing his back flat against the drywall. If the dog barked, the whole room would turn around and see a ten-year-old boy in black sweatpants sitting behind their sofa.
 
 From a tall wire cage near the bright window, a small green bird with a bright orange-red face and neat rings of gold around its eyes let out one cheerful, piercing screech! at nothing at all.
 
 “Mordy, good morning to you too,” Lydia laughed, tossing a piece of apple toward the cage.
 
-From her perch near the kitchen window, Mordy hopped once along her wooden dowel, tilted her bright orange-red face toward the couch, and clicked her beak softly as if keeping a secret. Down on the hardwood, the yellow Lab—Lucy Ada—let out a wet sneeze, shook her long ears until they slapped against her cheeks, and decided whatever was behind the couch wasn’t as interesting as breakfast. She trotted off toward the stove in hopeful pursuit of dropped pancake batter.
+Down on the hardwood, the yellow Lab—Lucy Ada—let out a wet sneeze, shook her long ears until they slapped against her cheeks, and decided whatever was behind the couch wasn’t as interesting as breakfast. She trotted off toward the stove in hopeful pursuit of dropped pancake batter.
 
 Eli let his breath out slowly, inch by inch, and pressed one cheek against the soft carpet.
 
 For the next twenty minutes, he simply lay there and listened to the sound of a house full of people who loved each other. It was a different kind of noise than the noise back in Trenton. Nothing here sounded brittle. The low gurgle of the coffee maker finishing its pot. The little girls laughing over something Rebekah had drawn on a napkin. Phoebe babbling happily from her high chair while Lydia cut fruit into tiny squares. Mordy whistling three notes of a song Eli almost knew from the car radio. Butter and pancake batter hissed on a wide griddle, filling the room with the warm, golden smell of maple syrup and toasted flour and the faint waxy sweetness of Rachel’s purple crayon.
 
-Halfway through breakfast, Lucy padded past the end of the couch again on her way to check the front window. Eli felt the warm, sudden puff of her breath against his ankle and the soft thump-thump of her tail brushing the back cushion, and he lay completely still with his heart hammering in his throat, not daring to move a muscle.
+Halfway through breakfast, Lucy padded past the end of the couch again on her way to check the front window. Eli felt the warm, sudden puff of her breath against his ankle and the soft thump-thump of her tail brushing the back cushion, and he lay completely still.
 
 He had a family. He didn’t know how, and he didn’t know when, only that the quiet boy in black sweatpants hiding behind the sofa was going to grow into a man who built a house full of pancakes and crayons and dog nails clicking on tile.
 
@@ -983,8 +983,6 @@ A second later, the car backed down the driveway and pulled out into the dark st
 The back seat smelled of cold leather and a cardboard vanilla air freshener that had given up years ago. As the engine warmed, the heater began to tick softly through the floor vents. From down between the seats, Eli could see the pale blue glow of the dashboard lights lying across the man’s knuckles on the steering wheel. Through the carpet beneath his sneakers, he felt every seam in the wet asphalt—a slow, steady thump-thump of tar strips passing under the tires, like listening to a heartbeat through a thick pillow.
 
 He knew this angle by heart. Four years ago—twenty-six years ago, depending on how you counted—he had spent hours in the back seat of his parents’ car, watching the back of his dad’s head and the steady set of his shoulders in the winter coat because it was the only part of Dad that hadn’t changed. Now he was in another back seat, watching the same dark hair combed back, the same tired shoulders, the same quiet hand resting on the wheel caught occasionally in the orange sweep of a passing streetlamp.
-
-From the floor behind the seat, Eli listened to the quiet rhythm of the turn signal and the low rush of the defroster against the windshield. Every few miles, orange streetlights swept across the dark leather headrest in front of him, lighting the man’s shoulders for half a second before dropping back into shadow.
 
 The man didn’t go anywhere.
 
@@ -1056,7 +1054,7 @@ Eli rested his chin on his knees—careful of the tender line on his left kneeca
 
 It was the first time he had ever admitted it, even to himself. Saying it out loud made the air in front of his mouth turn white and thin. All those nights riding up the floating pavers. All those doors without handles. The two suns over the pearl city, the ash and the Hunters, the blue-green storm marble and the bell pebble tucked into a rolled-up gym sock in Trenton. None of it had been a cure. Nothing in any of those worlds could reach backward into a hospital room in 1996 and make one wounded heart behave the way it used to.
 
-He sat with the quiet weight of that truth for a long time, listening to the wind rattle the aluminum track of the overhead door. In Trenton, his green DATA notebook was still sitting on his dresser beside the red 1:44 clock radio, half full of drawings and sleep-cycle notes he had written like a kid trying to crack a combination lock. Now he knew the lock didn’t open backward. There was no button in the Endless Hall that would reset 1996. It didn’t crush him the way he had always feared it would. It just cleared the floor, leaving behind something simpler and harder to argue with. His dad’s heart was still beating in 2000, and this man’s heart—his own heart, twenty-six years ahead—was still aching in the dark.
+He sat with the quiet weight of that truth for a long time, listening to the wind rattle the aluminum track of the overhead door. In Trenton, his green DATA notebook was still sitting on his dresser beside the red 1:44 clock radio, half full of drawings and sleep-cycle notes he had written like a kid trying to crack a combination lock. Now he knew the lock didn’t open backward. It didn’t crush him the way he had always feared it would. It just cleared the floor, leaving behind something simpler and harder to argue with. His dad’s heart was still beating in 2000, and this man’s heart—his own heart, twenty-six years ahead—was still aching in the dark.
 
 “But I can watch him,” he said softly. He lifted his eyes back to the door leading into the warm house, where the man with his mustache and his scar was probably still awake in the dark. “I can watch you.”
 
@@ -1070,7 +1068,7 @@ But angels didn’t have to be perfect, did they?
 
 Grandma Martha sure hadn’t been perfect. She swore under her breath at the Detroit Tigers on the kitchen radio whenever the bullpen blew a lead in the eighth inning, and she cheated shamelessly at euchre when nobody was watching her hand, slipping a bower off the bottom of the deck with a straight face. She hadn’t been a saint. She had just stayed. When everyone else was too scared to sit in the dark bedroom in 1996, she had sat on the edge of his mattress, clicked her wooden rosary beads, and laid her warm, heavy hand over his ribs until he fell asleep.
 
-They just had to stay. That was the whole secret. Even when the house smelled of hospital soap and nobody knew what to say at dinner, Grandma Martha had stayed in the room until his breathing slowed down. Even when you couldn’t fix the thing that broke, you could still stand in the doorway so nobody had to face the dark by themselves. You didn’t need wings or a miracle; you just had to refuse to leave the room.
+They just had to stay. That was the whole secret. Even when you couldn’t fix the thing that broke, you could still stand in the doorway so nobody had to face the dark by themselves. You didn’t need wings or a miracle; you just had to refuse to leave the room.
 
 “I’ll keep you safe,” Eli whispered to the closed mudroom door. “You won’t even know I’m here. I’ll do it in secret.”
 
@@ -1098,7 +1096,7 @@ He watched the slow turn of the gold ring for ten seconds, his breath steady and
 
 The gold ring followed him silently toward the mudroom door, turning slow and steady above his head as the watch began.
 
-For a long minute he stood by the driver’s door with his palm resting lightly on the cool metal roof, listening to the furnace settle downstairs. Above him, the gold ring turned once more, soft and unhurried, before he stepped back toward the gray-blue kitchen door and headed home to Trenton.
+Then he stepped back through the gray-blue kitchen door and headed home to Trenton.
 
 ---
 
@@ -1116,7 +1114,7 @@ The air felt warm and completely dry, and it smelled like the back of a hot tele
 
 Everywhere he looked, streams of digits—sevens and fours and zeroes—drifted upward like sparks from a campfire, weaving themselves into arches and spiraling staircases that dissolved behind the walkers as soon as their feet passed. The people who lived there were tall and thin and silver, moving without hurry along the floating walkways. When two of them paused to speak, their voices didn’t form words; they spoke in steady, low tones that sounded exactly like the hum of a refrigerator at 1:44 in the morning, comforting and familiar in a way that made his chest loosen.
 
-He pressed his back against the cool curve of the column, keeping his intact red-striped sleeves tucked out of sight. Even the faint gold halo above his hair seemed to quiet down in this place, dimming to a thin warm thread so it wouldn’t give him away. Keeping his faint gold halo tucked low—as if thinking small could dim the ring above his dark hair—Eli slipped inside the shadow of a hollow, woven-number column at the edge of a great round chamber and watched them work.
+Keeping his intact red-striped sleeves tucked out of sight, Eli slipped inside the shadow of a hollow, woven-number column at the edge of a great round chamber and watched them work. Even the faint gold halo above his hair seemed to quiet down in this place, dimming to a thin warm thread so it wouldn’t give him away.
 
 Suspended in the exact center of the chamber, hanging effortlessly in empty air four feet apart, were two crystals.
 
@@ -1156,7 +1154,7 @@ That night, he climbed the floating paver road, slipped back through the gray-bl
 
 The second crystal he didn’t leave in the future house at all.
 
-The glove box clicked shut with a soft latch that nobody upstairs would ever hear. Back in the Endless Hall, the two stones kept humming softly inside his pockets, warming his hands through the black cotton even as the pewter air chilled his cheeks. The second crystal he carried back through the Endless Hall and out into the cold Downriver night of his own year, 2000, walking quietly along darkened sidewalks until he stood in front of an old red-brown brick house with an American flag hanging still beside the porch.
+The glove box clicked shut with a soft latch that nobody upstairs would ever hear. He carried the second one back through the Endless Hall and out into the cold Downriver night of his own year, 2000, walking quietly along darkened sidewalks until he stood in front of an old red-brown brick house with an American flag hanging still beside the porch.
 
 His dad’s house. His dad, Elijah, Sr., older—or rather, the house where his dad would live on, older and alive, long after Eli had grown up and moved into a house with a silver refrigerator.
 
@@ -1170,7 +1168,7 @@ Two stones, he thought, his faint gold halo warming his hair in the winter dark.
 
 It started small. Eli was good at small.
 
-On a Tuesday night in the first week of December, with the first Christmas lights going up along the street, his older self was back in the dark sedan again, driving through quiet streets with no flight plan and no destination on the glowing map. Eli, folded into the footwell behind the driver’s seat with his intact red-striped sleeves tucked close to his ribs, waited until the car slowed for a yellow light. Reaching forward carefully in the dark, he laid two fingers lightly against the closed door of the passenger glove box.
+On a Tuesday night in the first week of December, with the first Christmas lights going up along the street, his older self was back in the dark sedan again, driving through quiet streets with no flight plan and no destination on the glowing map. Eli, folded into the footwell behind the driver’s seat, waited until the car slowed for a yellow light. Reaching forward carefully in the dark, he laid two fingers lightly against the closed door of the passenger glove box.
 
 Inside, beneath the owner’s manual and the crumpled napkins, the clear crystal hummed once against his fingertips. Somewhere across town, buried in the cold mulch of a porch planter, its twin hummed back, instant and true.
 
@@ -1190,7 +1188,7 @@ Eli learned the rhythms after that. He learned that a heart could be steadied wi
 
 In a quiet world of wet slate and mossy stone, he had found a small, round pebble that pulsed slowly and steadily, about once every second. It was smooth as river glass, the soft gray of a pigeon’s wing, and faintly warm to the touch, like something someone had just set down from their palm. Whenever Eli held it against his own ribs, his pulse slowed down to match it, and a deep, unhurried calm spread through his chest like warm water.
 
-It took him three nights of watching from the back seat to find the right hiding spot—a small, dark gap beneath the rubber mat at the bottom of the cupholder recess where nobody ever looked. He hid the pigeon-gray stone inside the shallow rubber recess of the center console in the future man’s car, tucked right where a driver’s right hand naturally fell between gear shifts. On the bad nights—when the man’s knuckles went white on the wheel and his breathing grew shallow at red lights—his right hand would drift down without him even realizing it, resting lightly over the console where the stone pulsed beneath the plastic, and he would breathe out, and slow, and slow.
+It took him three nights of watching from the back seat to find the right hiding spot for the pigeon-gray stone: the shallow rubber recess of the center console in the future man’s car, right where a driver’s right hand naturally fell between gear shifts. On the bad nights—when the man’s knuckles went white on the wheel and his breathing grew shallow at red lights—his right hand would drift down without him even realizing it, resting lightly over the console where the stone pulsed beneath the plastic, and he would breathe out, and slow, and slow.
 
 Sometimes the saves were so small they were almost nothing at all—little nudges that any grown-up would call coincidence, luck, or a stray memory surfacing at the right second. Yet Eli knew better. Every small save was a thread tied gently between two rooms that had drifted too far apart.
 
@@ -1274,19 +1272,19 @@ From the shadow of the pantry door, Eli watched him go.
 
 He never did find out what the man did with the penny. That part was up to him.
 
-Even the family seemed to catch the drift of it without knowing why. A week later, Rebekah came down to the breakfast table wearing a faded rec-league soccer jersey with the number 47 peeling slightly across the back, sliding onto her stool as if it were any ordinary shirt. Halfway through cereal, five-year-old Rachel looked up from the purple crayon she was rolling across a napkin and asked out of nowhere, “Daddy, when can we see Grandpa?” she asked, looking straight across the table with cereal milk on her chin, as if the question had just floated down from the ceiling.
+Even the family seemed to catch the drift of it without knowing why. A week later, Rebekah came down to the breakfast table wearing a faded rec-league soccer jersey with the number 47 peeling slightly across the back, sliding onto her stool as if it were any ordinary shirt. Halfway through cereal, five-year-old Rachel looked up from the purple crayon she was rolling across a napkin, cereal milk on her chin, and asked out of nowhere, “Daddy, when can we see Grandpa?”
 
 Eli, tucked behind the long dining-room curtains, didn’t make Rachel say it. He didn’t nudge Rebekah into pulling that jersey out of her drawer, and he didn’t force the man’s hand onto the phone or the steering wheel. He wasn’t allowed. That was the iron rule of the Endless Hall, and he felt it deep in his bones: you can watch, you can be there, you can leave small things in the dark—but you can never change what they choose.
 
 Yet as December wore on toward Christmas, Eli noticed something he hadn’t expected.
 
-The more carefully he watched—quietly, without asking for anything back—the more the man in the future house seemed to soften at the edges. He stayed at the table five minutes longer on Saturday mornings, listening to Rebekah’s endless questions without checking his watch. He knelt on the kitchen tile to admire Rachel’s purple-crayon circles on the refrigerator door, and he actually laughed—a real, unguarded sound—when Lucy chased her own tail into the laundry room. Even Mordy seemed to notice the shift, whistling louder from his cage by the window whenever the man walked past. He kissed Lydia’s cheek before heading out to the garage. It was as though being watched over, really watched over with love, did something steady and healing to a person all by itself.
+The more carefully he watched—quietly, without asking for anything back—the more the man in the future house seemed to soften at the edges. He stayed at the table five minutes longer on Saturday mornings, listening to Rebekah’s endless questions without checking his watch. He knelt on the kitchen tile to admire Rachel’s purple-crayon circles on the refrigerator door, and he actually laughed—a real, unguarded sound—when Lucy chased her own tail into the laundry room. He kissed Lydia’s cheek before heading out to the garage. It was as though being watched over, really watched over with love, did something steady and healing to a person all by itself.
 
-He thought about the rule of the Endless Hall—observe, never force—and understood for the first time why the rule existed. Love wasn’t a lever you pulled. It was just staying in the room. And sitting in the shadows of the future kitchen while the coffee maker hissed, Eli realized that keeping watch wasn’t only changing the man—it was steadying his own ten-year-old heart too.
+He understood for the first time why the rule of the Endless Hall existed. Love wasn’t a lever you pulled. It was just staying in the room. And sitting in the shadows of the future kitchen while the coffee maker hissed, Eli realized that keeping watch wasn’t only changing the man—it was steadying his own ten-year-old heart too.
 
 It snowed on Christmas Eve, starting a little after three in the afternoon and never quite making up its mind to stop. By dark the brick houses along the street wore it on their sills and gutters, and the warm white lights Elijah had stapled along the eaves the second weekend of December—crooked over the garage, where he had run out of patience and daylight at the same time—glowed through a slow, soft fall that swallowed every sound on the block.
 
-Inside, the tree took up the whole front corner of the living room. It was a real one, a Fraser fir from the lot behind the hardware store, a little too tall, so that the star at the top leaned against the ceiling at an angle Rebekah said made it look like it was listening. The house smelled of pine needles and the butter cookies Lydia had taken out of the oven an hour before, and faintly of wet wool mittens drying on the heat register by the front door. Under the lowest branches sat a lumpy package addressed in Rebekah’s careful capitals, TO GRANDPA FROM ALL OF US, waiting to go across town in the morning.
+Inside, the tree took up the whole front corner of the living room. It was a real one, a Fraser fir from the lot behind the hardware store, a little too tall, so that the star at the top leaned against the ceiling at an angle Rebekah said made it look like it was listening. The house smelled of pine needles and the butter cookies Lydia had taken out of the oven an hour before. Under the lowest branches sat a lumpy package addressed in Rebekah’s careful capitals, TO GRANDPA FROM ALL OF US, waiting to go across town in the morning.
 
 Rebekah was in charge of the plate for Santa. She took the job seriously and loudly. She wanted to know how many cookies a reindeer could eat, whether Santa got cold at the North Pole or only after he left it, and how he managed houses like theirs, with a gas fireplace behind a glass front you couldn’t fit a cat through, let alone a grown man with a sack. She asked all of it without waiting for a single answer, arranging five cookies into a careful star, then into a circle, then back into a star.
 
@@ -1304,7 +1302,7 @@ Rachel was making the note. The words were Lydia’s job. Lydia wrote *Dear Sant
 
 “It’s the tree,” Rachel said, with enormous patience. “From the top.”
 
-He looked at the card for a long moment. Then he looked up at the leaning star, and back at the card, and nodded slowly. “That’s exactly what it looks like from the top,” he said, and she stood a little taller in her sock feet.
+He looked up at the leaning star, back at the card, and nodded slowly. “That’s exactly what it looks like from the top,” he said, and she stood a little taller in her sock feet.
 
 Phoebe had learned to walk three weeks before, and she regarded the tree as the single greatest thing that had ever happened in the history of the world. She crossed the rug toward it in a series of determined, stiff-legged lurches, arms out for balance, the feet of her red footed pajamas whispering against the wool. Every time she got within reach of the lowest branch, a thick yellow tail swept across her path like a crossing gate. Lucy Ada lay curled at the base of the tree as if somebody had hired her to guard it, thumping the presents, scattering a few strands of tinsel, and Phoebe would stop, sway, regard the tail with deep suspicion, and sit down hard on her diaper. Then she would look around at her family to find out whether this was funny. It was always funny. The girls laughed, and Lydia laughed, and Phoebe, delighted to have caused it, laughed loudest of all—a breathless, hiccuping sound—and got up and tried again.
 
@@ -1316,7 +1314,7 @@ Elijah was lying on his back under the tree. One strand near the bottom had gone
 
 Phoebe patted his cheek with one damp hand, very gently, as if making sure he was real.
 
-Lydia stood in the kitchen doorway with a dish towel over her shoulder and watched them: her husband flat on his back under a Christmas tree with a daughter on each arm and the baby riding his ribs, all four of them staring up into the branches as though the colored bulbs were stars. She didn’t say anything. She had been married to him nine years, the tenth coming, and she knew the difference between a man who was in a room and a man who was watching it from somewhere far away. For a long time she had kept setting a place for the first one and getting the second. Tonight he was all the way here. She could hear it in the way he laughed when Rebekah’s elbow found his stomach—a low, easy, unguarded sound she had not heard in a long time—and she leaned against the doorframe, holding the towel, and let herself have it.
+Lydia stood in the kitchen doorway with a dish towel over her shoulder and watched them: her husband flat on his back under a Christmas tree with a daughter on each arm and the baby riding his ribs, all four of them staring up into the branches as though the colored bulbs were stars. She didn’t say anything. She had been married to him nine years, the tenth coming, and she knew the difference between a man who was in a room and a man who was watching it from somewhere far away. For a long time she had kept setting a place for the first one and getting the second. Tonight he was all the way here. She could hear it in the way he laughed when Rebekah’s elbow found his stomach, and she leaned against the doorframe, holding the towel, and let herself have it.
 
 “There,” he said, and pressed one small green bulb home, and the whole dark strand came on at once. The girls cheered as if he had pulled someone out of a river.
 
@@ -1346,11 +1344,11 @@ Across town in the cold Downriver night, buried under fresh snow and the last of
 
 He was eleven the night the man almost saw him.
 
-Eli had been careless—the kind of careless that creeps in once you’ve done something a hundred times without getting caught. He had stepped back through the gray-blue door too fast, still breathing hard from a world of dry wind and red sand where he’d spent an hour hiding under an overturned skiff. His sneakers were dusty, his intact red-striped sleeves damp with grit, and he hadn’t stopped to listen at the wood before pushing through—too confident after a hundred quiet crossings that nobody in this house ever woke up before dawn. Thinking the house was asleep, he darted straight into the dark kitchen—right where his older self was standing in his socks beside the sink, filling a glass of water from the brushed-steel faucet.
+Eli had been careless—the kind of careless that creeps in once you’ve done something a hundred times without getting caught. He had stepped back through the gray-blue door too fast, still breathing hard from a world of dry wind and red sand where he’d spent an hour hiding under an overturned skiff. His sneakers were dusty, his intact red-striped sleeves damp with grit, and he hadn’t stopped to listen at the wood before pushing through. He darted straight into the dark kitchen—right where his older self was standing in his socks beside the sink, filling a glass of water from the brushed-steel faucet.
 
 The man turned at the faint scuff of rubber on tile.
 
-Every muscle in his legs locked at once. Eli dropped and froze behind the stone island, pressing his palms flat against the floor. The gray tile felt ice-cold through the thin knee of his black sweatpants, a sharp shock against his overheated skin. Behind the island, there was barely enough shadow to hide a crouched eleven-year-old, the hard overhang of the polished quartz pressing down like a weight on his shoulders. His heart hammered so hard against his ribs he was sure the sound would carry across the room. He smelled cold dish soap, sliced lemon lingering sour on the cutting board, and the faint salt of dried sweat cooling on his own neck. A sudden wave of panic tightened his throat; he realized with terrifying clarity that if he shifted an inch to the left, his sneaker heel would scrape the hollow toe-kick with a loud plastic click. If he breathed through his mouth, the man would hear that wet, ragged rasp in the quiet between the faucet’s last drops. He swallowed hard, desperate to quell the twitch in his calf, squeezing his eyes shut as he imagined the man taking two steps around the counter corner and looking directly down into his face.
+Every muscle in his legs locked at once. Eli dropped and froze behind the stone island, pressing his palms flat against the floor. The gray tile felt ice-cold through the thin knee of his black sweatpants, a sharp shock against his overheated skin. His heart hammered so hard against his ribs he was sure the sound would carry across the room. He smelled cold dish soap, sliced lemon lingering sour on the cutting board, and the faint salt of dried sweat cooling on his own neck. A sudden wave of panic tightened his throat; he realized with terrifying clarity that if he shifted an inch to the left, his sneaker heel would scrape the hollow toe-kick with a loud plastic click. If he breathed through his mouth, the man would hear that wet, ragged rasp in the quiet between the faucet’s last drops. He swallowed hard, desperate to quell the twitch in his calf, squeezing his eyes shut as he imagined the man taking two steps around the counter corner and looking directly down into his face.
 
 The only light in the kitchen came from the green digital clock on the stove, glowing 4:47 across the dark cabinetry, and a single thin stripe of pale streetlight slanting through the sidelight glass across the floor between them like a chalk line neither of them was allowed to cross.
 
@@ -1374,7 +1372,7 @@ And the dreams themselves were getting harder to reach.
 
 Some nights in Trenton, he couldn’t find the floating paver road at all. He would lie in his Red Wings sheets in the dark, counting his breaths—in for four, out for four—until his jaw ached, and nothing would come except the ordinary, heavy dark of an ordinary Tuesday night. He would wake up at 1:44 with his green DATA notebook untouched on the dresser and feel a strange, hollow disappointment settle in his chest.
 
-He lay awake staring at the red 1:44 on his dresser until his eyes burned, counting four seconds in and four seconds out just the way the school nurse had taught him at ten, hoping the ceiling square would ripple again. Other nights, when the road did rise beneath his tires and carry him to the top, the ten-foot black cube felt heavy and slow, like trying to wade through chest-deep lake water. Its low hum was fainter against the soles of his sneakers, and worse, it was drifting out of step with his pulse—like hearing a song through the floorboards from two houses down. Along every straight edge, the warm gold thread had faded back toward cold, pale silver.
+Other nights, when the road did rise beneath his tires and carry him to the top, the ten-foot black cube felt heavy and slow, like trying to wade through chest-deep lake water. Its low hum was fainter against the soles of his sneakers, and worse, it was drifting out of step with his pulse—like hearing a song through the floorboards from two houses down. Along every straight edge, the warm gold thread had faded back toward cold, pale silver.
 
 He was growing up, whether he wanted to or not.
 
@@ -1432,11 +1430,11 @@ That night in Trenton, Eli lay awake in his bed long after the house went quiet,
 
 Before the dreams fade completely, Eli thought, his hands clenching once on the Red Wings blanket. Before I lose the road forever, and before I forget what the gold ring felt like when it still warmed my hair.
 
-He thought about the forty-one floating pavers, the storm marble still tucked inside his rolled gym sock, and the faint gold ring that barely warmed his hair anymore. He wasn’t going to settle for leaving pebbles in a console or watching through a kitchen window anymore. If the corridor was closing on him, then he had one shot left to walk all the way to the end of it and find whatever door he had been too young to open at ten.
+He wasn’t going to settle for leaving pebbles in a console or watching through a kitchen window anymore. If the corridor was closing on him, then he had one shot left to walk all the way to the end of it and find whatever door he had been too young to open at ten.
 
 He made up his mind right there in the cold dark. One more trip. One big one—farther down the Endless Hall than he had ever walked before. Not to watch. Not to steal a pebble or a marble or tuck a scrap of cloth behind a seat.
 
-Not a marble, not a pebble, not another garden behind a waterfall that couldn’t cross the threshold. He was going to walk all the way to the end of the pewter floor and find the cure.
+He was going to walk all the way to the end of the pewter floor and find the cure.
 
 When his clock radio clicked over to 1:44 and the furnace kicked on down in the basement, Eli closed his eyes, steadied his breathing—four in, four out—and went looking for the road one last time.
 
@@ -1516,7 +1514,7 @@ At last, the pewter floor ended against a wall of dark, riveted plates, and set 
 
 It had no handle, of course.
 
-Eli stood before the iron plates, his breath fogging faintly in the metallic air, and didn’t even have to form the wish clearly. Even the cold air leaking around the rivets smelled older than any world he had entered—sharp, metallic, and completely unhurried. The door opened on its own, slowly, with a long, low groan of metal on metal that vibrated straight up through his sneakers, and a rush of cold air poured out over his legs—smelling sharply of old paper, ozone, and live electricity.
+Eli stood before the iron plates, his breath fogging faintly in the metallic air, and didn’t even have to form the wish clearly. The door opened on its own, slowly, with a long, low groan of metal on metal that vibrated straight up through his sneakers, and a rush of cold air poured out over his legs—smelling sharply of old paper, ozone, and live electricity.
 
 He stepped over the heavy iron threshold, and his mouth fell open.
 
@@ -1526,7 +1524,7 @@ Endless shelves, rising straight up into the dark above, so impossibly tall that
 
 The shelves themselves were cold iron, beaded with fine condensation that gathered and ran in slow, silent drops down the vertical uprights, pooling faintly along the grating. Yet when Eli held his palm an inch from the glass, the jars weren’t cold at all. Each one gave off its own distinct warmth, and each warmth felt different against his knuckles: a birthday warm as yellow cake just pulled from the oven, a quiet goodbye cool as a train window at midnight, a summer afternoon thick with cut grass and river mud. The light inside the glass flickered softly, the exact way fireflies pulse inside a mason jar on a humid June night in a Michigan backyard.
 
-Each shelf towered twenty feet above his head, swaying almost imperceptibly in the cold draft like the rigging of a ship, and the soft amber flicker of a million captured moments threw long, tangled shadows across his red-striped sleeves. His faint gold halo barely lit the brass tag directly in front of his nose, throwing no light at all onto the dark iron ceiling above. He walked slowly down the first aisle, his plain white sneakers silent on the damp iron grating, staring up at the rows.
+Each shelf towered twenty feet above his head, swaying almost imperceptibly in the cold draft like the rigging of a ship, and the soft amber flicker of a million captured moments threw long, tangled shadows across his red-striped sleeves. He walked slowly down the first aisle, his plain white sneakers silent on the damp iron grating, staring up at the rows.
 
 Inside one jar, a miniature birthday party played out in slow, suspended loops—tiny people leaning over a table to blow out tiny bright candles. Inside another, dark green waves crashed against a stone lighthouse in the middle of a storm. Three shelves down, a boy and a girl stood under a streetlamp in their first kiss; beside them, two hands let go of each other at an airport gate. Every moment that had ever happened, in every world, kept neatly in glass and labeled on narrow brass tags in a language he somehow almost understood.
 
@@ -1548,7 +1546,7 @@ Impossibly, impossibly, Eli could smell it straight through the sealed glass: sh
 
 He pressed his sneakers closer to the damp iron upright, scarcely breathing, afraid even the sound of his own pulse might fog the glass. And sitting right next to the jar on the cold iron shelf was a small silver device no bigger than a deck of cards. On its smooth face, a single soft red light pulsed slowly and steadily—blink, pause, blink, pause—keeping exact, unbroken time with the tiny heartbeat inside the jar.
 
-He stared at the tiny pulsing red light until it seemed to beat inside his own ribs. Eli’s hands were shaking so hard he had to press his wrists against his sweatshirt to steady them. For three years he had been told he could watch and never alter. Now the hinge itself was sitting three inches from his fingers, humming quietly against the cold iron.
+Eli’s hands were shaking so hard he had to press his wrists against his sweatshirt to steady them. For three years he had been told he could watch and never alter. Now the hinge itself was sitting three inches from his fingers, humming quietly against the cold iron.
 
 This is it, he thought, his chest swelling until it hurt. This is the door. This is how I go back. This is how I fix it once and for all.
 
@@ -1568,7 +1566,7 @@ Not a slow fade like a dimmer switch turning down, not a flicker like a dying bu
 
 The tiny hospital room—the man in the bed, the six-year-old in his too-big coat, the nurse turning toward the door, the soft green line on the monitor—snapped out all at once, as if someone had pinched a candle flame between wet fingers.
 
-Then the jar beside it went dark. Then the jar beside that one. Then the entire low shelf, and the shelf above it, and the darkness raced upward and down the iron aisle like a fuse burning in reverse. Within two heartbeats, every single moment in every single jar across the Vault winked out—birthdays, storms, airport goodbyes, summer beaches—leaving only cold glass and wet metal in the sudden gloom. The warm smell of hospital floor wax vanished as if a window had been slammed shut, replaced instantly by the sharp, metallic chill of wet iron and ozone. A wave of dead, stagnant cold rolled off the blackened shelves, thick with the oily tang of scorched copper and old dust. The quiet hum of preserved lives died into an absolute, suffocating silence so heavy it pressed against Eli’s eardrums like rising water.
+Then the jar beside it went dark. Then the jar beside that one. Then the entire low shelf, and the shelf above it, and the darkness raced upward and down the iron aisle like a fuse burning in reverse. Within two heartbeats, every single moment in every single jar across the Vault winked out—birthdays, storms, airport goodbyes, summer beaches—leaving only cold glass and wet metal in the sudden gloom. The warm smell of hospital floor wax vanished as if a window had been slammed shut, replaced instantly by the sharp, metallic chill of wet iron and ozone. The quiet hum of preserved lives died into an absolute, suffocating silence so heavy it pressed against Eli’s eardrums like rising water.
 
 And the walls opened their eyes.
 
@@ -1606,13 +1604,13 @@ And for the first and only time in his life, its void-black surface showed him h
 
 He saw a thirteen-year-old boy in black sweatpants with a dull-black patch on the left knee, intact red stripes down both sleeves, eyes wide and mouth open in a silent gasp—and behind his shoulders, filling the dark glass, a thousand pale watchful eyes surging down the cracking hall.
 
-reached out toward his own mirror image, the dark face of the monolith radiating a strange, prickling heat that smelled of scorched tin and deep water. The black mirror surface vibrated so hard it blurred, rippling like dark oil in a pan, reflecting the neon-bright flash of the disintegrating hallway in blinding, distorted arcs of violet light.
+He reached out toward his own mirror image, the dark face of the monolith radiating a strange, prickling heat that smelled of scorched tin and deep water. The black mirror surface vibrated so hard it blurred, rippling like dark oil in a pan, reflecting the neon-bright flash of the disintegrating hallway in blinding, distorted arcs of violet light.
 
 The cube’s slow heartbeat hum—the steady, comforting weight that had kept time with his pulse since the very first night—climbed higher and higher until it became a piercing, unbearable shriek that rattled his teeth.
 
 The silver-gold hairline edges had gone completely white-hot, blinding against the void, yet he had nowhere else to go. Eli hit the spinning surface palms-first, expecting it to open, expecting to fall through into his bed.
 
-For one terrible fraction of a second, he saw his own terrified eyes staring back at him out of the void black, framed by the intact red stripes on his sleeves and a thousand pale eyes behind his shoulders. The cube didn’t let him in.
+The cube didn’t let him in.
 
 It threw him.
 
@@ -1646,7 +1644,7 @@ He looked down at his right shoulder and felt his stomach drop out from under hi
 
 The anatomical right sleeve had been torn clean off at the seam, leaving only ragged, uneven black threads hanging over his bare upper arm. The ends of the threads were dark and brittle, singed by heat. When he lifted his shoulder and pressed his nose near the torn fabric, it smelled unmistakably of a struck match and cold rain. The crisp red stripe that should have run from his shoulder down to his wrist ended in nothing at all. He ran two trembling fingers around the raw armhole, half expecting to find wet iron or gray ash still clinging to the hem, and found only scorched thread and cold skin.
 
-The frayed threads rasped against his goosefleshed skin as he shifted his weight, each tiny fiber stiff as a wire. In the dim crimson haze cast by the digital clock, the bare arm looked pale and ghostly, severed from the familiar warmth of his clothes. A prickle of heat washed over his shoulder, contrasting sharply with the icy draft sneaking through the window sash. When he carefully touched the torn shoulder seam, his fingernails snagged on tiny hard beads of melted polyester where the synthetic blend had fused under intense heat. The raw edge felt sharp, jagged, and entirely alien against his flesh.
+The frayed threads rasped against his goosefleshed skin as he shifted his weight, each tiny fiber stiff as a wire. When he carefully touched the torn shoulder seam, his fingernails snagged on tiny hard beads of melted polyester where the synthetic blend had fused under intense heat. The raw edge felt sharp, jagged, and entirely alien against his flesh.
 
 He sat staring at the ragged, singed black threads over his bare shoulder until his eyes watered in the dim red glow of 1:44. He knew where the rest of it was. He knew without having to guess. It was out there somewhere, in some world behind a handleless door—caught in the dark between rooms, or tangled in the jaws of something gray. Or maybe somewhere stranger still, somewhere it had already been found and folded away inside a glove box he wouldn’t own for another twenty-four years.
 
@@ -1654,7 +1652,7 @@ Eli sat up slowly on the carpet, wrapped his left arm across his ribs, and close
 
 Nothing came. Only the ordinary, flat black behind his eyelids, empty as a shut closet.
 
-He tried again the next night, and the night after that—lying flat on his back in his Red Wings sheets, counting four in and four out until his ribs ached, begging the pale square on the ceiling to ripple even once. He tried for weeks, lying completely still until 1:44 came and went on the dresser, until his eyes ached from staring at the unmoving square on the ceiling. After school, he walked slowly past the Brannigans’ house and stared down at the fourth sidewalk slab lifted slightly by the maple root, waiting for it to tilt.
+He tried again the next night, and the night after that—lying flat on his back in his Red Wings sheets, counting four in and four out until his ribs ached, begging the pale square on the ceiling to ripple even once. After school, he walked slowly past the Brannigans’ house and stared down at the fourth sidewalk slab lifted slightly by the maple root, waiting for it to tilt.
 
 The cube was gone. The Endless Hall was gone. The floating paver road was just a cracked Michigan sidewalk again, and the sidewalk stayed stubbornly on the ground, cold and gray under the winter streetlights. Even the storm marble and the bell pebble in his sock drawer felt like ordinary glass and stone now—quiet, heavy, and completely mute.
 
@@ -1668,7 +1666,7 @@ The heavy scent of floor wax and old dust hung thick in the study hall, punctuat
 
 In eighth-grade English, when they were assigned a short story, he wrote about a boy who traveled across a hundred worlds looking for a way to steal a healthy heart from another place, only to get locked outside the door forever. Mrs. Dunleavy gave him an A, circled the last paragraph, and wrote Wow! in bright red pen across the top margin.
 
-He kept the paper folded inside his binder for the rest of eighth grade, reading the red ink over whenever the afternoons felt too quiet and ordinary. Eli smiled politely, tucked the paper into his folder, and never told her a single word of it was true.
+Eli smiled politely, tucked the paper into his folder, and never told her a single word of it was true.
 
 Outside, the January wind rattled the frost ferns on his windowpane, indifferent and cold. He was thirteen. Down the hall behind his parents’ closed door, his dad’s heart was still beating in the dark. And his own heart, he realized—sitting there on the cold bedroom floor with one bare arm and a thin line of blood drying on his left shin—had just broken for the second time.
 
@@ -1686,7 +1684,7 @@ The neon sign over the strip-mall storefront flickered with a faint, high-freque
 
 He glanced down at his left wrist. The dark face of his wristwatch caught the amber glare of a nearby streetlamp. 7:42 PM.
 
-He stepped inside. A bell jingled softly overhead, a tinny, cheerful sound that felt entirely alien to the knot of desperation tightening in his chest. Behind the counter sat a young woman with neon-green hair reading a paperback. She barely looked up as he approached, standardizing her customer-service smile into something automatic.
+He stepped inside. A bell jingled softly overhead, a tinny, cheerful sound that felt entirely alien to the knot of desperation tightening in his chest. Behind the counter sat a young woman with neon-green hair reading a paperback. She barely looked up as he approached.
 
 “Ninety minutes?” she asked, her voice raspy.
 
@@ -1696,11 +1694,11 @@ He stepped inside. A bell jingled softly overhead, a tinny, cheerful sound that 
 
 “Yeah. Last night.”
 
-She typed something into a clackey mechanical keyboard, the monitor casting a sickly blue wash over her face. “Cool. That’ll be sixty-one forty-four.”
+She typed something into a clacking mechanical keyboard, the monitor casting a sickly blue wash over her face. “Cool. That’ll be sixty-one forty-four.”
 
 Eli pulled his wallet from his back pocket, his fingers slightly stiff. He handed over his debit card. The machine beeped, the tiny thermal printer whirred, and the receipt was pushed across the counter toward him. $61.44. A ridiculous sum for an hour of floating in salt water, but money was irrelevant now. Everything was irrelevant except forcing the doorway back open.
 
-He had tried everything else. Meditation apps, lucid dreaming techniques, cold showers, staying awake for thirty-six hours straight until his eyes burned like embers, hoping exhaustion would strip away his waking mind’s defense mechanisms. None of it had worked. The gate that had once opened so effortlessly in his sleep—that vast, silent threshold of obsidian darkness and shimmering intent—had remained locked tight for weeks. The waking world felt thin, papery, and dry, like a husk pressed between the pages of a heavy book. He needed sensory deprivation. He needed total silence. He needed to cut off every external nerve ending until there was nothing left for his consciousness to anchor to except the inner void.
+He had tried everything else. Meditation apps, lucid dreaming techniques, cold showers, staying awake for thirty-six hours straight until his eyes burned like embers, hoping exhaustion would strip away his waking mind’s defense mechanisms. None of it had worked. The gate that had once opened so effortlessly in his sleep—that vast, silent threshold of obsidian darkness and shimmering intent—had remained locked tight for weeks. The waking world felt thin, papery, and dry, like a husk pressed between the pages of a heavy book. He needed total silence. He needed to cut off every external nerve ending until there was nothing left for his consciousness to anchor to except the inner void.
 
 “Room Three,” the girl said, handing him a small plastic bottle of earplugs. “Showers in the room. Rinse off before and after. Light button is on the left wall inside the tank, but most people just turn it off once they settle in. I’ll signal the end of your session by pulsing the jets.”
 
@@ -1710,7 +1708,7 @@ He took the earplugs and walked down the dimly lit hallway. The air smelled stro
 
 The tank looked less like a wellness device and more like a subterranean vault or an escape pod from a deep-space freighter. It was smooth, molded fiberglass, painted a dull off-white, with a heavy hinged door that opened upward on hydraulic struts.
 
-Eli locked the heavy deadbolt on the suite door, isolating himself from the hallway. He unzipped his gray hoodie, pulled it over his head, and folded it neatly on the wooden bench, placing his watch carefully on top of the fabric. The ticking of the watch was invisible, but he knew the seconds were bleeding away. He unbuttoned his jeans, kicked off his shoes, and stripped down completely.
+Eli locked the heavy deadbolt on the suite door, isolating himself from the hallway. He unzipped his gray hoodie, pulled it over his head, and folded it neatly on the wooden bench, placing his watch carefully on top of the fabric. He unbuttoned his jeans, kicked off his shoes, and stripped down completely.
 
 He stepped into the shower, turning the dial until the water ran lukewarm. He scrubbed his skin with the unscented soap provided, washing away the sweat of the day, the grease of the city, the invisible residue of his waking failures. When he stepped out, he rolled the wax earplugs between his thumbs and forefingers, shaping them into tight cones, and shoved them deep into his ear canals. The ambient sound of the building—the low thrum of the HVAC system, the distant rumble of traffic from the boulevard—vanished instantly, replaced by a hollow, cavernous pressure.
 
@@ -1724,7 +1722,7 @@ Not the darkness of a bedroom with blinds pulled, where the eyes eventually adap
 
 Eli lay back.
 
-The water caught him immediately, lifting his hips, pushing his chest up toward the invisible ceiling. His feet floated freely; his arms drifted outward like waterlogged branches. He buoyed effortlessly on the dense liquid.
+The water caught him immediately, lifting his hips, pushing his chest up toward the invisible ceiling. His feet floated freely; his arms drifted outward like waterlogged branches.
 
 At first, the sensory isolation was jarring. His brain, starved of visual and tactile inputs, began to invent sensations. Sparks of static electricity flared behind his eyelids—phosphenes blooming like ghostly blue flowers in the pitch-black space. His skin twitched as the temperature gradient between air and water dissolved entirely. Within five minutes, he could no longer tell where his body ended and the pool began. He was simply a locus of awareness suspended in a warm, weightless sea.
 
@@ -1734,7 +1732,7 @@ Without external acoustics, his ears turned inward. The silence was not quiet; i
 
 *Thump-thump. Thump-thump.*
 
-It sounded like a muffled bass drum being struck inside a wet cavern. Every contraction echoed through his ribcage, rattling his inner ear. *Thump-thump.* It was louder than anywhere he had ever been. He tried to slow his breathing, taking long, measured inhalations through his nose, expanding his diaphragm, letting the air out in a slow, controlled hiss.
+It sounded like a muffled bass drum being struck inside a wet cavern. *Thump-thump.* It was louder than anywhere he had ever been. He tried to slow his breathing, taking long, measured inhalations through his nose, expanding his diaphragm, letting the air out in a slow, controlled hiss.
 
 *Focus,* he told himself. *Find the seam.*
 
@@ -1768,7 +1766,7 @@ He softened his focus, staring past the gray line, just as he had learned to do 
 
 The door. It was there.
 
-A rush of cold, electric validation flooded his veins. He wasn’t crazy. The passage hadn’t vanished forever; it was merely obscured by the noise of the waking world. The float tank had worked. The sensory deprivation had stripped away the interference.
+A rush of cold, electric validation flooded his veins. He wasn’t crazy. The passage hadn’t vanished forever; it was merely obscured by the noise of the waking world.
 
 Eli gathered his willpower, assembling every shred of focus he possessed into a single, pushing force. He reached out with his mind, grabbing the edge of the gray seam, and pulled.
 
@@ -1786,7 +1784,7 @@ It hung there in the darkness, a stubborn, pale thread, mocking him. It was open
 
 “Come on,” Eli whispered aloud. The sound of his own physical voice was muffled, deadened by the enclosed fiberglass space, sounding pitiful and small.
 
-He tried again, straining until his scalp felt tight and his teethached from clenching his jaw. He tried to relax into it; he tried to storm it; he tried to bypass it entirely. But the gray line remained fixed, an unyielding hair-width crack in the universe.
+He tried again, straining until his scalp felt tight and his teeth ached from clenching his jaw. He tried to relax into it; he tried to storm it; he tried to bypass it entirely. But the gray line remained fixed, an unyielding hair-width crack in the universe.
 
 Slowly, inexorably, the faint gray illumination began to fade. The seam thinned, turning from pale gray to a dull, bruised charcoal.
 
@@ -1796,7 +1794,7 @@ The line snapped shut.
 
 The void returned, absolute and total.
 
-A moment later, a low, low-frequency vibration hummed through the floor of the tank. The water jets pulsed twice, sending a gentle wave of warm salt water over his chest. Sixty minutes were up.
+A moment later, a low vibration hummed through the floor of the tank. The water jets pulsed twice, sending a gentle wave of warm salt water over his chest. Sixty minutes were up.
 
 Eli lay still in the pitch-black water for a long, hollow minute, his lungs expanding and contracting, his heart hammering out a dull, defeated rhythm against his ribs. The silence was no longer profound; it was just quiet. The tank was just a plastic tub filled with warm, salty water in a cheap strip mall.
 
@@ -1816,7 +1814,7 @@ The strip-mall parking lot was mostly empty. Rain had begun to fall, slicking th
 
 The hum of the CRT monitor was the only constant companion in the small, carpetless apartment. At twenty-one, Eli had whittled his existence down to a collection of bare necessities, organized not for comfort, but for absolute clarity. The radiator in the corner clanked sporadically, releasing bursts of dry heat that smelled of scorching dust, while outside, the city murmured under a blanket of wet November fog.
 
-He sat on a cheap folding chair, staring at the graphite-stained wall directly across from his desk. Over the past three months, the plaster had transformed into a complex, sprawling blueprint of three-dimensional cubes. Hundreds of them were drawn in 4H pencil—crisp, precise, overlapping at angles that hurt the eyes if stared at too long. Some were shaded to indicate volume; others were drawn as wireframes, exposing their inner geometry. Eli held an 8B graphite stick between his thumb and forefinger, his tip blackened to the knuckle as he traced another vector onto the wall.
+He sat on a cheap folding chair, staring at the graphite-stained wall directly across from his desk. Over the past three months, the plaster had transformed into a complex, sprawling blueprint of three-dimensional cubes. Hundreds of them were drawn in 4H pencil—crisp, precise, overlapping at angles that hurt the eyes if stared at too long. Some were shaded to indicate volume; others were drawn as wireframes, exposing their inner geometry. Eli held an 8B graphite stick between his thumb and forefinger, his fingertips blackened to the knuckle as he traced another vector onto the wall.
 
 He was looking for the seam. He knew it existed—the invisible hinge where a physical structure folded inward toward something vast and unmapped.
 
@@ -1826,7 +1824,7 @@ On the desk, next to an open 3.5-inch floppy disk storage case, sat three blue 1
 
 Eli leaned forward, resting his forehead against the heel of his hand. His head throbbed with the familiar dull ache of cognitive exhaustion. He was trying to rewrite his own mind—to recondition the automatic pathways of perception that kept him tethered to ordinary spatial logic. If the universe was a closed system built on predictable mathematical parameters, then human consciousness was simply an unoptimized process running within it. He wanted to strip away the noise, the emotional interference, the biological instincts that forced a man to see a room as merely four walls and a ceiling.
 
-Yet every time he felt himself approaching the edge of that conceptual breakthrough, reality asserted itself with coarse, undeniable weight. He looked around the small space. The radiator hissed. The peeling yellow wallpaper near the window showed water damage from the floor above. Every door in his waking world still had a metallic knob, a brass latch, a physical handle that required a hand to turn it. The physical world was an oppressive, stubborn engine of inertia.
+Yet every time he felt himself approaching the edge of that conceptual breakthrough, reality asserted itself with coarse, undeniable weight. He looked around the small space. The radiator hissed. The peeling yellow wallpaper near the window showed water damage from the floor above. Every door in his waking world still had a metallic knob, a brass latch, a physical handle that required a hand to turn it.
 
 He reached down and picked up one of the 1.44 MB floppies, sliding it into the drive bay until it snapped into place with a sharp metallic clack. He executed a terminal command, watching the green phosphor text scroll rapidly across the dark glass of the monitor.
 
@@ -1834,9 +1832,9 @@ He reached down and picked up one of the 1.44 MB floppies, sliding it into the d
 `ALLOCATING MEMORY BLOCK...`  
 `PARALLEL MAPPING INITIALIZED...`
 
-The system ran its diagnostics, but Eli was looking past the monitor. His eyes traced the graphite lines on the wall, following a central hypercube projection down toward the baseboard. The math was elegant, but it was trapped in two dimensions on plaster, just as his program was trapped in the rigid sectors of magnetic tape. He needed a catalyst—a sign that the structural patterns he was mapping existed outside his own isolated head.
+The system ran its diagnostics, but Eli was looking past the monitor. His eyes traced the graphite lines on the wall, following a central hypercube projection down toward the baseboard. The math was elegant, but it was trapped in two dimensions on plaster, just as his program was trapped in the rigid sectors of a magnetic disk. He needed a catalyst—a sign that the structural patterns he was mapping existed outside his own isolated head.
 
-A sudden restlessness surged through him, an imperative that had been building for days. Sitting still in the stagnant air of the apartment was beginning to compress his thoughts into a dead-end loop. He needed movement to test the pattern recognition algorithms he had been running in his mind.
+A sudden restlessness surged through him, an imperative that had been building for days. He needed movement to test the pattern recognition algorithms he had been running in his mind.
 
 Eli pulled on a dark wool coat, shoved a small notepad and a stub of pencil into his pocket, and left the apartment.
 
@@ -1862,7 +1860,7 @@ The grey sedan stayed in the center lane, passing under the green overhead sign 
 
 *Second exit: Commerce Street.*
 
-Again, the vehicle ahead maintained its path, coasting past the off-ramp. Eli monitored the gap between them. He felt the weight of the moment pulling him forward, testing whether he had the discipline to follow the thread to its natural terminus. He was mapping the city’s grid in real time, projecting the vector math from his apartment wall onto the highway interchange ahead.
+Again, the vehicle ahead maintained its path, coasting past the off-ramp. Eli monitored the gap between them. He was mapping the city’s grid in real time, projecting the vector math from his apartment wall onto the highway interchange ahead.
 
 *Third exit: Route 9 North.*
 
@@ -1886,7 +1884,7 @@ Eli sat behind the wheel of his idling car under the blinking red light. The sil
 
 He looked at the metal service door of the utility building. It was solid, painted a dull olive green, fitted with a standard commercial lever lock. A handle. Always a handle.
 
-He released a long, slow breath. The number 144 had brought him here, three exits down the highway, only to confront him once again with the absolute physical stubbornness of the world. The universe did not open up just because a man deciphered its underlying numerical rhythm. It remained locked, heavy, and bound by physical laws. The reprogramming he sought could not be achieved by chasing signs on the highway or looking for magical shortcuts through the grid.
+He released a long, slow breath. The number 144 had brought him here, three exits down the highway, only to confront him once again with the absolute physical stubbornness of the world. The universe did not open up just because a man deciphered its underlying numerical rhythm. The reprogramming he sought could not be achieved by chasing signs on the highway or looking for magical shortcuts through the grid.
 
 It had to be built from the inside out. The mind had to become the system that encompassed the room, rather than the room encompassing the mind.
 
@@ -1914,11 +1912,11 @@ On the center of a sagging white plastic folding table sat the construct.
 
 It was a small, tabletop scale model of the box—a six-inch cube constructed from panels of opaque black acrylic. It was built to test structural proportions before he ever committed to the full-scale enclosure he mapped late at night in his grid notebooks. He had welded the seams himself using a syringe of liquid solvent, but his hands had lacked absolute precision. At the upper right edge, where the top face met the side wall, there was a hairline discrepancy. An uneven open joint, no wider than a thumbnail’s edge, stuck out just enough to prevent the corner from sealing perfectly flush.
 
-Eli leaned over the table, his arms propped against the scuffed plastic surface. The overhead light caught the glossy sheen of the dark plastic. reflected back at him was a shallow, distorted image of his own face. It was the face of a twenty-two-year-old man: clean-shaven, pale, with dark circles bruised beneath eyes that had spent forty-eight continuous hours staring at equations and schematic diagrams. The glossy black acrylic mirrored his features with cold clarity, softening the edges of his jaw but sharpening the tired intensity in his gaze.
+Eli leaned over the table, his arms propped against the scuffed plastic surface. The overhead light caught the glossy sheen of the dark plastic. Reflected back at him was a shallow, distorted image of his own face. It was the face of a twenty-two-year-old man: clean-shaven, pale, with dark circles bruised beneath eyes that had spent forty-eight continuous hours staring at equations and schematic diagrams.
 
 He stared at the small box, waiting.
 
-The room was utterly devoid of sound. The tabletop build made no hum, no vibration, no low-frequency resonance. It sat there, an inert block of polished synthetic resin, mute to all his expectations. It did not alter the surrounding atmosphere. It did not distort the light. It simply occupied space, a dead vessel resting on a cheap table in a basement in Chicago.
+The room was utterly devoid of sound. The tabletop build made no hum, no vibration, no low-frequency resonance. It sat there, an inert block of polished synthetic resin, mute to all his expectations. It simply occupied space, a dead vessel resting on a cheap table in a basement in Chicago.
 
 And in that quiet space, Eli felt the weight of a fundamental rift taking hold within his own mind.
 
@@ -1944,7 +1942,7 @@ He reached out a finger, touching the open joint at the top corner of the small 
 
 If light could enter, information could enter. And if information entered, the system collapsed. The environment would measure whatever lay inside, collapsing the wave function instantly. The potential of the universe would freeze into a single, unyielding reality.
 
-Eli stared at his shallow reflection in the black wall of the cube. The clean-shaven youth looking back at him seemed impossibly young to be carrying such a weight. He had no mentor to guide him down this path, no authority figure to validate his theories. There was no grand architect standing in the corner of the room, no approving shadow offering comfort or wisdom. There was only him, the folding table, and the quiet defect in the plastic.
+Eli stared at his shallow reflection in the black wall of the cube. The clean-shaven youth looking back at him seemed impossibly young to be carrying such a weight. He had no mentor to guide him down this path, no authority figure to validate his theories. There was only him, the folding table, and the quiet defect in the plastic.
 
 He pressed his fingertip harder against the uneven joint, feeling the faint bite of the hard acrylic edge against his skin.
 
@@ -1958,9 +1956,9 @@ Unless.
 
 Eli froze, his finger still resting on the flawed seam of the cube.
 
-The blue light of the digital multimeter flickered as a minor voltage fluctuation ripple went through the line, but the basement remained dead silent. The soundless box reflected his pale face back at him, unmoving.
+The blue light of the digital multimeter flickered as a voltage ripple went through the line, but the basement remained dead silent. The soundless box reflected his pale face back at him, unmoving.
 
-The realization did not arrive as an epiphany of light or an burst of scientific inspiration. It arrived as a cold, terrifying drop in the pit of his stomach—a sudden, sharp shift in perspective that made the basement feel instantly larger and far more hostile.
+The realization did not arrive as an epiphany of light or a burst of scientific inspiration. It arrived as a cold, terrifying drop in the pit of his stomach—a sudden, sharp shift in perspective that made the basement feel instantly larger and far more hostile.
 
 The human mind inside could not be the anchor. The occupant could not simply look around and expect the universe to shift. Self-observation was a closed loop.
 
@@ -2004,31 +2002,31 @@ December air leaks through the double-pane aluminum window frame, carrying the s
 
 He rests his elbows on the laminate surface of his desk—a cheap hollow-core door salvaged years ago, now balanced precariously over two steel saw horses. His dark hair is combed back, neat despite the late hour, though a few stray strands catch the glow of the dual monitors. A neatly trimmed mustache frames a tight, deliberate mouth that hasn’t relaxed since sundown. He wears a faded gray zip hoodie pulled taut over his shoulders against the creeping chill. On his left wrist, the brushed steel of his watch glints as the second hand ticks forward with quiet, unyielding mechanical precision.
 
-Surrounding him on three walls are panels of dense, charcoal-colored acoustic foam. Under the harsh emission of the display screens, the foam absorbs the ambient light, casting deep, icy blue shadows into every corner of the small studio space. It is a chamber built for isolation, tailored specifically to isolate sound and eliminate room modes, yet tonight the silence feels heavier than usual.
+Surrounding him on three walls are panels of dense, charcoal-colored acoustic foam. Under the harsh emission of the display screens, the foam absorbs the ambient light, casting deep, icy blue shadows into every corner of the small studio space. It is a chamber built for isolation, yet tonight the silence feels heavier than usual.
 
 Elijah stares at the screen. The Digital Audio Workstation software stretches across thirty-two inches of high-resolution glass. Rows of colorful audio tracks—crisp digital waveforms representing synthesized pads, metallic percussion, sub-bass oscillators, and fragmented field recordings—run horizontally across the display. A solid vertical line, the playhead, sits motionless at precisely 1:44.
 
-For three weeks, this specific transition has remained unyielding. The drop at 1:44 is supposed to ground the entire composition, anchoring the ethereal upper frequencies to a visceral, physical foundation. Instead, every previous mix attempt resulted in mud—a dull, muddy rumble that collapsed the soundstage and smothered the rhythmic momentum.
+For three weeks, this specific transition has remained unyielding. The drop at 1:44 is supposed to ground the entire composition, anchoring the ethereal upper frequencies to a visceral, physical foundation. Instead, every previous mix attempt resulted in a dull, muddy rumble that collapsed the soundstage and smothered the rhythmic momentum.
 
-He rolls his shoulders, feeling the tension locked along his spine. He reaches out toward the audio interface resting to the right of his keyboard. The aluminum hardware glows with soft LED rings around its gain pots. His fingers, calloused at the tips from years of manipulating strings and keys, hover over the master low-pass filter knob.
+He rolls his shoulders, feeling the tension locked along his spine. He reaches out toward the audio interface resting to the right of his keyboard. The aluminum hardware glows with soft LED rings around its gain pots. His fingers, calloused from years of strings and keys, hover over the master low-pass filter knob.
 
 He breathes out slowly, the breath visible for a fraction of a second in the cool room air. He leans forward, closing his eyes briefly to clear his visual field, relying entirely on his ears.
 
-With extreme care, Elijah turns the stepped rotary knob just half a degree clockwise.
+With extreme care, Elijah turns the stepped knob just half a degree clockwise.
 
-The physical click of the pot is imperceptible, but the internal DSP algorithm shifts instantly. He reaches for the spacebar and taps it.
+The click of the pot is imperceptible, but the DSP algorithm shifts instantly. He reaches for the spacebar and taps it.
 
 The playhead sweeps past the 1:44 marker.
 
 Suddenly, the low bass note lands.
 
-It does not merely play through the twin studio monitors sitting on their isolation pads; it detaches itself from the speakers entirely. The fundamental frequency drops to thirty-two hertz—a fundamental tone so deep it bypasses auditory processing and strikes directly into the ribcage. It is a clean, resonant sinusoid, perfectly weighted, stripping away the resonance that had plagued the track for weeks.
+It does not merely play through the twin studio monitors sitting on their isolation pads; it detaches itself from the speakers entirely. The fundamental frequency drops to thirty-two hertz—a tone so deep it bypasses auditory processing and strikes directly into the ribcage. It is a clean, resonant sinusoid, perfectly weighted, stripping away the resonance that had plagued the track for weeks.
 
 Then, the physical room responds.
 
 Elijah opens his eyes. The cool blue light of the monitors flickers once, shifting hue toward a pale, lunar silver. The acoustic foam along the walls seems to recede into an infinite, starless distance, no longer acting as a boundary but as open space.
 
-Down on the floor, the faded carpet begins to tremble. Microscopic specks of dust, stray lint, and fine silica particles lift into the air, suspended by the acoustic pressure wave emanating from the subwoofer beneath the desk. But rather than scattering, the particles align themselves in real time along invisible force lines.
+Down on the floor, the faded carpet begins to tremble. Specks of dust, lint, and fine silica particles lift into the air, suspended by the acoustic pressure wave emanating from the subwoofer beneath the desk. But rather than scattering, the particles align themselves in real time along invisible force lines.
 
 The floorboards dissolve beneath his feet, replaced by a smooth plane of glowing, moonlit sand. Fine, pearlescent grains drift across the surface, responding to the thirty-two-hertz fundamental. They form perfect, intricate geometric lattice patterns—concentric circles intersected by crisp hexagonal grids that ripple outward from the center of the room.
 
@@ -2042,7 +2040,7 @@ It is a pure manifestation of cymatics—sound rendered visible, geometry born f
 
 He touches his left wrist, feeling the rhythmic, steady tick of his watch against the overwhelming, resonant vibration of the room. The contrast between human time and structural frequency feels vast, almost terrifying, yet completely harmonious.
 
-He doesn’t reach for the mouse to stop the playback. He doesn’t pull back from the desk. He remains seated, watching the pale sand shift beneath the dark frame of his studio chair, watching his own creation sculpt reality out of silence.
+He doesn’t reach for the mouse to stop the playback. He remains seated, watching the pale sand shift beneath the dark frame of his studio chair, watching his own creation sculpt reality out of silence.
 
 The playhead continues its journey past 1:44, carrying the heavy low-end note through sixteen bars of perfect, crystalline resonance. The sound fills the space completely, a pillar of pure physical tone holding up the roof of the night.
 
@@ -2058,7 +2056,7 @@ Elijah stands barefoot in the center of the hardwood floor, his soles gripping t
 
 He kneels. His knuckles, thick and calloused from decades of string tension and piano keys, tremble only slightly as he reaches into his pocket.
 
-From the velvet pouch, Elijah extracts the primary crystal. It is the size of an acorn, its surface etched with the familiar geometric micro-fractures of the original batch, surrounding a core of pure, unrefined gold. The gold within the lattice glints beneath the overhead halogen strip. For twenty-six years, it has remained inert in his possession, a cold pebble of dormant potential.
+From the velvet pouch, Elijah extracts the primary crystal. It is the size of an acorn, its surface etched with the familiar geometric micro-fractures of the original batch, surrounding a core of pure, unrefined gold. For twenty-six years, it has remained inert in his possession, a cold pebble of dormant potential.
 
 He sets it down precisely in the center of the sand dish.
 
@@ -2082,7 +2080,7 @@ The two gold-core crystals begin to glow with a faint, amber luminescence, their
 
 Elijah watches, breathless, his toes curling against the floorboards.
 
-The sand expands outward, self-organizing in mid-air. Grains lock against grains, driven by the intense nodal walls of the sound field. The boundary lines sharpen. What began as a mere column of dust rapidly square-offs its edges, expanding past the borders of the metal dish, pushing out into the room.
+The sand expands outward, self-organizing in mid-air. Grains lock against grains, driven by the intense nodal walls of the sound field. The boundary lines sharpen. What began as a mere column of dust rapidly squares off its edges, expanding past the borders of the metal dish, pushing out into the room.
 
 The sound escalates into an all-encompassing roar, yet it remains entirely clean, free of distortion. The air grows cold. Moisture condenses in tiny, shimmering droplets around the perimeter of the growing structure.
 
@@ -2116,7 +2114,7 @@ The boy takes a step forward at the exact same moment.
 
 They stand face to face across the width of the sand cube, separated by ten feet of levitating quartz, bound inside the architecture of the song.
 
-There are no adult faces watching from the doorway. No parents stand in the hall to offer comfort or explanation. No Grandma sits in her rocking chair in the corner of the room to bridge the gap with stories of the old days. The studio is entirely devoid of their ancestors. The space belongs exclusively to the two iterations of the same soul, split by time and rejoined by frequency.
+There are no adult faces watching from the doorway. No parents stand in the hall to offer comfort or explanation. The space belongs exclusively to the two iterations of the same soul, split by time and rejoined by frequency.
 
 Eli reaches out a trembling hand toward the hovering wall of sand. His fingers, small and scratched from childhood games, stop just short of touching the vibrating plane. The faint halo around his shoulders pulses in time with the bass sub-frequencies.
 
@@ -2192,7 +2190,7 @@ The boy gets a fistful of his shirt in each hand.
 
 For a long time, Elijah lets him cry.
 
-He can feel the child’s heartbeat against his stomach. It is extraordinarily quick and light, a bird’s heartbeat, quite distinct from the irregular contractions of the little body in his arms. Higher up, behind the broad flat bone in the center of his own chest, he can feel the heavier beat of his own heart.
+He can feel the child’s heartbeat against his stomach. It is extraordinarily quick and light, a bird’s heartbeat. Higher up, behind the broad flat bone in the center of his own chest, he can feel the heavier beat of his own heart.
 
 Half a beat behind.
 
@@ -2300,7 +2298,7 @@ His eyelashes are wet and gathered into little points. The skin immediately unde
 
 He isn’t afraid.
 
-Years from now, of all the extraordinary things that happen in the spare bedroom of the house that night, this is the thing Elijah will remember with the greatest degree of certainty.
+Years from now, of all the extraordinary things that happen that night, this is the thing Elijah will remember with the greatest degree of certainty.
 
 The boy isn’t afraid at all.
 
@@ -2310,7 +2308,7 @@ The flicker travels down the boy’s right arm.
 
 And as it travels, things begin to mend.
 
-At the torn shoulder of the black sweatshirt, the short, irregular ends of the broken threads lift away from the fabric. Elijah can see each individual filament against the brilliant wall of quartz behind the boy.
+At the torn shoulder of the black sweatshirt, the short, irregular ends of the broken threads lift away from the fabric.
 
 Fine black threads begin to draw themselves out of the air.
 
@@ -2482,7 +2480,7 @@ One particular grain of sand.
 
 The measurement problem.
 
-For the better part of a hundred years, people far better equipped than Elijah to answer the question have been unable to agree on precisely how a wave of possibilities becomes a fact.
+For nearly a hundred years, people far better equipped than Elijah have been unable to agree on precisely how a wave of possibilities becomes a fact.
 
 He looks down at the little patch of gray carpet beside his foot.
 
@@ -2498,7 +2496,7 @@ Through the open studio door he can see a sheet of white paper taped to the wall
 
 Lucy’s tags jingle.
 
-He can follow the slow, laborious progress of the old yellow Labrador through two complete revolutions of her body before she drops back down onto the floor with a long, remarkably human groan.
+The old yellow Labrador turns twice and drops back down onto the floor with a long, remarkably human groan.
 
 From underneath his cover by the kitchen window, Mordy whistles one soft note.
 
@@ -2604,7 +2602,7 @@ Somewhere, maybe, at the edge of a sidewalk in Trenton, a single concrete paver 
 
 In the glove box of his car, underneath the owner’s manual and several old receipts from Meijer, there is a scrap of black fabric with a single red stripe.
 
-He has carried it from one car to the next for years. There are very few things in any of those glove boxes that have made the entire journey with him. He knows the precise feel of the little piece of cloth between his thumb and forefinger, the difference in texture between the black material and the smooth red stripe.
+He has carried it from one car to the next for years. He knows the precise feel of the little piece of cloth between his thumb and forefinger, the difference in texture between the black material and the smooth red stripe.
 
 He has never been able to throw it away.
 
@@ -2668,7 +2666,7 @@ Then the bicycle straightens out underneath him and the boy is well down the blo
 
 Behind him, a pair of headlights comes slowly around the corner.
 
-The light travels across the fronts of the houses on the opposite side of the street, illuminating a succession of brick walls, dark picture windows, the white interior of a covered front porch. It settles along the curb behind the boy.
+The light travels across the brick fronts of the houses on the opposite side of the street. It settles along the curb behind the boy.
 
 His shadow stretches out ahead of him.
 

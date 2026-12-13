@@ -16,7 +16,7 @@ Eli rested his chin on his knees—careful of the tender line on his left kneeca
 
 It was the first time he had ever admitted it, even to himself. Saying it out loud made the air in front of his mouth turn white and thin. All those nights riding up the floating pavers. All those doors without handles. The two suns over the pearl city, the ash and the Hunters, the blue-green storm marble and the bell pebble tucked into a rolled-up gym sock in Trenton. None of it had been a cure. Nothing in any of those worlds could reach backward into a hospital room in 1996 and make one wounded heart behave the way it used to.
 
-He sat with the quiet weight of that truth for a long time, listening to the wind rattle the aluminum track of the overhead door. In Trenton, his green DATA notebook was still sitting on his dresser beside the red 1:44 clock radio, half full of drawings and sleep-cycle notes he had written like a kid trying to crack a combination lock. Now he knew the lock didn’t open backward. There was no button in the Endless Hall that would reset 1996. It didn’t crush him the way he had always feared it would. It just cleared the floor, leaving behind something simpler and harder to argue with. His dad’s heart was still beating in 2000, and this man’s heart—his own heart, twenty-six years ahead—was still aching in the dark.
+He sat with the quiet weight of that truth for a long time, listening to the wind rattle the aluminum track of the overhead door. In Trenton, his green DATA notebook was still sitting on his dresser beside the red 1:44 clock radio, half full of drawings and sleep-cycle notes he had written like a kid trying to crack a combination lock. Now he knew the lock didn’t open backward. It didn’t crush him the way he had always feared it would. It just cleared the floor, leaving behind something simpler and harder to argue with. His dad’s heart was still beating in 2000, and this man’s heart—his own heart, twenty-six years ahead—was still aching in the dark.
 
 “But I can watch him,” he said softly. He lifted his eyes back to the door leading into the warm house, where the man with his mustache and his scar was probably still awake in the dark. “I can watch you.”
 
@@ -30,7 +30,7 @@ But angels didn’t have to be perfect, did they?
 
 Grandma Martha sure hadn’t been perfect. She swore under her breath at the Detroit Tigers on the kitchen radio whenever the bullpen blew a lead in the eighth inning, and she cheated shamelessly at euchre when nobody was watching her hand, slipping a bower off the bottom of the deck with a straight face. She hadn’t been a saint. She had just stayed. When everyone else was too scared to sit in the dark bedroom in 1996, she had sat on the edge of his mattress, clicked her wooden rosary beads, and laid her warm, heavy hand over his ribs until he fell asleep.
 
-They just had to stay. That was the whole secret. Even when the house smelled of hospital soap and nobody knew what to say at dinner, Grandma Martha had stayed in the room until his breathing slowed down. Even when you couldn’t fix the thing that broke, you could still stand in the doorway so nobody had to face the dark by themselves. You didn’t need wings or a miracle; you just had to refuse to leave the room.
+They just had to stay. That was the whole secret. Even when you couldn’t fix the thing that broke, you could still stand in the doorway so nobody had to face the dark by themselves. You didn’t need wings or a miracle; you just had to refuse to leave the room.
 
 “I’ll keep you safe,” Eli whispered to the closed mudroom door. “You won’t even know I’m here. I’ll do it in secret.”
 
@@ -58,7 +58,7 @@ He watched the slow turn of the gold ring for ten seconds, his breath steady and
 
 The gold ring followed him silently toward the mudroom door, turning slow and steady above his head as the watch began.
 
-For a long minute he stood by the driver’s door with his palm resting lightly on the cool metal roof, listening to the furnace settle downstairs. Above him, the gold ring turned once more, soft and unhurried, before he stepped back toward the gray-blue kitchen door and headed home to Trenton.
+Then he stepped back through the gray-blue kitchen door and headed home to Trenton.
 
 ---
 

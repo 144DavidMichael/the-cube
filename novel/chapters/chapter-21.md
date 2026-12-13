@@ -6,7 +6,7 @@ The neon sign over the strip-mall storefront flickered with a faint, high-freque
 
 He glanced down at his left wrist. The dark face of his wristwatch caught the amber glare of a nearby streetlamp. 7:42 PM.
 
-He stepped inside. A bell jingled softly overhead, a tinny, cheerful sound that felt entirely alien to the knot of desperation tightening in his chest. Behind the counter sat a young woman with neon-green hair reading a paperback. She barely looked up as he approached, standardizing her customer-service smile into something automatic.
+He stepped inside. A bell jingled softly overhead, a tinny, cheerful sound that felt entirely alien to the knot of desperation tightening in his chest. Behind the counter sat a young woman with neon-green hair reading a paperback. She barely looked up as he approached.
 
 “Ninety minutes?” she asked, her voice raspy.
 
@@ -16,11 +16,11 @@ He stepped inside. A bell jingled softly overhead, a tinny, cheerful sound that 
 
 “Yeah. Last night.”
 
-She typed something into a clackey mechanical keyboard, the monitor casting a sickly blue wash over her face. “Cool. That’ll be sixty-one forty-four.”
+She typed something into a clacking mechanical keyboard, the monitor casting a sickly blue wash over her face. “Cool. That’ll be sixty-one forty-four.”
 
 Eli pulled his wallet from his back pocket, his fingers slightly stiff. He handed over his debit card. The machine beeped, the tiny thermal printer whirred, and the receipt was pushed across the counter toward him. $61.44. A ridiculous sum for an hour of floating in salt water, but money was irrelevant now. Everything was irrelevant except forcing the doorway back open.
 
-He had tried everything else. Meditation apps, lucid dreaming techniques, cold showers, staying awake for thirty-six hours straight until his eyes burned like embers, hoping exhaustion would strip away his waking mind’s defense mechanisms. None of it had worked. The gate that had once opened so effortlessly in his sleep—that vast, silent threshold of obsidian darkness and shimmering intent—had remained locked tight for weeks. The waking world felt thin, papery, and dry, like a husk pressed between the pages of a heavy book. He needed sensory deprivation. He needed total silence. He needed to cut off every external nerve ending until there was nothing left for his consciousness to anchor to except the inner void.
+He had tried everything else. Meditation apps, lucid dreaming techniques, cold showers, staying awake for thirty-six hours straight until his eyes burned like embers, hoping exhaustion would strip away his waking mind’s defense mechanisms. None of it had worked. The gate that had once opened so effortlessly in his sleep—that vast, silent threshold of obsidian darkness and shimmering intent—had remained locked tight for weeks. The waking world felt thin, papery, and dry, like a husk pressed between the pages of a heavy book. He needed total silence. He needed to cut off every external nerve ending until there was nothing left for his consciousness to anchor to except the inner void.
 
 “Room Three,” the girl said, handing him a small plastic bottle of earplugs. “Showers in the room. Rinse off before and after. Light button is on the left wall inside the tank, but most people just turn it off once they settle in. I’ll signal the end of your session by pulsing the jets.”
 
@@ -30,7 +30,7 @@ He took the earplugs and walked down the dimly lit hallway. The air smelled stro
 
 The tank looked less like a wellness device and more like a subterranean vault or an escape pod from a deep-space freighter. It was smooth, molded fiberglass, painted a dull off-white, with a heavy hinged door that opened upward on hydraulic struts.
 
-Eli locked the heavy deadbolt on the suite door, isolating himself from the hallway. He unzipped his gray hoodie, pulled it over his head, and folded it neatly on the wooden bench, placing his watch carefully on top of the fabric. The ticking of the watch was invisible, but he knew the seconds were bleeding away. He unbuttoned his jeans, kicked off his shoes, and stripped down completely.
+Eli locked the heavy deadbolt on the suite door, isolating himself from the hallway. He unzipped his gray hoodie, pulled it over his head, and folded it neatly on the wooden bench, placing his watch carefully on top of the fabric. He unbuttoned his jeans, kicked off his shoes, and stripped down completely.
 
 He stepped into the shower, turning the dial until the water ran lukewarm. He scrubbed his skin with the unscented soap provided, washing away the sweat of the day, the grease of the city, the invisible residue of his waking failures. When he stepped out, he rolled the wax earplugs between his thumbs and forefingers, shaping them into tight cones, and shoved them deep into his ear canals. The ambient sound of the building—the low thrum of the HVAC system, the distant rumble of traffic from the boulevard—vanished instantly, replaced by a hollow, cavernous pressure.
 
@@ -44,7 +44,7 @@ Not the darkness of a bedroom with blinds pulled, where the eyes eventually adap
 
 Eli lay back.
 
-The water caught him immediately, lifting his hips, pushing his chest up toward the invisible ceiling. His feet floated freely; his arms drifted outward like waterlogged branches. He buoyed effortlessly on the dense liquid.
+The water caught him immediately, lifting his hips, pushing his chest up toward the invisible ceiling. His feet floated freely; his arms drifted outward like waterlogged branches.
 
 At first, the sensory isolation was jarring. His brain, starved of visual and tactile inputs, began to invent sensations. Sparks of static electricity flared behind his eyelids—phosphenes blooming like ghostly blue flowers in the pitch-black space. His skin twitched as the temperature gradient between air and water dissolved entirely. Within five minutes, he could no longer tell where his body ended and the pool began. He was simply a locus of awareness suspended in a warm, weightless sea.
 
@@ -54,7 +54,7 @@ Without external acoustics, his ears turned inward. The silence was not quiet; i
 
 *Thump-thump. Thump-thump.*
 
-It sounded like a muffled bass drum being struck inside a wet cavern. Every contraction echoed through his ribcage, rattling his inner ear. *Thump-thump.* It was louder than anywhere he had ever been. He tried to slow his breathing, taking long, measured inhalations through his nose, expanding his diaphragm, letting the air out in a slow, controlled hiss.
+It sounded like a muffled bass drum being struck inside a wet cavern. *Thump-thump.* It was louder than anywhere he had ever been. He tried to slow his breathing, taking long, measured inhalations through his nose, expanding his diaphragm, letting the air out in a slow, controlled hiss.
 
 *Focus,* he told himself. *Find the seam.*
 
@@ -88,7 +88,7 @@ He softened his focus, staring past the gray line, just as he had learned to do 
 
 The door. It was there.
 
-A rush of cold, electric validation flooded his veins. He wasn’t crazy. The passage hadn’t vanished forever; it was merely obscured by the noise of the waking world. The float tank had worked. The sensory deprivation had stripped away the interference.
+A rush of cold, electric validation flooded his veins. He wasn’t crazy. The passage hadn’t vanished forever; it was merely obscured by the noise of the waking world.
 
 Eli gathered his willpower, assembling every shred of focus he possessed into a single, pushing force. He reached out with his mind, grabbing the edge of the gray seam, and pulled.
 
@@ -106,7 +106,7 @@ It hung there in the darkness, a stubborn, pale thread, mocking him. It was open
 
 “Come on,” Eli whispered aloud. The sound of his own physical voice was muffled, deadened by the enclosed fiberglass space, sounding pitiful and small.
 
-He tried again, straining until his scalp felt tight and his teethached from clenching his jaw. He tried to relax into it; he tried to storm it; he tried to bypass it entirely. But the gray line remained fixed, an unyielding hair-width crack in the universe.
+He tried again, straining until his scalp felt tight and his teeth ached from clenching his jaw. He tried to relax into it; he tried to storm it; he tried to bypass it entirely. But the gray line remained fixed, an unyielding hair-width crack in the universe.
 
 Slowly, inexorably, the faint gray illumination began to fade. The seam thinned, turning from pale gray to a dull, bruised charcoal.
 
@@ -116,7 +116,7 @@ The line snapped shut.
 
 The void returned, absolute and total.
 
-A moment later, a low, low-frequency vibration hummed through the floor of the tank. The water jets pulsed twice, sending a gentle wave of warm salt water over his chest. Sixty minutes were up.
+A moment later, a low vibration hummed through the floor of the tank. The water jets pulsed twice, sending a gentle wave of warm salt water over his chest. Sixty minutes were up.
 
 Eli lay still in the pitch-black water for a long, hollow minute, his lungs expanding and contracting, his heart hammering out a dull, defeated rhythm against his ribs. The silence was no longer profound; it was just quiet. The tank was just a plastic tub filled with warm, salty water in a cheap strip mall.
 

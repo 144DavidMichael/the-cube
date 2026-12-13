@@ -74,7 +74,7 @@ At last, the pewter floor ended against a wall of dark, riveted plates, and set 
 
 It had no handle, of course.
 
-Eli stood before the iron plates, his breath fogging faintly in the metallic air, and didn’t even have to form the wish clearly. Even the cold air leaking around the rivets smelled older than any world he had entered—sharp, metallic, and completely unhurried. The door opened on its own, slowly, with a long, low groan of metal on metal that vibrated straight up through his sneakers, and a rush of cold air poured out over his legs—smelling sharply of old paper, ozone, and live electricity.
+Eli stood before the iron plates, his breath fogging faintly in the metallic air, and didn’t even have to form the wish clearly. The door opened on its own, slowly, with a long, low groan of metal on metal that vibrated straight up through his sneakers, and a rush of cold air poured out over his legs—smelling sharply of old paper, ozone, and live electricity.
 
 He stepped over the heavy iron threshold, and his mouth fell open.
 
@@ -84,7 +84,7 @@ Endless shelves, rising straight up into the dark above, so impossibly tall that
 
 The shelves themselves were cold iron, beaded with fine condensation that gathered and ran in slow, silent drops down the vertical uprights, pooling faintly along the grating. Yet when Eli held his palm an inch from the glass, the jars weren’t cold at all. Each one gave off its own distinct warmth, and each warmth felt different against his knuckles: a birthday warm as yellow cake just pulled from the oven, a quiet goodbye cool as a train window at midnight, a summer afternoon thick with cut grass and river mud. The light inside the glass flickered softly, the exact way fireflies pulse inside a mason jar on a humid June night in a Michigan backyard.
 
-Each shelf towered twenty feet above his head, swaying almost imperceptibly in the cold draft like the rigging of a ship, and the soft amber flicker of a million captured moments threw long, tangled shadows across his red-striped sleeves. His faint gold halo barely lit the brass tag directly in front of his nose, throwing no light at all onto the dark iron ceiling above. He walked slowly down the first aisle, his plain white sneakers silent on the damp iron grating, staring up at the rows.
+Each shelf towered twenty feet above his head, swaying almost imperceptibly in the cold draft like the rigging of a ship, and the soft amber flicker of a million captured moments threw long, tangled shadows across his red-striped sleeves. He walked slowly down the first aisle, his plain white sneakers silent on the damp iron grating, staring up at the rows.
 
 Inside one jar, a miniature birthday party played out in slow, suspended loops—tiny people leaning over a table to blow out tiny bright candles. Inside another, dark green waves crashed against a stone lighthouse in the middle of a storm. Three shelves down, a boy and a girl stood under a streetlamp in their first kiss; beside them, two hands let go of each other at an airport gate. Every moment that had ever happened, in every world, kept neatly in glass and labeled on narrow brass tags in a language he somehow almost understood.
 
@@ -106,7 +106,7 @@ Impossibly, impossibly, Eli could smell it straight through the sealed glass: sh
 
 He pressed his sneakers closer to the damp iron upright, scarcely breathing, afraid even the sound of his own pulse might fog the glass. And sitting right next to the jar on the cold iron shelf was a small silver device no bigger than a deck of cards. On its smooth face, a single soft red light pulsed slowly and steadily—blink, pause, blink, pause—keeping exact, unbroken time with the tiny heartbeat inside the jar.
 
-He stared at the tiny pulsing red light until it seemed to beat inside his own ribs. Eli’s hands were shaking so hard he had to press his wrists against his sweatshirt to steady them. For three years he had been told he could watch and never alter. Now the hinge itself was sitting three inches from his fingers, humming quietly against the cold iron.
+Eli’s hands were shaking so hard he had to press his wrists against his sweatshirt to steady them. For three years he had been told he could watch and never alter. Now the hinge itself was sitting three inches from his fingers, humming quietly against the cold iron.
 
 This is it, he thought, his chest swelling until it hurt. This is the door. This is how I go back. This is how I fix it once and for all.
 

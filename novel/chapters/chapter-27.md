@@ -38,7 +38,7 @@ His eyelashes are wet and gathered into little points. The skin immediately unde
 
 He isn’t afraid.
 
-Years from now, of all the extraordinary things that happen in the spare bedroom of the house that night, this is the thing Elijah will remember with the greatest degree of certainty.
+Years from now, of all the extraordinary things that happen that night, this is the thing Elijah will remember with the greatest degree of certainty.
 
 The boy isn’t afraid at all.
 
@@ -48,7 +48,7 @@ The flicker travels down the boy’s right arm.
 
 And as it travels, things begin to mend.
 
-At the torn shoulder of the black sweatshirt, the short, irregular ends of the broken threads lift away from the fabric. Elijah can see each individual filament against the brilliant wall of quartz behind the boy.
+At the torn shoulder of the black sweatshirt, the short, irregular ends of the broken threads lift away from the fabric.
 
 Fine black threads begin to draw themselves out of the air.
 

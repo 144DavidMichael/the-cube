@@ -6,7 +6,7 @@ Not a slow fade like a dimmer switch turning down, not a flicker like a dying bu
 
 The tiny hospital room—the man in the bed, the six-year-old in his too-big coat, the nurse turning toward the door, the soft green line on the monitor—snapped out all at once, as if someone had pinched a candle flame between wet fingers.
 
-Then the jar beside it went dark. Then the jar beside that one. Then the entire low shelf, and the shelf above it, and the darkness raced upward and down the iron aisle like a fuse burning in reverse. Within two heartbeats, every single moment in every single jar across the Vault winked out—birthdays, storms, airport goodbyes, summer beaches—leaving only cold glass and wet metal in the sudden gloom. The warm smell of hospital floor wax vanished as if a window had been slammed shut, replaced instantly by the sharp, metallic chill of wet iron and ozone. A wave of dead, stagnant cold rolled off the blackened shelves, thick with the oily tang of scorched copper and old dust. The quiet hum of preserved lives died into an absolute, suffocating silence so heavy it pressed against Eli’s eardrums like rising water.
+Then the jar beside it went dark. Then the jar beside that one. Then the entire low shelf, and the shelf above it, and the darkness raced upward and down the iron aisle like a fuse burning in reverse. Within two heartbeats, every single moment in every single jar across the Vault winked out—birthdays, storms, airport goodbyes, summer beaches—leaving only cold glass and wet metal in the sudden gloom. The warm smell of hospital floor wax vanished as if a window had been slammed shut, replaced instantly by the sharp, metallic chill of wet iron and ozone. The quiet hum of preserved lives died into an absolute, suffocating silence so heavy it pressed against Eli’s eardrums like rising water.
 
 And the walls opened their eyes.
 
@@ -44,13 +44,13 @@ And for the first and only time in his life, its void-black surface showed him h
 
 He saw a thirteen-year-old boy in black sweatpants with a dull-black patch on the left knee, intact red stripes down both sleeves, eyes wide and mouth open in a silent gasp—and behind his shoulders, filling the dark glass, a thousand pale watchful eyes surging down the cracking hall.
 
-reached out toward his own mirror image, the dark face of the monolith radiating a strange, prickling heat that smelled of scorched tin and deep water. The black mirror surface vibrated so hard it blurred, rippling like dark oil in a pan, reflecting the neon-bright flash of the disintegrating hallway in blinding, distorted arcs of violet light.
+He reached out toward his own mirror image, the dark face of the monolith radiating a strange, prickling heat that smelled of scorched tin and deep water. The black mirror surface vibrated so hard it blurred, rippling like dark oil in a pan, reflecting the neon-bright flash of the disintegrating hallway in blinding, distorted arcs of violet light.
 
 The cube’s slow heartbeat hum—the steady, comforting weight that had kept time with his pulse since the very first night—climbed higher and higher until it became a piercing, unbearable shriek that rattled his teeth.
 
 The silver-gold hairline edges had gone completely white-hot, blinding against the void, yet he had nowhere else to go. Eli hit the spinning surface palms-first, expecting it to open, expecting to fall through into his bed.
 
-For one terrible fraction of a second, he saw his own terrified eyes staring back at him out of the void black, framed by the intact red stripes on his sleeves and a thousand pale eyes behind his shoulders. The cube didn’t let him in.
+The cube didn’t let him in.
 
 It threw him.
 

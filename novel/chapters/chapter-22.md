@@ -2,7 +2,7 @@
 
 The hum of the CRT monitor was the only constant companion in the small, carpetless apartment. At twenty-one, Eli had whittled his existence down to a collection of bare necessities, organized not for comfort, but for absolute clarity. The radiator in the corner clanked sporadically, releasing bursts of dry heat that smelled of scorching dust, while outside, the city murmured under a blanket of wet November fog.
 
-He sat on a cheap folding chair, staring at the graphite-stained wall directly across from his desk. Over the past three months, the plaster had transformed into a complex, sprawling blueprint of three-dimensional cubes. Hundreds of them were drawn in 4H pencil—crisp, precise, overlapping at angles that hurt the eyes if stared at too long. Some were shaded to indicate volume; others were drawn as wireframes, exposing their inner geometry. Eli held an 8B graphite stick between his thumb and forefinger, his tip blackened to the knuckle as he traced another vector onto the wall.
+He sat on a cheap folding chair, staring at the graphite-stained wall directly across from his desk. Over the past three months, the plaster had transformed into a complex, sprawling blueprint of three-dimensional cubes. Hundreds of them were drawn in 4H pencil—crisp, precise, overlapping at angles that hurt the eyes if stared at too long. Some were shaded to indicate volume; others were drawn as wireframes, exposing their inner geometry. Eli held an 8B graphite stick between his thumb and forefinger, his fingertips blackened to the knuckle as he traced another vector onto the wall.
 
 He was looking for the seam. He knew it existed—the invisible hinge where a physical structure folded inward toward something vast and unmapped.
 
@@ -12,7 +12,7 @@ On the desk, next to an open 3.5-inch floppy disk storage case, sat three blue 1
 
 Eli leaned forward, resting his forehead against the heel of his hand. His head throbbed with the familiar dull ache of cognitive exhaustion. He was trying to rewrite his own mind—to recondition the automatic pathways of perception that kept him tethered to ordinary spatial logic. If the universe was a closed system built on predictable mathematical parameters, then human consciousness was simply an unoptimized process running within it. He wanted to strip away the noise, the emotional interference, the biological instincts that forced a man to see a room as merely four walls and a ceiling.
 
-Yet every time he felt himself approaching the edge of that conceptual breakthrough, reality asserted itself with coarse, undeniable weight. He looked around the small space. The radiator hissed. The peeling yellow wallpaper near the window showed water damage from the floor above. Every door in his waking world still had a metallic knob, a brass latch, a physical handle that required a hand to turn it. The physical world was an oppressive, stubborn engine of inertia.
+Yet every time he felt himself approaching the edge of that conceptual breakthrough, reality asserted itself with coarse, undeniable weight. He looked around the small space. The radiator hissed. The peeling yellow wallpaper near the window showed water damage from the floor above. Every door in his waking world still had a metallic knob, a brass latch, a physical handle that required a hand to turn it.
 
 He reached down and picked up one of the 1.44 MB floppies, sliding it into the drive bay until it snapped into place with a sharp metallic clack. He executed a terminal command, watching the green phosphor text scroll rapidly across the dark glass of the monitor.
 
@@ -20,9 +20,9 @@ He reached down and picked up one of the 1.44 MB floppies, sliding it into the d
 `ALLOCATING MEMORY BLOCK...`  
 `PARALLEL MAPPING INITIALIZED...`
 
-The system ran its diagnostics, but Eli was looking past the monitor. His eyes traced the graphite lines on the wall, following a central hypercube projection down toward the baseboard. The math was elegant, but it was trapped in two dimensions on plaster, just as his program was trapped in the rigid sectors of magnetic tape. He needed a catalyst—a sign that the structural patterns he was mapping existed outside his own isolated head.
+The system ran its diagnostics, but Eli was looking past the monitor. His eyes traced the graphite lines on the wall, following a central hypercube projection down toward the baseboard. The math was elegant, but it was trapped in two dimensions on plaster, just as his program was trapped in the rigid sectors of a magnetic disk. He needed a catalyst—a sign that the structural patterns he was mapping existed outside his own isolated head.
 
-A sudden restlessness surged through him, an imperative that had been building for days. Sitting still in the stagnant air of the apartment was beginning to compress his thoughts into a dead-end loop. He needed movement to test the pattern recognition algorithms he had been running in his mind.
+A sudden restlessness surged through him, an imperative that had been building for days. He needed movement to test the pattern recognition algorithms he had been running in his mind.
 
 Eli pulled on a dark wool coat, shoved a small notepad and a stub of pencil into his pocket, and left the apartment.
 
@@ -48,7 +48,7 @@ The grey sedan stayed in the center lane, passing under the green overhead sign 
 
 *Second exit: Commerce Street.*
 
-Again, the vehicle ahead maintained its path, coasting past the off-ramp. Eli monitored the gap between them. He felt the weight of the moment pulling him forward, testing whether he had the discipline to follow the thread to its natural terminus. He was mapping the city’s grid in real time, projecting the vector math from his apartment wall onto the highway interchange ahead.
+Again, the vehicle ahead maintained its path, coasting past the off-ramp. Eli monitored the gap between them. He was mapping the city’s grid in real time, projecting the vector math from his apartment wall onto the highway interchange ahead.
 
 *Third exit: Route 9 North.*
 
@@ -72,7 +72,7 @@ Eli sat behind the wheel of his idling car under the blinking red light. The sil
 
 He looked at the metal service door of the utility building. It was solid, painted a dull olive green, fitted with a standard commercial lever lock. A handle. Always a handle.
 
-He released a long, slow breath. The number 144 had brought him here, three exits down the highway, only to confront him once again with the absolute physical stubbornness of the world. The universe did not open up just because a man deciphered its underlying numerical rhythm. It remained locked, heavy, and bound by physical laws. The reprogramming he sought could not be achieved by chasing signs on the highway or looking for magical shortcuts through the grid.
+He released a long, slow breath. The number 144 had brought him here, three exits down the highway, only to confront him once again with the absolute physical stubbornness of the world. The universe did not open up just because a man deciphered its underlying numerical rhythm. The reprogramming he sought could not be achieved by chasing signs on the highway or looking for magical shortcuts through the grid.
 
 It had to be built from the inside out. The mind had to become the system that encompassed the room, rather than the room encompassing the mind.
 

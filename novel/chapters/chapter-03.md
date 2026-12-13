@@ -13,7 +13,7 @@ Up close, though, the edges were not quite black. Along every seam where two fac
 
 Eli stood beside his front tire with his hands still resting lightly on the handlebars and stared up at it. The sheer scale of the thing should have made him feel small. Instead, it made the dark around him feel measured, as if the void had finally found a shape it could keep.
 
-He took one careful step forward to the very edge of the last paver, his toes half an inch from the drop. From here, he could see straight under the cube’s bottom face—nothing holding it up, no wires, no pedestal, just a clean, flat gap of air between the concrete and the hovering black. The air around the cube felt heavy, charged the way the backyard air felt ten minutes before a July thunderstorm broke over the river. Without any wind touching him, the fine hairs along his forearms lifted slightly toward the black face. It smelled faintly of a struck match and cold rain, and underneath both of those, something clean and mineral that he could only call the inside of a seashell.
+He took one careful step forward to the very edge of the last paver, his toes half an inch from the drop. The air around the cube felt heavy, charged the way the backyard air felt ten minutes before a July thunderstorm broke over the river. Without any wind touching him, the fine hairs along his forearms lifted slightly toward the black face. It smelled faintly of a struck match and cold rain, and underneath both of those, something clean and mineral that he could only call the inside of a seashell.
 
 He should have been terrified. Some quiet, sensible part of him—the part that checked the closet door before turning out his lamp—was waiting for him to turn the bike around and coast back down the floating slabs.
 
@@ -27,7 +27,7 @@ The cube asked for nothing. It didn’t tilt toward him, and it didn’t pull aw
 
 Slowly, Eli let go of the left handlebar and leaned a few inches closer over his front tire.
 
-The surface of the cube was smooth enough to hold a reflection, faint and deep, like looking into polished obsidian or a window at night with the kitchen light behind you. Looking into that dark glass, he could see the pale line of the twisting paver road stretching away behind him. He could see the faint, sourceless glow of the streetlight from the world below, and he could see the chrome curve of his bike’s handlebars, the silver brake lever, and the worn rubber grips.
+The surface of the cube was smooth enough to hold a reflection, faint and deep, like looking into polished obsidian or a window at night with the kitchen light behind you. Looking into that dark glass, he could see the pale line of the twisting paver road stretching away behind him. He could see the chrome curve of his bike’s handlebars, the silver brake lever, and the worn rubber grips.
 
 He could see everything except himself.
 
@@ -77,7 +77,7 @@ He kicked back the covers and looked down.
 
 He was wearing his black sweatpants with the red stripe down each leg, and the matching black sweatshirt with the red stripe down each sleeve. Across the left knee, the fabric was split cleanly open in a vertical cut a little under two inches long, its edges stiff and dark with dried blood. Beneath the tear, a thin, slightly jagged line of raw skin had already begun to scab over.
 
-Eli swung his legs over the side of the mattress and tested his weight on the floor. The cut pulled tight as he stood, stinging sharply, and he bit the inside of his cheek to keep quiet. His blue plaid pajama bottoms were still folded neatly on the chair beside the dresser, right where he had tossed them before climbing into bed. If his mom saw blood on his pants before school, she would ask how he’d fallen, and he didn’t have an answer that belonged to any room in Trenton.
+Eli swung his legs over the side of the mattress and tested his weight on the floor. The cut pulled tight as he stood, stinging sharply, and he bit the inside of his cheek to keep quiet. His blue plaid pajama bottoms were still folded on the chair beside the dresser. If his mom saw blood on his pants before school, she would ask how he’d fallen, and he didn’t have an answer that belonged to any room in Trenton.
 
 He glanced toward the frosted windowpane, where the morning light was just beginning to catch the ice ferns. The street outside was empty and white. Whatever waited at the top of that floating road had reached all the way back into his bedroom and left its mark on his skin.
 

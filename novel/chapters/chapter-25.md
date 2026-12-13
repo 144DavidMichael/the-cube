@@ -6,7 +6,7 @@ Elijah stands barefoot in the center of the hardwood floor, his soles gripping t
 
 He kneels. His knuckles, thick and calloused from decades of string tension and piano keys, tremble only slightly as he reaches into his pocket.
 
-From the velvet pouch, Elijah extracts the primary crystal. It is the size of an acorn, its surface etched with the familiar geometric micro-fractures of the original batch, surrounding a core of pure, unrefined gold. The gold within the lattice glints beneath the overhead halogen strip. For twenty-six years, it has remained inert in his possession, a cold pebble of dormant potential.
+From the velvet pouch, Elijah extracts the primary crystal. It is the size of an acorn, its surface etched with the familiar geometric micro-fractures of the original batch, surrounding a core of pure, unrefined gold. For twenty-six years, it has remained inert in his possession, a cold pebble of dormant potential.
 
 He sets it down precisely in the center of the sand dish.
 
@@ -30,7 +30,7 @@ The two gold-core crystals begin to glow with a faint, amber luminescence, their
 
 Elijah watches, breathless, his toes curling against the floorboards.
 
-The sand expands outward, self-organizing in mid-air. Grains lock against grains, driven by the intense nodal walls of the sound field. The boundary lines sharpen. What began as a mere column of dust rapidly square-offs its edges, expanding past the borders of the metal dish, pushing out into the room.
+The sand expands outward, self-organizing in mid-air. Grains lock against grains, driven by the intense nodal walls of the sound field. The boundary lines sharpen. What began as a mere column of dust rapidly squares off its edges, expanding past the borders of the metal dish, pushing out into the room.
 
 The sound escalates into an all-encompassing roar, yet it remains entirely clean, free of distortion. The air grows cold. Moisture condenses in tiny, shimmering droplets around the perimeter of the growing structure.
 
@@ -64,7 +64,7 @@ The boy takes a step forward at the exact same moment.
 
 They stand face to face across the width of the sand cube, separated by ten feet of levitating quartz, bound inside the architecture of the song.
 
-There are no adult faces watching from the doorway. No parents stand in the hall to offer comfort or explanation. No Grandma sits in her rocking chair in the corner of the room to bridge the gap with stories of the old days. The studio is entirely devoid of their ancestors. The space belongs exclusively to the two iterations of the same soul, split by time and rejoined by frequency.
+There are no adult faces watching from the doorway. No parents stand in the hall to offer comfort or explanation. The space belongs exclusively to the two iterations of the same soul, split by time and rejoined by frequency.
 
 Eli reaches out a trembling hand toward the hovering wall of sand. His fingers, small and scratched from childhood games, stop just short of touching the vibrating plane. The faint halo around his shoulders pulses in time with the bass sub-frequencies.
 

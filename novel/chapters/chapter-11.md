@@ -32,19 +32,19 @@ Then came a brisk click-click-click of nails across the hardwood and tile, and a
 
 She stopped three feet from where Eli was crouched, looked directly into the shadow behind the cushions, and tilted her head.
 
-Eli froze. He stopped breathing entirely, pressing his back flat against the drywall, his intact red-striped sleeves tucked tight against his ribs. If the dog barked, the whole room would turn around and see a ten-year-old boy in black sweatpants sitting behind their sofa.
+Eli froze, pressing his back flat against the drywall. If the dog barked, the whole room would turn around and see a ten-year-old boy in black sweatpants sitting behind their sofa.
 
 From a tall wire cage near the bright window, a small green bird with a bright orange-red face and neat rings of gold around its eyes let out one cheerful, piercing screech! at nothing at all.
 
 “Mordy, good morning to you too,” Lydia laughed, tossing a piece of apple toward the cage.
 
-From her perch near the kitchen window, Mordy hopped once along her wooden dowel, tilted her bright orange-red face toward the couch, and clicked her beak softly as if keeping a secret. Down on the hardwood, the yellow Lab—Lucy Ada—let out a wet sneeze, shook her long ears until they slapped against her cheeks, and decided whatever was behind the couch wasn’t as interesting as breakfast. She trotted off toward the stove in hopeful pursuit of dropped pancake batter.
+Down on the hardwood, the yellow Lab—Lucy Ada—let out a wet sneeze, shook her long ears until they slapped against her cheeks, and decided whatever was behind the couch wasn’t as interesting as breakfast. She trotted off toward the stove in hopeful pursuit of dropped pancake batter.
 
 Eli let his breath out slowly, inch by inch, and pressed one cheek against the soft carpet.
 
 For the next twenty minutes, he simply lay there and listened to the sound of a house full of people who loved each other. It was a different kind of noise than the noise back in Trenton. Nothing here sounded brittle. The low gurgle of the coffee maker finishing its pot. The little girls laughing over something Rebekah had drawn on a napkin. Phoebe babbling happily from her high chair while Lydia cut fruit into tiny squares. Mordy whistling three notes of a song Eli almost knew from the car radio. Butter and pancake batter hissed on a wide griddle, filling the room with the warm, golden smell of maple syrup and toasted flour and the faint waxy sweetness of Rachel’s purple crayon.
 
-Halfway through breakfast, Lucy padded past the end of the couch again on her way to check the front window. Eli felt the warm, sudden puff of her breath against his ankle and the soft thump-thump of her tail brushing the back cushion, and he lay completely still with his heart hammering in his throat, not daring to move a muscle.
+Halfway through breakfast, Lucy padded past the end of the couch again on her way to check the front window. Eli felt the warm, sudden puff of her breath against his ankle and the soft thump-thump of her tail brushing the back cushion, and he lay completely still.
 
 He had a family. He didn’t know how, and he didn’t know when, only that the quiet boy in black sweatpants hiding behind the sofa was going to grow into a man who built a house full of pancakes and crayons and dog nails clicking on tile.
 

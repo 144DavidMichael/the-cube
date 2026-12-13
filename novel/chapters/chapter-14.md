@@ -10,7 +10,7 @@ The air felt warm and completely dry, and it smelled like the back of a hot tele
 
 Everywhere he looked, streams of digits—sevens and fours and zeroes—drifted upward like sparks from a campfire, weaving themselves into arches and spiraling staircases that dissolved behind the walkers as soon as their feet passed. The people who lived there were tall and thin and silver, moving without hurry along the floating walkways. When two of them paused to speak, their voices didn’t form words; they spoke in steady, low tones that sounded exactly like the hum of a refrigerator at 1:44 in the morning, comforting and familiar in a way that made his chest loosen.
 
-He pressed his back against the cool curve of the column, keeping his intact red-striped sleeves tucked out of sight. Even the faint gold halo above his hair seemed to quiet down in this place, dimming to a thin warm thread so it wouldn’t give him away. Keeping his faint gold halo tucked low—as if thinking small could dim the ring above his dark hair—Eli slipped inside the shadow of a hollow, woven-number column at the edge of a great round chamber and watched them work.
+Keeping his intact red-striped sleeves tucked out of sight, Eli slipped inside the shadow of a hollow, woven-number column at the edge of a great round chamber and watched them work. Even the faint gold halo above his hair seemed to quiet down in this place, dimming to a thin warm thread so it wouldn’t give him away.
 
 Suspended in the exact center of the chamber, hanging effortlessly in empty air four feet apart, were two crystals.
 
@@ -50,7 +50,7 @@ That night, he climbed the floating paver road, slipped back through the gray-bl
 
 The second crystal he didn’t leave in the future house at all.
 
-The glove box clicked shut with a soft latch that nobody upstairs would ever hear. Back in the Endless Hall, the two stones kept humming softly inside his pockets, warming his hands through the black cotton even as the pewter air chilled his cheeks. The second crystal he carried back through the Endless Hall and out into the cold Downriver night of his own year, 2000, walking quietly along darkened sidewalks until he stood in front of an old red-brown brick house with an American flag hanging still beside the porch.
+The glove box clicked shut with a soft latch that nobody upstairs would ever hear. He carried the second one back through the Endless Hall and out into the cold Downriver night of his own year, 2000, walking quietly along darkened sidewalks until he stood in front of an old red-brown brick house with an American flag hanging still beside the porch.
 
 His dad’s house. His dad, Elijah, Sr., older—or rather, the house where his dad would live on, older and alive, long after Eli had grown up and moved into a house with a silver refrigerator.
 

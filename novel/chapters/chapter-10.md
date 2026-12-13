@@ -30,19 +30,19 @@ Nothing in this house was wood-paneled. Nothing was harvest gold or faded beige.
 
 The future, Eli thought, and his whole body went cold and bright at the same time. He ran one cautious fingertip along the cool, speckled stone of the island counter—solid as polished granite—and looked up at the clean white trim around the kitchen windows. There was no frost on the glass inside this house. Whatever winter waited outside, it stayed outside.
 
-The floor beneath his sneakers was cool gray tile, smooth and matte, with thin grout lines so clean they looked newly laid. Somewhere down a short hallway, a machine chimed three soft, polite notes—ding-ding-ding—like a tiny doorbell made of glass. On the counter beside a bowl of red apples, a thin slab of black glass propped on a folding stand was playing Saturday-morning cartoons with the sound turned all the way off, the colors sharper and cleaner than any screen he had ever seen. Even the light in the room was different—whiter, steadier, falling from small flat circles set flush into the ceiling instead of a hanging fixture.
+The floor beneath his sneakers was cool gray tile, smooth and matte, with thin grout lines so clean they looked newly laid. Somewhere down a short hallway, a machine chimed three soft, polite notes—ding-ding-ding—like a tiny doorbell made of glass. On the counter beside a bowl of red apples, a thin slab of black glass propped on a folding stand was playing Saturday-morning cartoons with the sound turned all the way off. Even the light in the room was different—whiter, steadier, falling from small flat circles set flush into the ceiling instead of a hanging fixture.
 
 He crept forward on the gray tile toward the center island, keeping his heels off the floor the way he had learned in the floating market, his intact red-striped sleeves pressed close to his ribs. On the corner of the stone counter lay a short stack of envelopes, held down by a set of car keys on a plain leather fob.
 
 The top envelope had a plastic window, and printed clearly in black ink at the start of the address line was the number 47.
 
-Eli frowned and read it twice, half expecting the ink to rearrange itself into 1:44 while he watched. He knew 1:44; 1:44 was his porch light, his clock radio, the chalk slate in the floating market. This number stayed 47, crisp and unfamiliar, meaning nothing to him at all.
+Eli frowned and read it twice, half expecting the ink to rearrange itself into 1:44 while he watched. This number stayed 47, crisp and unfamiliar, meaning nothing to him at all.
 
 He stood listening to the house breathe around him—a quiet, steady hum from the silver refrigerator, the faint tick of a wall clock somewhere out of sight—wondering whose house this could possibly be and why the gray-blue door had smelled like cinnamon and home.
 
 Then heavy, unhurried footsteps came down the wooden stairs from the second floor.
 
-Eli didn’t hesitate. He dropped low and ducked around the far side of the stone island, tucking his knees tight against his chest in the narrow shadow behind a pair of wooden barstools. He pressed one palm flat against the cool base of the cabinetry to keep his balance and listened.
+Eli didn’t hesitate. He dropped low and ducked around the far side of the stone island, tucking his knees tight against his chest in the narrow shadow behind a pair of wooden barstools.
 
 A man walked into the kitchen.
 
@@ -52,7 +52,7 @@ Eli’s heart stopped completely.
 
 Dad.
 
-For one long, impossible second, he was certain of it. Every piece of air left his lungs at once. It was the mustache—the exact cut, the exact dark weight above the lip, the exact way it sat when his mouth was relaxed, the same mustache Eli had seen in family photographs before 1996. His dad, younger somehow, or older, healed, standing upright in a bright silver kitchen in the future, moving easily across the tile without guarding his chest.
+For one long, impossible second, he was certain of it. Every piece of air left his lungs at once. It was the mustache—the exact cut, the exact dark weight above the lip, the same mustache Eli had seen in family photographs before 1996. His dad, younger somehow, or older, healed, standing upright in a bright silver kitchen in the future, moving easily across the tile without guarding his chest.
 
 The man walked over to the coffee maker, reached for a ceramic mug, and paused while the machine hummed softly to itself.
 
@@ -74,7 +74,7 @@ It wasn’t his dad.
 
 It was him—grown up, older by twenty-six years, standing in a kitchen he hadn’t built yet, carrying the exact same quiet ache in his chest that Eli carried into his Trenton bedroom every night at 1:44.
 
-For a full minute, neither of them moved. The coffee maker finished with a soft hiss, and Eli stayed tucked behind the barstools with his hand pressed over his own bandaged left knee, staring at the man who had his face, his scar, and his future—and realizing with a strange, quiet shock that growing up hadn’t cured the silence at all.
+For a full minute, neither of them moved. The coffee maker finished with a soft hiss, and Eli stayed tucked behind the barstools with his hand pressed over his own left knee, staring at the man who had his face, his scar, and his future—and realizing with a strange, quiet shock that growing up hadn’t cured the silence at all.
 
 ---
 

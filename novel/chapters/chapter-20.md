@@ -20,7 +20,7 @@ He looked down at his right shoulder and felt his stomach drop out from under hi
 
 The anatomical right sleeve had been torn clean off at the seam, leaving only ragged, uneven black threads hanging over his bare upper arm. The ends of the threads were dark and brittle, singed by heat. When he lifted his shoulder and pressed his nose near the torn fabric, it smelled unmistakably of a struck match and cold rain. The crisp red stripe that should have run from his shoulder down to his wrist ended in nothing at all. He ran two trembling fingers around the raw armhole, half expecting to find wet iron or gray ash still clinging to the hem, and found only scorched thread and cold skin.
 
-The frayed threads rasped against his goosefleshed skin as he shifted his weight, each tiny fiber stiff as a wire. In the dim crimson haze cast by the digital clock, the bare arm looked pale and ghostly, severed from the familiar warmth of his clothes. A prickle of heat washed over his shoulder, contrasting sharply with the icy draft sneaking through the window sash. When he carefully touched the torn shoulder seam, his fingernails snagged on tiny hard beads of melted polyester where the synthetic blend had fused under intense heat. The raw edge felt sharp, jagged, and entirely alien against his flesh.
+The frayed threads rasped against his goosefleshed skin as he shifted his weight, each tiny fiber stiff as a wire. When he carefully touched the torn shoulder seam, his fingernails snagged on tiny hard beads of melted polyester where the synthetic blend had fused under intense heat. The raw edge felt sharp, jagged, and entirely alien against his flesh.
 
 He sat staring at the ragged, singed black threads over his bare shoulder until his eyes watered in the dim red glow of 1:44. He knew where the rest of it was. He knew without having to guess. It was out there somewhere, in some world behind a handleless door—caught in the dark between rooms, or tangled in the jaws of something gray. Or maybe somewhere stranger still, somewhere it had already been found and folded away inside a glove box he wouldn’t own for another twenty-four years.
 
@@ -28,7 +28,7 @@ Eli sat up slowly on the carpet, wrapped his left arm across his ribs, and close
 
 Nothing came. Only the ordinary, flat black behind his eyelids, empty as a shut closet.
 
-He tried again the next night, and the night after that—lying flat on his back in his Red Wings sheets, counting four in and four out until his ribs ached, begging the pale square on the ceiling to ripple even once. He tried for weeks, lying completely still until 1:44 came and went on the dresser, until his eyes ached from staring at the unmoving square on the ceiling. After school, he walked slowly past the Brannigans’ house and stared down at the fourth sidewalk slab lifted slightly by the maple root, waiting for it to tilt.
+He tried again the next night, and the night after that—lying flat on his back in his Red Wings sheets, counting four in and four out until his ribs ached, begging the pale square on the ceiling to ripple even once. After school, he walked slowly past the Brannigans’ house and stared down at the fourth sidewalk slab lifted slightly by the maple root, waiting for it to tilt.
 
 The cube was gone. The Endless Hall was gone. The floating paver road was just a cracked Michigan sidewalk again, and the sidewalk stayed stubbornly on the ground, cold and gray under the winter streetlights. Even the storm marble and the bell pebble in his sock drawer felt like ordinary glass and stone now—quiet, heavy, and completely mute.
 
@@ -42,7 +42,7 @@ The heavy scent of floor wax and old dust hung thick in the study hall, punctuat
 
 In eighth-grade English, when they were assigned a short story, he wrote about a boy who traveled across a hundred worlds looking for a way to steal a healthy heart from another place, only to get locked outside the door forever. Mrs. Dunleavy gave him an A, circled the last paragraph, and wrote Wow! in bright red pen across the top margin.
 
-He kept the paper folded inside his binder for the rest of eighth grade, reading the red ink over whenever the afternoons felt too quiet and ordinary. Eli smiled politely, tucked the paper into his folder, and never told her a single word of it was true.
+Eli smiled politely, tucked the paper into his folder, and never told her a single word of it was true.
 
 Outside, the January wind rattled the frost ferns on his windowpane, indifferent and cold. He was thirteen. Down the hall behind his parents’ closed door, his dad’s heart was still beating in the dark. And his own heart, he realized—sitting there on the cold bedroom floor with one bare arm and a thin line of blood drying on his left shin—had just broken for the second time.
 

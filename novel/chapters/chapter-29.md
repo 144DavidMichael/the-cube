@@ -90,7 +90,7 @@ Somewhere, maybe, at the edge of a sidewalk in Trenton, a single concrete paver 
 
 In the glove box of his car, underneath the owner’s manual and several old receipts from Meijer, there is a scrap of black fabric with a single red stripe.
 
-He has carried it from one car to the next for years. There are very few things in any of those glove boxes that have made the entire journey with him. He knows the precise feel of the little piece of cloth between his thumb and forefinger, the difference in texture between the black material and the smooth red stripe.
+He has carried it from one car to the next for years. He knows the precise feel of the little piece of cloth between his thumb and forefinger, the difference in texture between the black material and the smooth red stripe.
 
 He has never been able to throw it away.
 

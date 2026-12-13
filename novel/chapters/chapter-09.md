@@ -20,7 +20,7 @@ Something tight in his chest eased right away, the way you feel when you walk in
 
 Right at the rim of the ceramic bowl sat a marble the size of a jawbreaker, deep blue-green like Lake Huron in August. As he watched, a tiny storm turned inside the glass—tiny gray clouds coiling slowly around a bright speck, followed every few seconds by a pinprick flicker of silver lightning.
 
-He didn’t mean to steal it. He had only wanted to look closely at the swirling clouds inside the glass, the way you press your nose against a pet-store tank to watch a Betta fish turn in the blue water.
+He didn’t mean to steal it. He had only wanted to look closely at the swirling clouds inside the glass.
 
 A tall buyer in a heavy wool cloak bumped the corner of the floating stall as he turned. The counter tilted like a skiff hitting a wake. The blue-green marble hopped over the lip of the bowl, rolled silently off the wood, and dropped straight through the three-inch gap under the overhang.
 
@@ -110,7 +110,7 @@ Sitting squarely in the center of his pillow, two inches from his nose, was the 
 
 Inside the glass, a tiny bank of gray clouds turned slowly, and as he stared at it without breathing, a pinprick of silver lightning flashed once inside the core.
 
-Eli stared at it for a full minute without touching it. His left knee ached faintly under the Red Wings sheets. Slowly, he reached out and picked the marble up. It was cool and solid and unmistakably real. He climbed out of bed, pulled open the bottom drawer of his dresser, hid the marble deep inside a rolled-up pair of gym socks at the back, and then lay awake the entire next night from pure, electric excitement.
+His left knee ached faintly under the Red Wings sheets. Slowly, he reached out and picked the marble up. It was cool and solid and unmistakably real. He climbed out of bed, pulled open the bottom drawer of his dresser, hid the marble deep inside a rolled-up pair of gym socks at the back, and then lay awake the entire next night from pure, electric excitement.
 
 If a marble could cross the threshold from the hall into his bedroom, then the worlds weren’t locked behind glass after all. Maybe the Light World hadn’t worked because he hadn’t known how to take something small enough, quiet enough, without the world noticing.
 
@@ -126,7 +126,7 @@ Out in the worlds beyond the Endless Hall, nobody ever seemed to look down far e
 
 Within a month, the back of his sock drawer held a secret collection no one else in Trenton knew existed. He kept the green Meijer DATA notebook locked underneath his winter sweaters with a careful list of every item, the color of the door it had come from, and how many minutes it took to show up on his pillow the next morning.
 
-Yet every single treasure that appeared on his pillow in the morning was a toy. A wonder. A small, impossible trick that belonged in a magic show, not a medicine cabinet. None of it had anything to do with valves or arteries or a man sitting carefully in a brown recliner.
+Yet every treasure was a toy. A wonder. A small, impossible trick that belonged in a magic show, not a medicine cabinet. None of it had anything to do with valves or arteries or a man sitting carefully in a brown recliner.
 
 One cold night late in February, Eli didn’t go to sleep at all.
 
@@ -146,7 +146,7 @@ When he finally let his breath out, the cold in the room felt sharper than befor
 
 On the rug, deep inside the blue-green glass, the tiny storm flickered once—a single, dim flash of silver lightning—as if it were sorry.
 
-He sat there for a long time after the silver flash faded, listening to the house settle around 1:44, before he finally gathered the marble, the feather, the bell pebble, and the blinking sticker back into his palm and slipped them deep into the rolled gym sock at the bottom of his drawer.
+Then he gathered them back into his palm and slipped them deep into the rolled gym sock at the bottom of his drawer.
 
 ---
 

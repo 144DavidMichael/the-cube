@@ -20,11 +20,11 @@ There were doors of wood so old the grain had bleached to silver, and a door of 
 
 Behind some of them, when he slowed down and turned his ear close to the seam, he heard things—muffled and distant, like listening to a neighbor’s radio through a basement wall. Behind one came the slow, heavy crash of ocean surf, followed by the hiss of pebbles dragging back down a shingle beach. Behind another, the sudden swell of a crowd roaring at a goal, bright and sharp for two seconds before fading under the mist. Behind a third, a single low piano note hung in the air, held so long that it stopped sounding like a note and started sounding like a place you could walk into.
 
-Other doors were stranger still: a door made of tightly packed river pebbles that clicked softly when his shadow crossed them; a tall narrow door painted the exact dark green of his Meijer DATA notebook; a door of clouded glass behind which silhouettes of tall trees swayed in a wind he couldn’t hear. Some sat flush with the pewter floor; others sat half an inch above it, leaking thin threads of cold or cedar smoke.
+Other doors were stranger still: a door made of tightly packed river pebbles that clicked softly when his shadow crossed them; a tall narrow door painted the exact dark green of his Meijer DATA notebook; a door of clouded glass behind which silhouettes of tall trees swayed in a wind he couldn’t hear.
 
 None of them had handles.
 
-Not a single brass knob, not a latch, not a push plate, not even a keyhole anywhere along the miles of wall. Just frames and panels and hinges, waiting smoothly in the pewter quiet.
+Not a single brass knob, not a latch, not a push plate, not even a keyhole anywhere along the miles of wall.
 
 He walked. His sneakers made no sound on the cool floor, no matter how firmly he set his heels down. Time stopped making sense almost immediately; he couldn’t have said whether he had been walking for three minutes or an hour. His watchless wrist felt light, and the ache in his left knee faded to a dull, distant warmth beneath his sweatpants. The hall didn’t feel like a building with rooms attached to it. It felt like a place that existed strictly between things—between the tick and the tock of the kitchen clock, between one breath and the next, between one beat of his heart and the beat that followed it.
 
@@ -46,7 +46,7 @@ Set slightly back from the line of the wall was a door that looked as though a f
 
 A small, cold knot tightened in his stomach. He kept his eyes on the scorched frame until he was well past it, and didn’t breathe out fully until the gray mist swallowed the soot behind him.
 
-He kept one hand tucked inside his sweatshirt pocket, fingers brushing the seam of his black sweatpants, and forced himself to breathe in for four and out for four until the metallic taste of the air steadied on his tongue. If there were doors like that scorched one, then there had to be other doors—good ones, bright ones, doors that led somewhere whole.
+He forced himself to breathe in for four and out for four until the metallic taste of the air steadied on his tongue. If there were doors like that scorched one, then there had to be other doors—good ones, bright ones, doors that led somewhere whole.
 
 A hundred paces farther on, he stopped.
 

@@ -8,7 +8,7 @@ Except it wasn’t July. It wasn’t any season at all.
 
 The air moving past his face had no temperature. It wasn’t cold enough to sting his ears or make his nose run, and it wasn’t warm enough to carry the smell of cut grass, citronella, or charcoal smoke. The streetlights along the curb burned with a flat, steady glow that threw pale light onto the front lawns without giving off a single degree of heat. There were no crickets in the hedges, no moths circling the glass globes, no porch lights left on behind screen doors. Even the leaves on the maples hung completely motionless, dark cutouts against a sky that had no moon and no stars.
 
-Under his tires, the sidewalk hissed the way concrete hisses after a summer rain, even though the slabs were bone-dry and pale. Every hairline crack, every tar-patched seam, every frost heave sat in the exact place it belonged on his real block—all the way down to the fourth slab in front of the Brannigans’ house, where the thick maple root had pushed the cement up an inch and a half and launched his front wheel every single time he rode over it. In real life, he knew that bump by feel even with his eyes half shut. He knew to pull up slightly on the bars just before the rubber kissed the lip.
+Under his tires, the sidewalk hissed the way concrete hisses after a summer rain, even though the slabs were bone-dry and pale. Every hairline crack, every tar-patched seam, every frost heave sat in the exact place it belonged on his real block—all the way down to the fourth slab in front of the Brannigans’ house, where the thick maple root had pushed the cement up an inch and a half and launched his front wheel every single time he rode over it. In real life, he knew to pull up slightly on the bars just before the rubber kissed the lip.
 
 He glanced down at himself as he pedaled. He wasn’t wearing his pajamas. He was wearing his favorite clothes—the black sweatpants and the matching black sweatshirt with a crisp red stripe running down each sleeve and each leg. Both sleeves were whole, the cuffs snug around his wrists. He loved that set because it made him feel fast even when he was just coasting down the driveway. In the black and red, he wasn’t a ten-year-old who listened at bedroom doors at 1:44 in the morning, counting his father’s breaths from the stairs. He was a streak.
 
@@ -16,11 +16,11 @@ The chain ticked softly inside its guard when he eased off for a half-second, a 
 
 Behind him, twin beams of headlights swept across the pale grass and stretched his shadow long down the sidewalk in front of his tire.
 
-Eli glanced over his shoulder. The family car was rolling slowly along the curb half a block back, keeping pace without crowding him. Its tires made no sound against the asphalt, and the engine didn’t rumble the way it usually did when his dad let it idle in the driveway. Through the bright glare on the windshield, he could make out only the dark silhouettes of his parents—his mom, Sarah, at the wheel, and his dad, Elijah, Sr., in the passenger seat. Neither of them was shouting, and neither looked frightened. Both of them were leaning slightly forward, their arms raised toward the glass, pointing straight ahead past his handlebars.
+Eli glanced over his shoulder. The family car was rolling slowly along the curb half a block back, keeping pace without crowding him. Its tires and engine made no sound at all. Through the bright glare on the windshield, he could make out only the dark silhouettes of his parents—his mom, Sarah, at the wheel, and his dad, Elijah, Sr., in the passenger seat. Neither of them was shouting, and neither looked frightened. Both of them were leaning slightly forward, their arms raised toward the glass, pointing straight ahead past his handlebars.
 
 Home is that way, their hands seemed to say. Keep going.
 
-They weren’t chasing him. They were showing him the line, the way his dad used to stand at the end of the driveway with his coffee mug before 1996, nodding once when Eli finally kept both feet up off the training-wheel bracket. He couldn’t hear a word through the windshield, could only see the steady gesture of their hands and the dark shapes of their shoulders, guiding him down the block.
+They weren’t chasing him. They were showing him the line, the way his dad used to stand at the end of the driveway with his coffee mug before 1996, nodding once when Eli finally kept both feet up off the training-wheel bracket.
 
 He gave a small nod back, gripped the rubber handles tighter, and stood up out of the saddle to build speed.
 

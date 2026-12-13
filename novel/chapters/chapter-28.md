@@ -98,7 +98,7 @@ One particular grain of sand.
 
 The measurement problem.
 
-For the better part of a hundred years, people far better equipped than Elijah to answer the question have been unable to agree on precisely how a wave of possibilities becomes a fact.
+For nearly a hundred years, people far better equipped than Elijah have been unable to agree on precisely how a wave of possibilities becomes a fact.
 
 He looks down at the little patch of gray carpet beside his foot.
 
@@ -114,7 +114,7 @@ Through the open studio door he can see a sheet of white paper taped to the wall
 
 Lucy’s tags jingle.
 
-He can follow the slow, laborious progress of the old yellow Labrador through two complete revolutions of her body before she drops back down onto the floor with a long, remarkably human groan.
+The old yellow Labrador turns twice and drops back down onto the floor with a long, remarkably human groan.
 
 From underneath his cover by the kitchen window, Mordy whistles one soft note.
 

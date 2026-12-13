@@ -2,7 +2,7 @@
 
 Between the ninth night and the thirtieth, he kept returning to the top of the floating road, and nothing changed.
 
-He tried knocking gently on the dark face with his knuckles; the sound died against the void before it even reached his ears, as if the black had swallowed the vibration whole. He tried riding slowly around the far edge of the final paver to peer at the side faces of the ten-foot cube, and found each side identical—perfectly square, hovering over empty air with a clean gap beneath, threaded along every corner with warm gold-silver hairlines. He filled twenty pages of the green DATA notebook with measurements, guesses, and small diagrams, waiting for a sign that the cube had noticed him waiting. Some nights he stood beside his handlebars on the forty-first slab until his legs ached; other nights he sat cross-legged by his front tire and watched the silver-gold lines breathe in time with his chest.
+He tried knocking gently on the dark face with his knuckles; the sound died against the void before it even reached his ears, as if the black had swallowed the vibration whole. He tried riding slowly around the far edge of the final paver to peer at the side faces of the ten-foot cube, and found each side identical. He filled twenty pages of the green DATA notebook with measurements, guesses, and small diagrams, waiting for a sign that the cube had noticed him waiting. Some nights he stood beside his handlebars on the forty-first slab until his legs ached; other nights he sat cross-legged by his front tire and watched the silver-gold lines breathe in time with his chest.
 
 Even on the nights when the road didn’t come at all, he lay awake in Trenton until 1:44, listening to the furnace tick and counting his breaths—in for four, out for four—refusing to give up on the forty-first paver.
 
@@ -10,7 +10,7 @@ On the thirtieth night, he saw the seam.
 
 At first it was so thin he almost missed it—a vertical hairline of not-black running straight down the exact center of the front face, from the top edge all the way down to the bottom edge hanging at his chest. It wasn’t light, exactly. It didn’t glow red like the clock radio on his dresser or burn like the silver-gold corners. It was more like the place where light would be if light were allowed inside.
 
-Eli swung off his bike, let the kickstand drop onto the concrete with a sharp metallic clack, and stepped close to the edge of the paver. His left knee twinged faintly beneath the black sweatpants as he shifted his weight, reminding him of the night the pedal had cut him.
+Eli swung off his bike, let the kickstand drop onto the concrete with a sharp metallic clack, and stepped close to the edge of the paver.
 
 As he leaned in, the hairline seam breathed a thin thread of cool air against his cheek. Beneath his sneakers, the cube’s slow heartbeat hum shifted key—a small, sudden drop and catch, the exact way the furnace down in the Trenton basement changed pitch the second the gas burner caught.
 
@@ -40,7 +40,7 @@ Before he finished the sentence, the door opened on its own.
 
 A thin ribbon of light slid out around the edge first—not bright, not blinding, just the soft, neutral gray of a television left on in another room late at night. With the light came a sound so quiet he felt it more than heard it: a long, soft exhalation, like a held breath finally let go.
 
-The door swung inward without a single creak of its hinges, moving as smoothly as if it had been oiled and waiting years for this exact minute and had practiced the swing a thousand times.
+The door swung inward without a single creak of its hinges, as if it had been waiting years for this exact minute.
 
 Eli didn’t move his feet. He stood frozen on the edge of the paver, staring at the opening.
 

@@ -6,11 +6,11 @@ On the center of a sagging white plastic folding table sat the construct.
 
 It was a small, tabletop scale model of the box—a six-inch cube constructed from panels of opaque black acrylic. It was built to test structural proportions before he ever committed to the full-scale enclosure he mapped late at night in his grid notebooks. He had welded the seams himself using a syringe of liquid solvent, but his hands had lacked absolute precision. At the upper right edge, where the top face met the side wall, there was a hairline discrepancy. An uneven open joint, no wider than a thumbnail’s edge, stuck out just enough to prevent the corner from sealing perfectly flush.
 
-Eli leaned over the table, his arms propped against the scuffed plastic surface. The overhead light caught the glossy sheen of the dark plastic. reflected back at him was a shallow, distorted image of his own face. It was the face of a twenty-two-year-old man: clean-shaven, pale, with dark circles bruised beneath eyes that had spent forty-eight continuous hours staring at equations and schematic diagrams. The glossy black acrylic mirrored his features with cold clarity, softening the edges of his jaw but sharpening the tired intensity in his gaze.
+Eli leaned over the table, his arms propped against the scuffed plastic surface. The overhead light caught the glossy sheen of the dark plastic. Reflected back at him was a shallow, distorted image of his own face. It was the face of a twenty-two-year-old man: clean-shaven, pale, with dark circles bruised beneath eyes that had spent forty-eight continuous hours staring at equations and schematic diagrams.
 
 He stared at the small box, waiting.
 
-The room was utterly devoid of sound. The tabletop build made no hum, no vibration, no low-frequency resonance. It sat there, an inert block of polished synthetic resin, mute to all his expectations. It did not alter the surrounding atmosphere. It did not distort the light. It simply occupied space, a dead vessel resting on a cheap table in a basement in Chicago.
+The room was utterly devoid of sound. The tabletop build made no hum, no vibration, no low-frequency resonance. It sat there, an inert block of polished synthetic resin, mute to all his expectations. It simply occupied space, a dead vessel resting on a cheap table in a basement in Chicago.
 
 And in that quiet space, Eli felt the weight of a fundamental rift taking hold within his own mind.
 
@@ -36,7 +36,7 @@ He reached out a finger, touching the open joint at the top corner of the small 
 
 If light could enter, information could enter. And if information entered, the system collapsed. The environment would measure whatever lay inside, collapsing the wave function instantly. The potential of the universe would freeze into a single, unyielding reality.
 
-Eli stared at his shallow reflection in the black wall of the cube. The clean-shaven youth looking back at him seemed impossibly young to be carrying such a weight. He had no mentor to guide him down this path, no authority figure to validate his theories. There was no grand architect standing in the corner of the room, no approving shadow offering comfort or wisdom. There was only him, the folding table, and the quiet defect in the plastic.
+Eli stared at his shallow reflection in the black wall of the cube. The clean-shaven youth looking back at him seemed impossibly young to be carrying such a weight. He had no mentor to guide him down this path, no authority figure to validate his theories. There was only him, the folding table, and the quiet defect in the plastic.
 
 He pressed his fingertip harder against the uneven joint, feeling the faint bite of the hard acrylic edge against his skin.
 
@@ -50,9 +50,9 @@ Unless.
 
 Eli froze, his finger still resting on the flawed seam of the cube.
 
-The blue light of the digital multimeter flickered as a minor voltage fluctuation ripple went through the line, but the basement remained dead silent. The soundless box reflected his pale face back at him, unmoving.
+The blue light of the digital multimeter flickered as a voltage ripple went through the line, but the basement remained dead silent. The soundless box reflected his pale face back at him, unmoving.
 
-The realization did not arrive as an epiphany of light or an burst of scientific inspiration. It arrived as a cold, terrifying drop in the pit of his stomach—a sudden, sharp shift in perspective that made the basement feel instantly larger and far more hostile.
+The realization did not arrive as an epiphany of light or a burst of scientific inspiration. It arrived as a cold, terrifying drop in the pit of his stomach—a sudden, sharp shift in perspective that made the basement feel instantly larger and far more hostile.
 
 The human mind inside could not be the anchor. The occupant could not simply look around and expect the universe to shift. Self-observation was a closed loop.
 

@@ -14,7 +14,7 @@ On the ground, the ash lay ankle-deep, warm even through the rubber soles of his
 
 All around the edge of the basin, broken buildings stood jagged against the bruised horizon like shattered teeth. The wind moved through their hollow window frames in long, low notes, like someone blowing across the mouth of an enormous glass bottle. Underneath the wind ran a faint, steady electric buzzing that seemed to come from everywhere and nowhere at once, vibrating slightly in his fillings.
 
-Every instinct from four years of quiet hallways told him to turn right back around and pull the scorched door shut. His sneakers were already graying at the toes from the warm drift, and the bottle-hum of the wind through the broken windows sounded like a warning siren slowed down to half speed. Yet the thought of his dad’s brown recliner kept him moving forward. If healthy worlds couldn’t spare a cure, maybe something left behind in a ruined one could.
+Every instinct from four years of quiet hallways told him to turn right back around and pull the scorched door shut. His sneakers were already graying at the toes from the warm drift, and the bottle-hum of the wind through the broken windows sounded like a warning siren slowed down to half speed. Yet the thought of his dad’s brown recliner kept him moving forward.
 
 Eli went low right away. He was good at staying low.
 
@@ -36,9 +36,9 @@ They moved down the slope without hurry, shoulders rolling, heads hung low, snif
 
 They weren’t sniffing the air for food. They weren’t tracking footsteps in the ash.
 
-They were sniffing the hall. The realization hit him harder than the cold on the Brannigans’ sidewalk. These things weren’t wandering at random through the ash. Their pale, internally lit eyes swept the basin with deliberate, patient focus, tracking the faint metallic scent of pewter and television-gray mist that still clung to his black sweatshirt.
+They were sniffing the hall. The realization hit him harder than the cold on the Brannigans’ sidewalk. Their pale, internally lit eyes swept the basin with deliberate, patient focus, tracking the faint metallic scent of pewter and television-gray mist that still clung to his black sweatshirt.
 
-Eli understood it all at once, with a cold drop that went straight to the bottom of his stomach. They knew about the doors. They knew about the cube and the pewter corridor between heartbeats. They guarded this ruined place against anything that stepped through from outside, and they had caught the clean, metallic scent of a door that had just opened.
+Eli understood it all at once, with a cold drop that went straight to the bottom of his stomach. They knew about the doors. They knew about the cube and the pewter corridor between heartbeats. They guarded this ruined place against anything that stepped through from outside.
 
 They had caught the scent of him.
 
@@ -64,7 +64,7 @@ Eli lay flat on his back on the cool pewter floor, staring up into the gray noth
 
 It took five full minutes for his heart to slow down enough for him to sit up. His left knee throbbed fiercely under the sweatpants, and warm gray ash clung to his palms and the intact red stripes of his sleeves, smelling sharply of burnt paper and hot copper wiring. He kept expecting the scorched wood to splinter inward, expecting that long gray hand to force its way through the seam, yet the door held.
 
-Slowly, he pushed himself to his feet, dusted the gray ash off his black sweatpants and his intact red-striped sleeves, and stared at the scorched door. Behind the blistered wood, the slow, rhythmic breathing had already resumed, patient as ever.
+Slowly, he pushed himself to his feet and stared at the scorched door. Behind the blistered wood, the slow, rhythmic breathing had already resumed, patient as ever.
 
 He wrote the rule down in his head, sharp and permanent, before he took a single step back toward his bedroom door:
 

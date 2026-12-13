@@ -14,7 +14,7 @@ Every morning, before he even swung his legs out from under the sheets, Eli reac
 
 Road again, he wrote on the third morning, his handwriting cramped and slanted from writing against his knees. Pavers count = 41? Cube same. No sound. Knee hurt in dream AND after. Woke 1:44 AGAIN. Good sign??
 
-On the blank pages between entries, he drew the cube from three different angles—a perfect, ten-foot square-faced block floating above the final concrete slab with a clean gap of air underneath it and arrows showing where the silver-gold lines ran along the edges. On the next page, he drew the sidewalk pavers twisting upward like a spiral staircase without a center pole. At the top of every entry, he wrote the red time on his clock radio when he woke up and the last time he remembered seeing before his eyes closed, and subtracted the minutes in the margin like math homework. He kept a separate column just for 1:44, marking a tiny star beside each morning the red digits greeted him first.
+On the blank pages between entries, he drew the cube from three different angles—a perfect, ten-foot square-faced block floating above the final concrete slab with a clean gap of air underneath it and arrows showing where the silver-gold lines ran along the edges. On the next page, he drew the sidewalk pavers twisting upward like a spiral staircase without a center pole. He kept a separate column just for 1:44, marking a tiny star beside each morning the red digits greeted him first.
 
 After school, he walked two blocks out of his way to the public library and dug through the shelves until he found a thick paperback about sleep with a cracked purple spine.
 
@@ -62,7 +62,7 @@ The low hum didn’t wait for him to hold out his palm this time. It traveled st
 
 His voice sank into the void black without an echo, swallowed cleanly as before.
 
-He didn’t try to touch it. He didn’t try to climb onto the bottom face or peer around the far corner. He stood on the last paver beside his bike, listening to the steady pulse in his shoes and watching the silver-gold lines hold their quiet glow, until the distant sound of his clock-radio alarm pulled him up out of the dark like a hook. Nothing opened on the black face. No voice answered him.
+He didn’t try to touch it. He stood on the last paver beside his bike, listening to the steady pulse in his shoes and watching the silver-gold lines hold their quiet glow, until the distant sound of his clock-radio alarm pulled him up out of the dark like a hook. Nothing opened on the black face. No voice answered him.
 
 When he blinked awake in his cold bedroom at 6:30, he didn’t even wait to throw off the covers. He grabbed the green spiral notebook, uncapped the Bic pen with his teeth, and wrote one line across a fresh page, underlining it twice so hard the point nearly tore through the paper:
 
