@@ -2,7 +2,7 @@
 
 *Part Eight: The Meeting*
 
-November air leaks through the double-pane aluminum window frame, carrying the sharp scent of damp earth and distant oak smoke. Outside, the neighborhood lies buried beneath autumn darkness, but inside the converted spare bedroom, thirty-seven-year-old Elijah exists within a closed universe of cold blue light and electric hum.
+December air leaks through the double-pane aluminum window frame, carrying the sharp scent of new snow and distant oak smoke. Outside, the neighborhood lies quiet under the long December dark, warm white lights still burning along the eaves of the brick houses. Down the hall, the tree glows in the living-room window for no one, the girls long since asleep upstairs. But inside the converted spare bedroom, thirty-seven-year-old Elijah exists within a closed universe of cold blue light and electric hum.
 
 He rests his elbows on the laminate surface of his desk—a cheap hollow-core door salvaged years ago, now balanced precariously over two steel saw horses. His dark hair is combed back, neat despite the late hour, though a few stray strands catch the glow of the dual monitors. A neatly trimmed mustache frames a tight, deliberate mouth that hasn’t relaxed since sundown. He wears a faded gray zip hoodie pulled taut over his shoulders against the creeping chill. On his left wrist, the brushed steel of his watch glints as the second hand ticks forward with quiet, unyielding mechanical precision.
 

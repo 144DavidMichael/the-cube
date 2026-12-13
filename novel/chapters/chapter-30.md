@@ -16,9 +16,9 @@ There is very little movement in the air. A narrow column of woodsmoke rises sev
 
 Somewhere a dog barks twice and stops.
 
-The houses are dark.
+The houses are dark, except for the Christmas lights.
 
-Small brick ranches, a few two-story colonials, the narrow driveways running alongside them disappearing into the dark between the houses. Along the front edges of the roofs, the short, irregular lengths of ice hanging from the aluminum gutters pick up the light of the streetlamps.
+Small brick ranches, a few two-story colonials, the narrow driveways running alongside them disappearing into the dark between the houses. Along the front edges of the roofs, the short, irregular lengths of ice hanging from the aluminum gutters pick up the light of the streetlamps. On almost every porch someone has left a string of colored bulbs burning, red and green and blue and a tired orange, wound around the iron railings and the posts, and the fresh snow along the brick fronts holds each color in a small, soft stain, like light seen through water.
 
 Halfway down the block, a single kitchen window glows yellow.
 

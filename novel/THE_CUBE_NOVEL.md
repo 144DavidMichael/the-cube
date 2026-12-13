@@ -1170,13 +1170,13 @@ Two stones, he thought, his faint gold halo warming his hair in the winter dark.
 
 It started small. Eli was good at small.
 
-On a Tuesday night late in November, his older self was back in the dark sedan again, driving through quiet streets with no flight plan and no destination on the glowing map. Eli, folded into the footwell behind the driver’s seat with his intact red-striped sleeves tucked close to his ribs, waited until the car slowed for a yellow light. Reaching forward carefully in the dark, he laid two fingers lightly against the closed door of the passenger glove box.
+On a Tuesday night in the first week of December, with the first Christmas lights going up along the street, his older self was back in the dark sedan again, driving through quiet streets with no flight plan and no destination on the glowing map. Eli, folded into the footwell behind the driver’s seat with his intact red-striped sleeves tucked close to his ribs, waited until the car slowed for a yellow light. Reaching forward carefully in the dark, he laid two fingers lightly against the closed door of the passenger glove box.
 
 Inside, beneath the owner’s manual and the crumpled napkins, the clear crystal hummed once against his fingertips. Somewhere across town, buried in the cold mulch of a porch planter, its twin hummed back, instant and true.
 
 The man frowned slightly at the windshield. He didn’t know why—no turn signal had clicked, no GPS voice had spoken—but when the light turned green, he turned left instead of right. Two miles later, he turned left again, following a pull he couldn’t have named if anyone had asked him.
 
-From the back seat, Eli watched the streetlamps slide across the hood as the car entered the familiar Downriver neighborhood—the wide maple trees, the neat brick ranches, the quiet porches dark for the night. Twenty minutes later, the sedan rolled to a stop along the curb outside the old red-brown brick house with the flag out front. The man left the engine idling, the heater ticking softly through the vents, and looked up at the lit rectangle of the kitchen window.
+From the back seat, Eli watched the streetlamps slide across the hood as the car entered the familiar Downriver neighborhood—the wide maple trees, the neat brick ranches with new snow on their roofs, the quiet porches dark for the night except where someone had left a string of Christmas lights burning. Twenty minutes later, the sedan rolled to a stop along the curb outside the old red-brown brick house with the flag out front and a wreath hung on the storm door. The man left the engine idling, the heater ticking softly through the vents, and looked up at the lit rectangle of the kitchen window.
 
 From the back seat, Eli lifted his chin just enough to see past the passenger headrest.
 
@@ -1200,7 +1200,7 @@ Another night, sitting alone in the dark kitchen with his elbows on the counter,
 
 “Hey, bud.”
 
-Eli stood completely still in the shadow of the pantry door, watching his older self’s shoulders drop an inch as he talked quietly into the receiver. Nothing dramatic was said. Just the Michigan weather, the girls’ school week, a reminder about an oil change, and a quiet check-in that didn’t ask for anything in return. Yet when the man finally tapped the screen to hang up, the call timer glowing in the dark read 1:44. He sat looking at those three digits for a long time, as if they were a word in a language he used to speak every day.
+Eli stood completely still in the shadow of the pantry door, watching his older self’s shoulders drop an inch as he talked quietly into the receiver. Nothing dramatic was said. Just the Michigan weather, the girls’ last week of school before Christmas break, a reminder about an oil change, and a quiet check-in that didn’t ask for anything in return. Yet when the man finally tapped the screen to hang up, the call timer glowing in the dark read 1:44. He sat looking at those three digits for a long time, as if they were a word in a language he used to speak every day.
 
 The very next Sunday afternoon, for the first time in more than a year, he drove out to the red-brown brick house, pulled into the driveway, and turned off the engine. The air outside was crisp and bright, and the American flag snapped gently in the lake breeze above the porch steps. Eli watched from the edge of the front yard as the porch door opened and the girls tumbled up the brick steps ahead of him.
 
@@ -1278,13 +1278,69 @@ Even the family seemed to catch the drift of it without knowing why. A week late
 
 Eli, tucked behind the long dining-room curtains, didn’t make Rachel say it. He didn’t nudge Rebekah into pulling that jersey out of her drawer, and he didn’t force the man’s hand onto the phone or the steering wheel. He wasn’t allowed. That was the iron rule of the Endless Hall, and he felt it deep in his bones: you can watch, you can be there, you can leave small things in the dark—but you can never change what they choose.
 
-Yet as the weeks passed, Eli noticed something he hadn’t expected.
+Yet as December wore on toward Christmas, Eli noticed something he hadn’t expected.
 
 The more carefully he watched—quietly, without asking for anything back—the more the man in the future house seemed to soften at the edges. He stayed at the table five minutes longer on Saturday mornings, listening to Rebekah’s endless questions without checking his watch. He knelt on the kitchen tile to admire Rachel’s purple-crayon circles on the refrigerator door, and he actually laughed—a real, unguarded sound—when Lucy chased her own tail into the laundry room. Even Mordy seemed to notice the shift, whistling louder from his cage by the window whenever the man walked past. He kissed Lydia’s cheek before heading out to the garage. It was as though being watched over, really watched over with love, did something steady and healing to a person all by itself.
 
 He thought about the rule of the Endless Hall—observe, never force—and understood for the first time why the rule existed. Love wasn’t a lever you pulled. It was just staying in the room. And sitting in the shadows of the future kitchen while the coffee maker hissed, Eli realized that keeping watch wasn’t only changing the man—it was steadying his own ten-year-old heart too.
 
-Outside in the cold Downriver night, buried under dead leaves beside the brick porch steps, the second crystal stayed warm against the frost, answering its twin across twenty-six years without making a single sound.
+It snowed on Christmas Eve, starting a little after three in the afternoon and never quite making up its mind to stop. By dark the brick houses along the street wore it on their sills and gutters, and the warm white lights Elijah had stapled along the eaves the second weekend of December—crooked over the garage, where he had run out of patience and daylight at the same time—glowed through a slow, soft fall that swallowed every sound on the block.
+
+Inside, the tree took up the whole front corner of the living room. It was a real one, a Fraser fir from the lot behind the hardware store, a little too tall, so that the star at the top leaned against the ceiling at an angle Rebekah said made it look like it was listening. The house smelled of pine needles and the butter cookies Lydia had taken out of the oven an hour before, and faintly of wet wool mittens drying on the heat register by the front door. Under the lowest branches sat a lumpy package addressed in Rebekah’s careful capitals, TO GRANDPA FROM ALL OF US, waiting to go across town in the morning.
+
+Rebekah was in charge of the plate for Santa. She took the job seriously and loudly. She wanted to know how many cookies a reindeer could eat, whether Santa got cold at the North Pole or only after he left it, and how he managed houses like theirs, with a gas fireplace behind a glass front you couldn’t fit a cat through, let alone a grown man with a sack. She asked all of it without waiting for a single answer, arranging five cookies into a careful star, then into a circle, then back into a star.
+
+“He has a key,” Elijah said from the floor. “Parents leave it under the mat.”
+
+Rebekah narrowed her eyes at him over the plate. “That’s exactly what you’d say if you were Santa.”
+
+“Then I guess you’ll never know.”
+
+She considered this, decided she liked it, and added a sixth cookie for the reindeer.
+
+Rachel was making the note. The words were Lydia’s job. Lydia wrote *Dear Santa, thank you for coming, we left the porch light on for you* in neat cursive across the top of an index card, and underneath it, with her purple crayon, Rachel drew a circle. Then a smaller circle inside it. Then, after a long moment of thought, with her tongue between her teeth, a third. She held the card up to her father without a word.
+
+“What is it?” he asked.
+
+“It’s the tree,” Rachel said, with enormous patience. “From the top.”
+
+He looked at the card for a long moment. Then he looked up at the leaning star, and back at the card, and nodded slowly. “That’s exactly what it looks like from the top,” he said, and she stood a little taller in her sock feet.
+
+Phoebe had learned to walk three weeks before, and she regarded the tree as the single greatest thing that had ever happened in the history of the world. She crossed the rug toward it in a series of determined, stiff-legged lurches, arms out for balance, the feet of her red footed pajamas whispering against the wool. Every time she got within reach of the lowest branch, a thick yellow tail swept across her path like a crossing gate. Lucy Ada lay curled at the base of the tree as if somebody had hired her to guard it, thumping the presents, scattering a few strands of tinsel, and Phoebe would stop, sway, regard the tail with deep suspicion, and sit down hard on her diaper. Then she would look around at her family to find out whether this was funny. It was always funny. The girls laughed, and Lydia laughed, and Phoebe, delighted to have caused it, laughed loudest of all—a breathless, hiccuping sound—and got up and tried again.
+
+From the cage by the window, Mordy whistled the first four notes of “Silent Night,” the only four Rebekah had managed to teach, over and over into the dark glass.
+
+Elijah was lying on his back under the tree. One strand near the bottom had gone dark, the way one always does on Christmas Eve, and he was working his way along it bulb by bulb, pressing each one into its socket with his thumb, his face lit from above in red and gold and green. There was a new strand in a box in the garage. He didn’t go get it. Rebekah lay down on her stomach beside him to help, which meant asking which bulb it was, and was it this one, and was it this one. Rachel lay down on his other side because Rebekah had. Phoebe arrived last, by way of his knees, and sat on his chest.
+
+“Oof,” he said.
+
+Phoebe patted his cheek with one damp hand, very gently, as if making sure he was real.
+
+Lydia stood in the kitchen doorway with a dish towel over her shoulder and watched them: her husband flat on his back under a Christmas tree with a daughter on each arm and the baby riding his ribs, all four of them staring up into the branches as though the colored bulbs were stars. She didn’t say anything. She had been married to him nine years, the tenth coming, and she knew the difference between a man who was in a room and a man who was watching it from somewhere far away. For a long time she had kept setting a place for the first one and getting the second. Tonight he was all the way here. She could hear it in the way he laughed when Rebekah’s elbow found his stomach—a low, easy, unguarded sound she had not heard in a long time—and she leaned against the doorframe, holding the towel, and let herself have it.
+
+“There,” he said, and pressed one small green bulb home, and the whole dark strand came on at once. The girls cheered as if he had pulled someone out of a river.
+
+Later, after the plate was set on the hearth and the note propped against it, after three baths and two stories and one last question called down from the top of the stairs—“Daddy, do you think he’ll like the circle?” “I think he’ll keep it”—the house went quiet. Lydia turned off every lamp but the tree. They sat on the rug with their backs against the couch and the wrapped presents spread around them, her head on his shoulder, Phoebe asleep on his chest because she had refused, with great dignity, to go down anywhere else. The tiny gold heart at Lydia’s throat caught the light, red, then green, then gold. Lucy snored under the branches. Outside, the snow kept coming down past the window in the white light from the eaves.
+
+“Thank you,” Elijah said quietly.
+
+“For what?”
+
+He didn’t answer right away. “For waiting,” he said.
+
+She didn’t ask what he meant. She laced her fingers through his and held on, and they sat like that a long time, not talking, watching the tree.
+
+It was not a large thing, what they had. A warm room and a star that leaned. Three girls asleep, a dog snoring, a bird gone quiet under its blanket, two people who had nearly lost each other without either one of them ever leaving the house, sitting close in the colored dark. People go their whole lives without a night like that. Most would give anything they owned for one, and never know it was the thing they had been asking for.
+
+Outside, in the snow beside the living-room window, a boy stood with his hands pulled up inside his sleeves.
+
+He had been there the whole time. Snow had collected in his hair and along the red stripes down his sleeves, and he could no longer feel his toes inside his white sneakers. He didn’t care. Through the glass, the tree light fell across his face in the same red and gold and green it laid across theirs, and he stood very still so as not to miss any of it.
+
+He had come into the Endless Hall wanting things. Sleep. A house in Trenton where nobody listened for a heartbeat in the dark. A door that would open onto some other life. Standing in the snow outside house number 47, Eli understood that every one of those wants had gone quiet. There was nothing more in the world he wanted than this: to protect it, and to make it happen. The leaning star, the purple circles, the baby asleep on the man’s chest, the woman’s hand in his. All of it, exactly like this.
+
+He believed it the way he believed in the floor under his feet. This was what he was for. It was his entire purpose in life.
+
+Across town in the cold Downriver night, buried under fresh snow and the last of the dead leaves beside the brick porch steps, the second crystal stayed warm against the frost, answering its twin across twenty-six years without making a single sound.
 
 ### Chapter 16: Ten to Twelve
 
@@ -1944,7 +2000,7 @@ He filled the syringe, leveled his hand, and brought the needle down to the unev
 
 ### Chapter 24: The Frequency
 
-November air leaks through the double-pane aluminum window frame, carrying the sharp scent of damp earth and distant oak smoke. Outside, the neighborhood lies buried beneath autumn darkness, but inside the converted spare bedroom, thirty-seven-year-old Elijah exists within a closed universe of cold blue light and electric hum.
+December air leaks through the double-pane aluminum window frame, carrying the sharp scent of new snow and distant oak smoke. Outside, the neighborhood lies quiet under the long December dark, warm white lights still burning along the eaves of the brick houses. Down the hall, the tree glows in the living-room window for no one, the girls long since asleep upstairs. But inside the converted spare bedroom, thirty-seven-year-old Elijah exists within a closed universe of cold blue light and electric hum.
 
 He rests his elbows on the laminate surface of his desk—a cheap hollow-core door salvaged years ago, now balanced precariously over two steel saw horses. His dark hair is combed back, neat despite the late hour, though a few stray strands catch the glow of the dual monitors. A neatly trimmed mustache frames a tight, deliberate mouth that hasn’t relaxed since sundown. He wears a faded gray zip hoodie pulled taut over his shoulders against the creeping chill. On his left wrist, the brushed steel of his watch glints as the second hand ticks forward with quiet, unyielding mechanical precision.
 
@@ -2582,9 +2638,9 @@ There is very little movement in the air. A narrow column of woodsmoke rises sev
 
 Somewhere a dog barks twice and stops.
 
-The houses are dark.
+The houses are dark, except for the Christmas lights.
 
-Small brick ranches, a few two-story colonials, the narrow driveways running alongside them disappearing into the dark between the houses. Along the front edges of the roofs, the short, irregular lengths of ice hanging from the aluminum gutters pick up the light of the streetlamps.
+Small brick ranches, a few two-story colonials, the narrow driveways running alongside them disappearing into the dark between the houses. Along the front edges of the roofs, the short, irregular lengths of ice hanging from the aluminum gutters pick up the light of the streetlamps. On almost every porch someone has left a string of colored bulbs burning, red and green and blue and a tired orange, wound around the iron railings and the posts, and the fresh snow along the brick fronts holds each color in a small, soft stain, like light seen through water.
 
 Halfway down the block, a single kitchen window glows yellow.
 
