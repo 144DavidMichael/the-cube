@@ -13,9 +13,23 @@
 
 ## What it is
 
-Some doors were never meant to open. One of them is already waiting.
+A man tells the story he spent most of his life forgetting.
 
-*Dark Matter: The Cube* is a hybrid short film: cinematic imagery, glitch and vertigo effects, and a score built from soundscapes and original songs. It is not a music video. It is a story you watch unfold, with no narrator to explain it.
+As a boy, he had a dream: a bike, a sidewalk that rose beneath him, and a cube that should not exist. Then he grew up, and the memory sealed itself away, the way we all forget being two years old.
+
+Around thirty, he fell deathly ill. At the edge, he was given two visions. In the second, Jesus appeared and asked him to follow. He wept with release and said yes, without a single doubt.
+
+He didn't know where to begin. So he let his hair grow long, and when people kept saying he looked like Jesus, he leaned into it, living the role so he could learn His ways. He tested everything. He kept what was good and of God, threw out what wasn't, and still resists what is harder to let go.
+
+*Dark Matter: The Cube* is a hybrid short film: cinematic imagery, glitch and vertigo effects, and a score built from soundscapes and original songs. It is not a music video.
+
+## The three parts
+
+1. **The Dream:** a boy, a bike, a rising sidewalk, and the Cube.
+2. **Be Not Afraid:** the visions that follow, with powers and thrones, archangels, divine technology and Mother Mary, breaking open memories he had long sealed away. He was once a boy traveling worlds inside the Cube.
+3. **Down by the Bayou:** that life rebuilt, with one main mission, to protect the life he wants, and countless side quests along the way.
+
+This is how the whole project began. A vision woke something up, and everything since has been the answer.
 
 ## Where it fits
 

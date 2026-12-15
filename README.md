@@ -10,7 +10,7 @@ Dark Matter is a transmedia narrative: one story told across a novel, an album, 
 
 ## What is here
 
-- **The alternate film:** *Dark Matter: The Cube*, a 12-minute hybrid short film in 4K, wrapped in original soundscapes. A deeper dive into the universe and the whole project distilled into one sitting. Watch it on YouTube: https://youtu.be/gLKQr2-q5Dg. Details in [films/dark-matter-the-cube.md](films/dark-matter-the-cube.md).
+- **The alternate film:** *Dark Matter: The Cube*, a 12-minute hybrid short film in 4K, wrapped in original soundscapes. A man tells the story he spent most of his life forgetting: a boyhood dream of a bike, a rising sidewalk and a cube, a brush with death around thirty, two visions, and a yes. Three parts (The Dream, Be Not Afraid, Down by the Bayou) and the whole project distilled into one sitting. Watch it on YouTube: https://youtu.be/gLKQr2-q5Dg. Details in [films/dark-matter-the-cube.md](films/dark-matter-the-cube.md).
 - **Music video:** "Down by the Bayou" (720p web copy in `assets/video/`). Watch the full 4K UHD version on YouTube: https://youtu.be/qS2OdhwOE9k
 - **The novel:** *The Cube*, nine parts and thirty chapters, in a page-turning reader with an original instrumental score: https://144davidmichael.github.io/the-cube/reader.html. Plain text lives in [novel/THE_CUBE_NOVEL.md](novel/THE_CUBE_NOVEL.md).
 - **The story:** a short, spoiler-light summary on the page.
