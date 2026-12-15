@@ -8,14 +8,14 @@
 | Runtime | 12:08 |
 | Resolution | 3840 × 2160 (4K UHD) |
 | Tone | Dark science fiction with a mature edge. Viewer discretion advised. |
-| Watch | YOUTUBE_URL_PENDING |
+| Watch | https://youtu.be/gLKQr2-q5Dg |
 | Created by | DavidMichael |
 
 ## What it is
 
-A black cube hangs at the end of a broken road, and something inside it is waiting.
+Some doors were never meant to open. One of them is already waiting.
 
-*Dark Matter: The Cube* is a hybrid short film: cinematic imagery, graphic-novel caption boxes, glitch and vertigo effects, and a score built from soundscapes and original songs. It is not a music video. It is a story you watch unfold, with no narrator to explain it.
+*Dark Matter: The Cube* is a hybrid short film: cinematic imagery, glitch and vertigo effects, and a score built from soundscapes and original songs. It is not a music video. It is a story you watch unfold, with no narrator to explain it.
 
 ## Where it fits
 
