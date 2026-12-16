@@ -27,7 +27,7 @@ h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clam
 .rule{width:84px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:36px auto}
 .credit{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(20px,2.6vw,28px);color:var(--cream);margin:0;max-width:760px}
 .credit span{color:var(--dim)}
-nav.top{position:absolute;top:0;left:0;right:0;display:flex;gap:28px;justify-content:center;padding:26px 16px;font-size:12px;letter-spacing:.26em;text-transform:uppercase}
+nav.top{position:absolute;top:0;left:0;right:0;display:flex;flex-wrap:wrap;gap:28px;justify-content:center;padding:26px 16px;font-size:12px;letter-spacing:.26em;text-transform:uppercase}
 nav.top a{color:var(--dim);text-decoration:none;transition:color .25s}
 nav.top a:hover,nav.top a:focus-visible{color:var(--gold2)}
 section{padding:84px 0;border-top:1px solid var(--line)}
@@ -119,7 +119,7 @@ input[type=range]:focus-visible{outline:2px solid var(--gold);outline-offset:3px
 </head>
 <body>
 <header class="hero">
-  <nav class="top" aria-label="Sections"><a href="#film">Alternate Film</a><a href="#video">Music Video</a><a href="#story">The Story</a><a href="reader.html">Read the Novel</a><a href="#album">Album</a></nav>
+  <nav class="top" aria-label="Sections"><a href="#official">Official Film</a><a href="#film">Alternate Film</a><a href="#video">Music Video</a><a href="#story">The Story</a><a href="reader.html">Read the Novel</a><a href="#album">Album</a></nav>
   <p class="kicker">A Dark Matter Productions</p>
   <h1>The Cube</h1>
   <div class="rule" aria-hidden="true"></div>
@@ -127,6 +127,19 @@ input[type=range]:focus-visible{outline:2px solid var(--gold);outline-offset:3px
 </header>
 
 <main>
+<section id="official"><div class="wrap">
+  <p class="eyebrow">The Official Short Film</p>
+  <h2>Dark Matter Material Gateway</h2>
+  <p class="lede">The official short film in 4K. Another door into the Dark Matter universe.</p>
+  <div class="story film-story">
+    <p>A chronicle told in fragments, a few pieces of one life seen across time. A man sick in bed meets Jesus in a prophetic vision that sets him on a holy quest, while a boy lost in time watches through the cube. In the present day, visions and prophetic healing unfold, and the man is revealed at peace, content with what he's been given.</p>
+  </div>
+  <div class="actions">
+    <a class="btn solid" href="https://youtu.be/zrJczNAlym4" target="_blank" rel="noopener">Watch in 4K on YouTube</a>
+    <span class="note">3840 &times; 2160 &middot; 8:11</span>
+  </div>
+</div></section>
+
 <section id="video"><div class="wrap">
   <p class="eyebrow">Music Video</p>
   <h2>Down by the Bayou</h2>
